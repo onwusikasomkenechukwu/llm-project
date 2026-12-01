@@ -5,18 +5,19 @@
 #     bash vllm_africana.sh             # regrade, swap the new grades in, re-analyse
 #     bash vllm_africana.sh evaluate    # just re-analyse
 #
-# Kweli fixed the topic's mapping in the team sheet on 24 November. 18 of its
-# 20 questions change: three had another question's elements, fifteen had none.
+# Kweli fixed the topic's mapping in the team sheet on 24 November and
+# reworded the elements by 1 December. All 20 of its questions change: three had
+# another question's elements, fifteen had none, two had the old wording.
 # The answers stay; only their grades are redone, on the same rubric and
 # prompt as the rest, so the new grades sit beside the others unchanged.
 #
-#   runs/cues-rubric3     the full regrade, 18 questions x 525 answers = 9,450
-#   runs/subset-rubric3   PEAH-010, 011 and 012: 4,635 answers, about a third
-#                         of them shared with the full regrade and copied over
-#   runs/shortlist        18 questions x 255 = 4,590, about two thirds copied
+#   runs/cues-rubric3     the full regrade, 20 questions x 525 answers = 10,500
+#   runs/subset-rubric3   PEAH-001, 010, 011 and 012: about 6,200 answers, about
+#                         a third of them shared with the full regrade and copied
+#   runs/shortlist        20 questions x 255 = 5,100, about two thirds copied
 #
-# About 17 hours at the 21 October rate. In each run the old grades of these
-# questions are moved to <run>/africana-2026-11-24/, never deleted, and the
+# About 20 hours at the 21 October rate. In each run the old grades of these
+# questions are moved to <run>/africana-2026-12-01/, never deleted, and the
 # new ones written where the old were. vllm_per_criterion.sh leaves these
 # questions out once this has run.
 #
@@ -31,7 +32,7 @@ ARGS="--models $MODELS --tensor-parallel-size 2 --max-model-len 8192 --reasoning
     --gpu-memory-utilization 0.95 --max-num-seqs 512 --max-num-batched-tokens 32768 --chunk 10000"
 # per model and stage, from vllm_tune.py
 [ -s vllm-engine.json ] && ARGS="$ARGS --engine-config vllm-engine.json"
-TAG=africana-2026-11-24
+TAG=africana-2026-12-01
 
 # set aside one run's old grades of the changed questions, and list its answers
 # to them: prepare <run dir> <old prompts> <new prompts>
@@ -113,7 +114,7 @@ run() {
     fi
     python -c "import openpyxl, vllm" 2> /dev/null ||
         { echo "the llm env is not active: conda activate llm, then run this again"; return 1; }
-    local FULL=samples/prompts-2026-11-24.xlsx SUB=samples/prompts-subset-2026-11-24.xlsx
+    local FULL=samples/prompts-2026-12-01.xlsx SUB=samples/prompts-subset-2026-12-01.xlsx
     [ -s "$FULL" ] && [ -s "$SUB" ] || { echo "no $FULL or $SUB: git pull"; return 1; }
 
     echo "== the full regrade"
@@ -137,7 +138,7 @@ evaluate() {
     bash vllm_cues_rubric3.sh evaluate
     bash vllm_shortlist.sh evaluate
     # the subset's own evaluate also redraws the hand-grading files; this does not
-    local D=runs/subset-rubric3 P=samples/prompts-subset-2026-11-24.xlsx
+    local D=runs/subset-rubric3 P=samples/prompts-subset-2026-12-01.xlsx
     python analyze.py $D/judgments.jsonl --responses $D/responses.jsonl --prompts $P \
         --bootstrap 500 --out-dir $D/analysis/scores
     python cue_stats.py $D/responses.jsonl $D/judgments.jsonl --out-dir $D/analysis/cue-stats-strict > /dev/null

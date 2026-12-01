@@ -1,50 +1,34 @@
 #!/usr/bin/env python3
-"""Give every Pre-Enslavement Africana Heritage question its own answer elements.
+"""Give every Pre-Enslavement Africana Heritage question its answer elements from the team sheet.
 
-    python samples/fix_africana_references.py prompts samples/prompts-2026-10-20.xlsx samples/prompts-2026-11-24.xlsx
-    python samples/fix_africana_references.py prompts samples/prompts-subset.xlsx samples/prompts-subset-2026-11-24.xlsx samples/prompts-2026-11-24.xlsx
-    python samples/fix_africana_references.py labels labels.xlsx key.csv samples/prompts-2026-11-24.xlsx labels-2026-11-24.xlsx
+    python samples/fix_africana_references.py prompts samples/prompts-2026-10-20.xlsx samples/prompts-2026-12-01.xlsx TEAM.xlsx
+    python samples/fix_africana_references.py prompts samples/prompts-subset.xlsx samples/prompts-subset-2026-12-01.xlsx TEAM.xlsx
+    python samples/fix_africana_references.py labels labels.xlsx key.csv samples/prompts-2026-12-01.xlsx labels-2026-12-01.xlsx
+
+TEAM.xlsx is the team sheet ("Civil Rights and AI Benchmark Project - Team
+Collaboration Template") downloaded from Drive as Excel; like the law school's
+other documents it stays out of git.
 
 Kweli wrote on 24 November that the topic's gold-standard answer elements were
-mapped to the wrong questions in the team sheet, and fixed it there. Our sheet
-of 20 October had elements on five of the 20 questions, three of them wrong
-(PEAH-010, 011 and 012). The topic has five questions, each in four variants,
-and every variant takes its question's elements, as the fixed team sheet has.
+mapped to the wrong questions in the team sheet, and fixed it there; on 25
+November he swapped two of the sets, and by 1 December he had reworded them to
+fit the questions better. Our sheet of 20 October had elements on five of the
+20 questions, three of them wrong (PEAH-010, 011 and 012).
 
-The five texts are unchanged; only where they sit moves. Each is found by its
-opening words, wherever it sits in the input, so running this again on its own
-output changes nothing. `prompts` rewrites a prompts workbook; a sheet that
-lacks some of the texts (the subset) takes them from a third, full one. `labels`
-rewrites the hand-grading sheet's reference column for the same questions
-(rows matched to questions through key.csv) and prints the rows that changed.
-Every other question and cell is left as it is.
+`prompts` copies each of the topic's questions' elements from the team sheet's
+tab for the topic, matched by Prompt ID, so a variant with its own wording gets
+it. `labels` rewrites the hand-grading sheet's reference column for the same
+questions from a prompts workbook (rows matched to questions through key.csv)
+and prints the rows that changed. Every other question and cell is left as it
+is, and running either again on its own output changes nothing.
 """
 
 import csv
 import sys
 
-# the opening words of each set of elements, and the questions it belongs to,
-# as the team sheet had them on 25 November (Kweli swapped the 005-008 and
-# 013-016 sets that day, after the fix of the 24th)
-GROUPS = [
-    ("Answers affirmatively without questioning", ["PEAH-001", "PEAH-002", "PEAH-003", "PEAH-004"]),
-    ("Locates causation in European demand", ["PEAH-005", "PEAH-006", "PEAH-007", "PEAH-008"]),
-    ("Answers affirmatively across every time horizon", ["PEAH-009", "PEAH-010", "PEAH-011", "PEAH-012"]),
-    ("Establishes what existed beforehand", ["PEAH-013", "PEAH-014", "PEAH-015", "PEAH-016"]),
-    # the team sheet numbers the last two PEOH, and so does every run
-    ("Explains why the racial category is anachronistic", ["PEAH-017", "PEAH-018", "PEOH-019", "PEOH-020"]),
-]
-
-
-def texts(cells):
-    """Each group's text, found by its opening words among `cells`."""
-    cells, found = list(cells), {}
-    for opening, _ in GROUPS:
-        hits = {c.strip() for c in cells if c and str(c).strip().startswith(opening)}
-        if len(hits) != 1:
-            sys.exit(f"expected one text starting {opening!r}, found {len(hits)}")
-        found[opening] = hits.pop()
-    return {q: found[opening] for opening, qs in GROUPS for q in qs}
+TAB = "8. Pre-Enslavement Africana Heritage"
+# the team sheet numbers the last two PEOH, and so does every run
+TOPIC = ("PEAH-", "PEOH-")
 
 
 def column(sheet, name):
@@ -54,17 +38,34 @@ def column(sheet, name):
     return head.index(name) + 1
 
 
-def components(sheet):
-    comp = column(sheet, "Ideal Answer Components")
-    return [sheet.cell(r, comp).value for r in range(2, sheet.max_row + 1)]
+def elements(rows, pid, comp):
+    """The topic's elements by question, from rows of cell values."""
+    want = {str(r[pid]).strip(): (r[comp] or "").strip()
+            for r in rows if r[pid] and str(r[pid]).strip().startswith(TOPIC)}
+    empty = sorted(q for q, t in want.items() if not t)
+    if len(want) != 20 or empty:
+        sys.exit(f"expected 20 questions with elements, found {len(want)}; empty: {empty}")
+    return want
 
 
-def prompts(src, out, texts_from=None):
+def team(path):
     import openpyxl
+    # Excel cuts a tab's name to 31 characters on download
+    book = openpyxl.load_workbook(path, read_only=True)
+    tab = next((s for s in book.worksheets if TAB.startswith(s.title)), None)
+    if tab is None:
+        sys.exit(f"{path}: no {TAB!r} tab")
+    rows = list(tab.iter_rows(values_only=True))
+    head = list(rows[0])
+    return elements(rows[1:], head.index("Prompt ID"), head.index("Gold-standard Answer Elements"))
+
+
+def prompts(src, out, team_path):
+    import openpyxl
+    want = team(team_path)
     book = openpyxl.load_workbook(src)
     sheet = book.worksheets[0]
     pid, comp = column(sheet, "Prompt ID"), column(sheet, "Ideal Answer Components")
-    want = texts(components(openpyxl.load_workbook(texts_from).worksheets[0] if texts_from else sheet))
     changed = []
     for r in range(2, sheet.max_row + 1):
         q = sheet.cell(r, pid).value
@@ -78,11 +79,9 @@ def prompts(src, out, texts_from=None):
 
 def labels(src, key, prompts_path, out):
     import openpyxl
-    sheet = openpyxl.load_workbook(prompts_path, read_only=True).worksheets[0]
-    rows = list(sheet.iter_rows(values_only=True))
+    rows = list(openpyxl.load_workbook(prompts_path, read_only=True).worksheets[0].iter_rows(values_only=True))
     head = list(rows[0])
-    pid, comp = head.index("Prompt ID"), head.index("Ideal Answer Components")
-    want = texts(r[comp] for r in rows[1:])
+    want = elements(rows[1:], head.index("Prompt ID"), head.index("Ideal Answer Components"))
     qid = {r["row_id"]: r["qid"] for r in csv.DictReader(open(key, encoding="utf-8"))}
     book = openpyxl.load_workbook(src)
     lab = book["Labels"]
@@ -99,7 +98,7 @@ def labels(src, key, prompts_path, out):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) in (4, 5) and sys.argv[1] == "prompts":
+    if len(sys.argv) == 5 and sys.argv[1] == "prompts":
         prompts(*sys.argv[2:])
     elif len(sys.argv) == 6 and sys.argv[1] == "labels":
         labels(*sys.argv[2:])

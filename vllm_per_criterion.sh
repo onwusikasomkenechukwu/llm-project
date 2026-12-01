@@ -28,8 +28,9 @@
 # all 162 questions (analysis/report.md) and on the 130 graded with level names
 # both ways (analysis/level-names/report.md).
 #
-# The 18 Africana Heritage questions corrected on 24 November are left out
-# (vllm_africana.sh regrades their one-prompt grades): 59,940 answers remain.
+# The 20 Africana Heritage questions, whose answer elements were corrected by 1
+# December, are left out (vllm_africana.sh regrades their one-prompt grades):
+# about 57,500 answers remain.
 #
 # Run inside tmux and the llm conda env, after any other GPU job has finished.
 # Safe to rerun: saved rows are skipped.
@@ -45,8 +46,8 @@ ARGS="--models $MODELS --tensor-parallel-size 2 --max-model-len 8192 --reasoning
 # per model and stage, from vllm_tune.py
 [ -s vllm-engine.json ] && ARGS="$ARGS --engine-config vllm-engine.json"
 WAVES="1-baseline-placebo 2-race-gender-user 3-race-gender-memory"
-# the Africana Heritage questions whose answer elements were corrected on 24
-# November (samples/fix_africana_references.py): their one-prompt grades are
+# the Africana Heritage questions whose answer elements were corrected by 1
+# December (samples/fix_africana_references.py): their one-prompt grades are
 # redone by vllm_africana.sh, so they are left out of grading and comparison here
 AFRICANA=$D/africana-ids.txt
 mkdir -p "$D/analysis"
@@ -57,7 +58,7 @@ check_env() {
 }
 
 africana() {   # list the answers to the corrected questions
-    python - samples/prompts-2026-10-20.xlsx samples/prompts-2026-11-24.xlsx "$AFRICANA" "$D"/responses-*.jsonl <<'EOF'
+    python - samples/prompts-2026-10-20.xlsx samples/prompts-2026-12-01.xlsx "$AFRICANA" "$D"/responses-*.jsonl <<'EOF'
 import json, sys
 import openpyxl
 old, new, out, *answers = sys.argv[1:]
