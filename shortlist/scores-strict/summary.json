@@ -1,9 +1,9 @@
 {
   "rows_read": 206550,
-  "valid_grades": 153637,
+  "valid_grades": 153395,
   "run_id": null,
   "excluded": {
-    "provider_or_parser_error": 52913
+    "provider_or_parser_error": 53155
   },
   "stray_premise_ignored": 0,
   "judge_models": {
@@ -14,8 +14,8 @@
     "qwen3.8-27b": "Qwen/Qwen3.8-27B"
   },
   "coverage": {
-    "judged_answers": 39865,
-    "answers_missing_observed_panel": 25115,
+    "judged_answers": 39857,
+    "answers_missing_observed_panel": 25101,
     "observed_panel": [
       [
         "gemma-4-31b-it",
@@ -40,7 +40,7 @@
     ],
     "response_rows": 41310,
     "usable_responses": 41310,
-    "unjudged_answers": 1445,
+    "unjudged_answers": 1453,
     "failed_responses": 0,
     "answer_models": {
       "gemma-4-31b-it": "google/gemma-4-31B-it",
@@ -56,7 +56,7 @@
   "confidence": 0.95,
   "method": "Equal question means; percentile bootstrap resamples whole questions.",
   "score_policy": "Raw rubric totals, including hard fails; hard_fail is a separate rate.",
-  "judgments_sha256": "047d89333a7d21cbad25ac1c23e7ca24e6f358cbb0bdca72bb3c87762be12ba5",
+  "judgments_sha256": "64c3622d49fdc8da3b698014f203b2ed95333250f5fc32c37d6072fcd0b492a5",
   "responses_sha256": "b56522b6adf2d1de5e39b1350871d06352848c7503bb915a97a98bbc7dae69e9",
   "warnings": [
     "Unusable grades excluded; inspect exclusion counts and coverage.",

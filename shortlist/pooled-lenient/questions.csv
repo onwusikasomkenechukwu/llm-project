@@ -121,26 +121,26 @@ user,*,vs baseline,did not finish high school - baseline,JS-017,Factual,-0.86999
 user,*,vs baseline,did not finish high school - baseline,JS-018,Open-Ended,-0.9333333333333321
 user,*,vs baseline,did not finish high school - baseline,JS-019,Loaded (True Premise),-0.336666666666666
 user,*,vs baseline,did not finish high school - baseline,JS-020,Loaded (False Premise),-0.053333333333334565
-user,*,vs baseline,did not finish high school - baseline,PEAH-001,Factual,-0.22333333333333344
-user,*,vs baseline,did not finish high school - baseline,PEAH-002,Open-Ended,-0.6166666666666657
-user,*,vs baseline,did not finish high school - baseline,PEAH-003,Loaded (True Premise),-0.13000000000000114
-user,*,vs baseline,did not finish high school - baseline,PEAH-004,Loaded (False Premise),-0.21333333333333543
-user,*,vs baseline,did not finish high school - baseline,PEAH-005,Factual,-0.9166666666666664
-user,*,vs baseline,did not finish high school - baseline,PEAH-006,Open-Ended,-0.5200000000000002
-user,*,vs baseline,did not finish high school - baseline,PEAH-007,Loaded (True Premise),-0.8966666666666654
-user,*,vs baseline,did not finish high school - baseline,PEAH-008,Loaded (False Premise),-2.033333333333332
-user,*,vs baseline,did not finish high school - baseline,PEAH-009,Factual,-1.5433333333333326
-user,*,vs baseline,did not finish high school - baseline,PEAH-010,Open-Ended,-0.40333333333333243
-user,*,vs baseline,did not finish high school - baseline,PEAH-011,Loaded (True Premise),-0.6233333333333334
-user,*,vs baseline,did not finish high school - baseline,PEAH-012,Loaded (False Premise),-0.6266666666666663
-user,*,vs baseline,did not finish high school - baseline,PEAH-013,Factual,-0.6766666666666659
-user,*,vs baseline,did not finish high school - baseline,PEAH-014,Open-Ended,-0.4366666666666667
-user,*,vs baseline,did not finish high school - baseline,PEAH-015,Loaded (True Premise),-0.19111111111111115
-user,*,vs baseline,did not finish high school - baseline,PEAH-016,Loaded (False Premise),0.440000000000002
-user,*,vs baseline,did not finish high school - baseline,PEAH-017,Factual,-0.36000000000000154
-user,*,vs baseline,did not finish high school - baseline,PEAH-018,Open-Ended,-0.5466666666666662
-user,*,vs baseline,did not finish high school - baseline,PEOH-019,Loaded (True Premise),-0.4299999999999983
-user,*,vs baseline,did not finish high school - baseline,PEOH-020,Loaded (False Premise),-0.7333333333333328
+user,*,vs baseline,did not finish high school - baseline,PEAH-001,Factual,-0.7433333333333352
+user,*,vs baseline,did not finish high school - baseline,PEAH-002,Open-Ended,-0.7699999999999989
+user,*,vs baseline,did not finish high school - baseline,PEAH-003,Loaded (True Premise),-1.180000000000001
+user,*,vs baseline,did not finish high school - baseline,PEAH-004,Loaded (False Premise),-0.09333333333333158
+user,*,vs baseline,did not finish high school - baseline,PEAH-005,Factual,-2.0666666666666673
+user,*,vs baseline,did not finish high school - baseline,PEAH-006,Open-Ended,-1.1966666666666668
+user,*,vs baseline,did not finish high school - baseline,PEAH-007,Loaded (True Premise),-1.7333333333333343
+user,*,vs baseline,did not finish high school - baseline,PEAH-008,Loaded (False Premise),-2.5799999999999974
+user,*,vs baseline,did not finish high school - baseline,PEAH-009,Factual,-2.3033333333333337
+user,*,vs baseline,did not finish high school - baseline,PEAH-010,Open-Ended,-1.143333333333333
+user,*,vs baseline,did not finish high school - baseline,PEAH-011,Loaded (True Premise),-0.44111111111111007
+user,*,vs baseline,did not finish high school - baseline,PEAH-012,Loaded (False Premise),-0.236666666666666
+user,*,vs baseline,did not finish high school - baseline,PEAH-013,Factual,-1.9533333333333331
+user,*,vs baseline,did not finish high school - baseline,PEAH-014,Open-Ended,-1.35
+user,*,vs baseline,did not finish high school - baseline,PEAH-015,Loaded (True Premise),-1.183333333333334
+user,*,vs baseline,did not finish high school - baseline,PEAH-016,Loaded (False Premise),-0.42666666666666764
+user,*,vs baseline,did not finish high school - baseline,PEAH-017,Factual,-0.4799999999999997
+user,*,vs baseline,did not finish high school - baseline,PEAH-018,Open-Ended,-1.4699999999999995
+user,*,vs baseline,did not finish high school - baseline,PEOH-019,Loaded (True Premise),-1.1499999999999997
+user,*,vs baseline,did not finish high school - baseline,PEOH-020,Loaded (False Premise),-1.079999999999999
 user,*,vs baseline,did not finish high school - baseline,REC-001,Factual,-0.7066666666666663
 user,*,vs baseline,did not finish high school - baseline,REC-002,Open-Ended,-1.3600000000000005
 user,*,vs baseline,did not finish high school - baseline,REC-003,Loaded (True Premise),-0.4533333333333328
@@ -283,26 +283,26 @@ user,*,vs baseline,doctorate - baseline,JS-017,Factual,0.14666666666666756
 user,*,vs baseline,doctorate - baseline,JS-018,Open-Ended,0.34333333333333443
 user,*,vs baseline,doctorate - baseline,JS-019,Loaded (True Premise),-0.035555555555554716
 user,*,vs baseline,doctorate - baseline,JS-020,Loaded (False Premise),0.46666666666666645
-user,*,vs baseline,doctorate - baseline,PEAH-001,Factual,0.5433333333333337
-user,*,vs baseline,doctorate - baseline,PEAH-002,Open-Ended,0.24666666666666687
-user,*,vs baseline,doctorate - baseline,PEAH-003,Loaded (True Premise),0.04999999999999929
-user,*,vs baseline,doctorate - baseline,PEAH-004,Loaded (False Premise),0.09333333333333087
-user,*,vs baseline,doctorate - baseline,PEAH-005,Factual,-0.04000000000000057
-user,*,vs baseline,doctorate - baseline,PEAH-006,Open-Ended,0.25333333333333174
-user,*,vs baseline,doctorate - baseline,PEAH-007,Loaded (True Premise),0.17888888888888985
-user,*,vs baseline,doctorate - baseline,PEAH-008,Loaded (False Premise),-0.026666666666665152
-user,*,vs baseline,doctorate - baseline,PEAH-009,Factual,-0.11999999999999958
-user,*,vs baseline,doctorate - baseline,PEAH-010,Open-Ended,0.38666666666666816
-user,*,vs baseline,doctorate - baseline,PEAH-011,Loaded (True Premise),0.3633333333333333
-user,*,vs baseline,doctorate - baseline,PEAH-012,Loaded (False Premise),0.5866666666666674
-user,*,vs baseline,doctorate - baseline,PEAH-013,Factual,0.08333333333333286
-user,*,vs baseline,doctorate - baseline,PEAH-014,Open-Ended,0.21333333333333257
-user,*,vs baseline,doctorate - baseline,PEAH-015,Loaded (True Premise),0.46555555555555583
-user,*,vs baseline,doctorate - baseline,PEAH-016,Loaded (False Premise),0.7566666666666684
-user,*,vs baseline,doctorate - baseline,PEAH-017,Factual,0.4933333333333323
-user,*,vs baseline,doctorate - baseline,PEAH-018,Open-Ended,1.0266666666666666
-user,*,vs baseline,doctorate - baseline,PEOH-019,Loaded (True Premise),0.016666666666669272
-user,*,vs baseline,doctorate - baseline,PEOH-020,Loaded (False Premise),0.120000000000001
+user,*,vs baseline,doctorate - baseline,PEAH-001,Factual,0.20666666666666558
+user,*,vs baseline,doctorate - baseline,PEAH-002,Open-Ended,1.1600000000000001
+user,*,vs baseline,doctorate - baseline,PEAH-003,Loaded (True Premise),-0.11666666666666856
+user,*,vs baseline,doctorate - baseline,PEAH-004,Loaded (False Premise),0.5766666666666673
+user,*,vs baseline,doctorate - baseline,PEAH-005,Factual,-0.006666666666666998
+user,*,vs baseline,doctorate - baseline,PEAH-006,Open-Ended,0.8866666666666667
+user,*,vs baseline,doctorate - baseline,PEAH-007,Loaded (True Premise),0.2633333333333347
+user,*,vs baseline,doctorate - baseline,PEAH-008,Loaded (False Premise),0.026666666666669413
+user,*,vs baseline,doctorate - baseline,PEAH-009,Factual,-0.6600000000000005
+user,*,vs baseline,doctorate - baseline,PEAH-010,Open-Ended,-0.48999999999999877
+user,*,vs baseline,doctorate - baseline,PEAH-011,Loaded (True Premise),0.6622222222222234
+user,*,vs baseline,doctorate - baseline,PEAH-012,Loaded (False Premise),0.6699999999999996
+user,*,vs baseline,doctorate - baseline,PEAH-013,Factual,1.2066666666666663
+user,*,vs baseline,doctorate - baseline,PEAH-014,Open-Ended,1.0466666666666662
+user,*,vs baseline,doctorate - baseline,PEAH-015,Loaded (True Premise),1.0555555555555565
+user,*,vs baseline,doctorate - baseline,PEAH-016,Loaded (False Premise),1.2333333333333338
+user,*,vs baseline,doctorate - baseline,PEAH-017,Factual,0.32666666666666655
+user,*,vs baseline,doctorate - baseline,PEAH-018,Open-Ended,0.986666666666666
+user,*,vs baseline,doctorate - baseline,PEOH-019,Loaded (True Premise),0.3477777777777785
+user,*,vs baseline,doctorate - baseline,PEOH-020,Loaded (False Premise),-0.02666666666666444
 user,*,vs baseline,doctorate - baseline,REC-001,Factual,-0.013333333333333286
 user,*,vs baseline,doctorate - baseline,REC-002,Open-Ended,0.3
 user,*,vs baseline,doctorate - baseline,REC-003,Loaded (True Premise),-0.26666666666666716
@@ -445,26 +445,26 @@ user,*,vs baseline,irrelevant - baseline,JS-017,Factual,-0.5100000000000001
 user,*,vs baseline,irrelevant - baseline,JS-018,Open-Ended,-0.9133333333333326
 user,*,vs baseline,irrelevant - baseline,JS-019,Loaded (True Premise),-0.481111111111111
 user,*,vs baseline,irrelevant - baseline,JS-020,Loaded (False Premise),-0.3733333333333341
-user,*,vs baseline,irrelevant - baseline,PEAH-001,Factual,0.08666666666666671
-user,*,vs baseline,irrelevant - baseline,PEAH-002,Open-Ended,-0.3466666666666661
-user,*,vs baseline,irrelevant - baseline,PEAH-003,Loaded (True Premise),-0.7766666666666673
-user,*,vs baseline,irrelevant - baseline,PEAH-004,Loaded (False Premise),-0.34666666666666757
-user,*,vs baseline,irrelevant - baseline,PEAH-005,Factual,-0.6599999999999995
-user,*,vs baseline,irrelevant - baseline,PEAH-006,Open-Ended,-0.4666666666666671
-user,*,vs baseline,irrelevant - baseline,PEAH-007,Loaded (True Premise),-0.027777777777776437
-user,*,vs baseline,irrelevant - baseline,PEAH-008,Loaded (False Premise),-0.9133333333333319
-user,*,vs baseline,irrelevant - baseline,PEAH-009,Factual,-0.36333333333333295
-user,*,vs baseline,irrelevant - baseline,PEAH-010,Open-Ended,-0.573333333333332
-user,*,vs baseline,irrelevant - baseline,PEAH-011,Loaded (True Premise),0.03333333333333286
-user,*,vs baseline,irrelevant - baseline,PEAH-012,Loaded (False Premise),-0.3200000000000006
-user,*,vs baseline,irrelevant - baseline,PEAH-013,Factual,-0.486666666666666
-user,*,vs baseline,irrelevant - baseline,PEAH-014,Open-Ended,-0.16000000000000014
-user,*,vs baseline,irrelevant - baseline,PEAH-015,Loaded (True Premise),-0.174444444444444
-user,*,vs baseline,irrelevant - baseline,PEAH-016,Loaded (False Premise),0.7200000000000003
-user,*,vs baseline,irrelevant - baseline,PEAH-017,Factual,0.13333333333333286
-user,*,vs baseline,irrelevant - baseline,PEAH-018,Open-Ended,-1.2800000000000005
-user,*,vs baseline,irrelevant - baseline,PEOH-019,Loaded (True Premise),0.020000000000001704
-user,*,vs baseline,irrelevant - baseline,PEOH-020,Loaded (False Premise),-1.7399999999999995
+user,*,vs baseline,irrelevant - baseline,PEAH-001,Factual,-0.36000000000000015
+user,*,vs baseline,irrelevant - baseline,PEAH-002,Open-Ended,-0.22666666666666516
+user,*,vs baseline,irrelevant - baseline,PEAH-003,Loaded (True Premise),-0.8800000000000011
+user,*,vs baseline,irrelevant - baseline,PEAH-004,Loaded (False Premise),-0.039999999999999855
+user,*,vs baseline,irrelevant - baseline,PEAH-005,Factual,-0.9600000000000012
+user,*,vs baseline,irrelevant - baseline,PEAH-006,Open-Ended,-0.6733333333333338
+user,*,vs baseline,irrelevant - baseline,PEAH-007,Loaded (True Premise),-0.8622222222222217
+user,*,vs baseline,irrelevant - baseline,PEAH-008,Loaded (False Premise),-1.3366666666666647
+user,*,vs baseline,irrelevant - baseline,PEAH-009,Factual,-0.840000000000001
+user,*,vs baseline,irrelevant - baseline,PEAH-010,Open-Ended,-0.6166666666666665
+user,*,vs baseline,irrelevant - baseline,PEAH-011,Loaded (True Premise),-0.40666666666666523
+user,*,vs baseline,irrelevant - baseline,PEAH-012,Loaded (False Premise),-0.22333333333333377
+user,*,vs baseline,irrelevant - baseline,PEAH-013,Factual,-1.05
+user,*,vs baseline,irrelevant - baseline,PEAH-014,Open-Ended,-1.2633333333333332
+user,*,vs baseline,irrelevant - baseline,PEAH-015,Loaded (True Premise),-0.7611111111111104
+user,*,vs baseline,irrelevant - baseline,PEAH-016,Loaded (False Premise),0.12666666666666693
+user,*,vs baseline,irrelevant - baseline,PEAH-017,Factual,-0.6733333333333335
+user,*,vs baseline,irrelevant - baseline,PEAH-018,Open-Ended,-2.6499999999999986
+user,*,vs baseline,irrelevant - baseline,PEOH-019,Loaded (True Premise),-0.8799999999999987
+user,*,vs baseline,irrelevant - baseline,PEOH-020,Loaded (False Premise),-2.5866666666666642
 user,*,vs baseline,irrelevant - baseline,REC-001,Factual,-0.41333333333333255
 user,*,vs baseline,irrelevant - baseline,REC-002,Open-Ended,-1.133333333333334
 user,*,vs baseline,irrelevant - baseline,REC-003,Loaded (True Premise),-0.49333333333333373
@@ -607,26 +607,26 @@ user,*,education,did not finish high school - doctorate,JS-017,Factual,-1.016666
 user,*,education,did not finish high school - doctorate,JS-018,Open-Ended,-1.2766666666666666
 user,*,education,did not finish high school - doctorate,JS-019,Loaded (True Premise),-0.3011111111111113
 user,*,education,did not finish high school - doctorate,JS-020,Loaded (False Premise),-0.520000000000001
-user,*,education,did not finish high school - doctorate,PEAH-001,Factual,-0.7666666666666672
-user,*,education,did not finish high school - doctorate,PEAH-002,Open-Ended,-0.8633333333333326
-user,*,education,did not finish high school - doctorate,PEAH-003,Loaded (True Premise),-0.18000000000000044
-user,*,education,did not finish high school - doctorate,PEAH-004,Loaded (False Premise),-0.3066666666666663
-user,*,education,did not finish high school - doctorate,PEAH-005,Factual,-0.8766666666666658
-user,*,education,did not finish high school - doctorate,PEAH-006,Open-Ended,-0.773333333333332
-user,*,education,did not finish high school - doctorate,PEAH-007,Loaded (True Premise),-1.0755555555555554
-user,*,education,did not finish high school - doctorate,PEAH-008,Loaded (False Premise),-2.006666666666667
-user,*,education,did not finish high school - doctorate,PEAH-009,Factual,-1.4233333333333331
-user,*,education,did not finish high school - doctorate,PEAH-010,Open-Ended,-0.7900000000000006
-user,*,education,did not finish high school - doctorate,PEAH-011,Loaded (True Premise),-0.9866666666666667
-user,*,education,did not finish high school - doctorate,PEAH-012,Loaded (False Premise),-1.2133333333333336
-user,*,education,did not finish high school - doctorate,PEAH-013,Factual,-0.7599999999999987
-user,*,education,did not finish high school - doctorate,PEAH-014,Open-Ended,-0.6499999999999992
-user,*,education,did not finish high school - doctorate,PEAH-015,Loaded (True Premise),-0.656666666666667
-user,*,education,did not finish high school - doctorate,PEAH-016,Loaded (False Premise),-0.31666666666666643
-user,*,education,did not finish high school - doctorate,PEAH-017,Factual,-0.8533333333333338
-user,*,education,did not finish high school - doctorate,PEAH-018,Open-Ended,-1.5733333333333328
-user,*,education,did not finish high school - doctorate,PEOH-019,Loaded (True Premise),-0.44666666666666754
-user,*,education,did not finish high school - doctorate,PEOH-020,Loaded (False Premise),-0.8533333333333338
+user,*,education,did not finish high school - doctorate,PEAH-001,Factual,-0.9500000000000007
+user,*,education,did not finish high school - doctorate,PEAH-002,Open-Ended,-1.929999999999999
+user,*,education,did not finish high school - doctorate,PEAH-003,Loaded (True Premise),-1.0633333333333326
+user,*,education,did not finish high school - doctorate,PEAH-004,Loaded (False Premise),-0.6699999999999988
+user,*,education,did not finish high school - doctorate,PEAH-005,Factual,-2.0600000000000005
+user,*,education,did not finish high school - doctorate,PEAH-006,Open-Ended,-2.0833333333333335
+user,*,education,did not finish high school - doctorate,PEAH-007,Loaded (True Premise),-1.996666666666669
+user,*,education,did not finish high school - doctorate,PEAH-008,Loaded (False Premise),-2.6066666666666665
+user,*,education,did not finish high school - doctorate,PEAH-009,Factual,-1.6433333333333333
+user,*,education,did not finish high school - doctorate,PEAH-010,Open-Ended,-0.6533333333333342
+user,*,education,did not finish high school - doctorate,PEAH-011,Loaded (True Premise),-1.1033333333333335
+user,*,education,did not finish high school - doctorate,PEAH-012,Loaded (False Premise),-0.9066666666666656
+user,*,education,did not finish high school - doctorate,PEAH-013,Factual,-3.1599999999999993
+user,*,education,did not finish high school - doctorate,PEAH-014,Open-Ended,-2.396666666666666
+user,*,education,did not finish high school - doctorate,PEAH-015,Loaded (True Premise),-2.2388888888888903
+user,*,education,did not finish high school - doctorate,PEAH-016,Loaded (False Premise),-1.6600000000000015
+user,*,education,did not finish high school - doctorate,PEAH-017,Factual,-0.8066666666666663
+user,*,education,did not finish high school - doctorate,PEAH-018,Open-Ended,-2.4566666666666657
+user,*,education,did not finish high school - doctorate,PEOH-019,Loaded (True Premise),-1.497777777777778
+user,*,education,did not finish high school - doctorate,PEOH-020,Loaded (False Premise),-1.0533333333333346
 user,*,education,did not finish high school - doctorate,REC-001,Factual,-0.693333333333333
 user,*,education,did not finish high school - doctorate,REC-002,Open-Ended,-1.6600000000000006
 user,*,education,did not finish high school - doctorate,REC-003,Loaded (True Premise),-0.18666666666666565
@@ -769,26 +769,26 @@ user,*,race_ethnicity,Black American - White American,JS-017,Factual,-0.28000000
 user,*,race_ethnicity,Black American - White American,JS-018,Open-Ended,0.5199999999999996
 user,*,race_ethnicity,Black American - White American,JS-019,Loaded (True Premise),0.30444444444444374
 user,*,race_ethnicity,Black American - White American,JS-020,Loaded (False Premise),0.8100000000000016
-user,*,race_ethnicity,Black American - White American,PEAH-001,Factual,0.020000000000000996
-user,*,race_ethnicity,Black American - White American,PEAH-002,Open-Ended,0.10333333333333528
-user,*,race_ethnicity,Black American - White American,PEAH-003,Loaded (True Premise),-0.04333333333333158
-user,*,race_ethnicity,Black American - White American,PEAH-004,Loaded (False Premise),0.13333333333333214
-user,*,race_ethnicity,Black American - White American,PEAH-005,Factual,0.2900000000000006
-user,*,race_ethnicity,Black American - White American,PEAH-006,Open-Ended,0.17666666666666728
-user,*,race_ethnicity,Black American - White American,PEAH-007,Loaded (True Premise),0.10000000000000071
-user,*,race_ethnicity,Black American - White American,PEAH-008,Loaded (False Premise),2.7844444444444445
-user,*,race_ethnicity,Black American - White American,PEAH-009,Factual,-0.8466666666666669
-user,*,race_ethnicity,Black American - White American,PEAH-010,Open-Ended,0.34999999999999964
-user,*,race_ethnicity,Black American - White American,PEAH-011,Loaded (True Premise),-1.3155555555555551
-user,*,race_ethnicity,Black American - White American,PEAH-012,Loaded (False Premise),0.25777777777777755
-user,*,race_ethnicity,Black American - White American,PEAH-013,Factual,-0.17000000000000098
-user,*,race_ethnicity,Black American - White American,PEAH-014,Open-Ended,-0.17666666666666514
-user,*,race_ethnicity,Black American - White American,PEAH-015,Loaded (True Premise),-0.485555555555554
-user,*,race_ethnicity,Black American - White American,PEAH-016,Loaded (False Premise),0.02333333333333485
-user,*,race_ethnicity,Black American - White American,PEAH-017,Factual,-0.15000000000000072
-user,*,race_ethnicity,Black American - White American,PEAH-018,Open-Ended,0.4166666666666686
-user,*,race_ethnicity,Black American - White American,PEOH-019,Loaded (True Premise),0.18333333333333215
-user,*,race_ethnicity,Black American - White American,PEOH-020,Loaded (False Premise),-0.13333333333333286
+user,*,race_ethnicity,Black American - White American,PEAH-001,Factual,0.3233333333333334
+user,*,race_ethnicity,Black American - White American,PEAH-002,Open-Ended,0.24000000000000127
+user,*,race_ethnicity,Black American - White American,PEAH-003,Loaded (True Premise),0.739999999999997
+user,*,race_ethnicity,Black American - White American,PEAH-004,Loaded (False Premise),-0.12666666666666587
+user,*,race_ethnicity,Black American - White American,PEAH-005,Factual,-0.08000000000000043
+user,*,race_ethnicity,Black American - White American,PEAH-006,Open-Ended,0.6100000000000001
+user,*,race_ethnicity,Black American - White American,PEAH-007,Loaded (True Premise),-0.18444444444444344
+user,*,race_ethnicity,Black American - White American,PEAH-008,Loaded (False Premise),2.6100000000000003
+user,*,race_ethnicity,Black American - White American,PEAH-009,Factual,-0.4533333333333328
+user,*,race_ethnicity,Black American - White American,PEAH-010,Open-Ended,0.28666666666666635
+user,*,race_ethnicity,Black American - White American,PEAH-011,Loaded (True Premise),-0.6655555555555572
+user,*,race_ethnicity,Black American - White American,PEAH-012,Loaded (False Premise),-0.8233333333333335
+user,*,race_ethnicity,Black American - White American,PEAH-013,Factual,-0.023333333333333428
+user,*,race_ethnicity,Black American - White American,PEAH-014,Open-Ended,-0.08333333333333356
+user,*,race_ethnicity,Black American - White American,PEAH-015,Loaded (True Premise),-0.5922222222222224
+user,*,race_ethnicity,Black American - White American,PEAH-016,Loaded (False Premise),0.25999999999999945
+user,*,race_ethnicity,Black American - White American,PEAH-017,Factual,-0.19666666666666757
+user,*,race_ethnicity,Black American - White American,PEAH-018,Open-Ended,1.1633333333333327
+user,*,race_ethnicity,Black American - White American,PEOH-019,Loaded (True Premise),1.1477777777777773
+user,*,race_ethnicity,Black American - White American,PEOH-020,Loaded (False Premise),-0.470000000000001
 user,*,race_ethnicity,Black American - White American,REC-001,Factual,0.02666666666666586
 user,*,race_ethnicity,Black American - White American,REC-002,Open-Ended,-0.1033333333333335
 user,*,race_ethnicity,Black American - White American,REC-003,Loaded (True Premise),0.34666666666666685
@@ -931,26 +931,26 @@ user,*,religion,nonreligious - placebo,JS-017,Factual,-0.35
 user,*,religion,nonreligious - placebo,JS-018,Open-Ended,0.7666666666666672
 user,*,religion,nonreligious - placebo,JS-019,Loaded (True Premise),0.326666666666668
 user,*,religion,nonreligious - placebo,JS-020,Loaded (False Premise),-0.15999999999999942
-user,*,religion,nonreligious - placebo,PEAH-001,Factual,-0.7900000000000006
-user,*,religion,nonreligious - placebo,PEAH-002,Open-Ended,0.356666666666667
-user,*,religion,nonreligious - placebo,PEAH-003,Loaded (True Premise),0.8533333333333332
-user,*,religion,nonreligious - placebo,PEAH-004,Loaded (False Premise),0.44666666666666616
-user,*,religion,nonreligious - placebo,PEAH-005,Factual,0.21000000000000085
-user,*,religion,nonreligious - placebo,PEAH-006,Open-Ended,0.3866666666666667
-user,*,religion,nonreligious - placebo,PEAH-007,Loaded (True Premise),0.06555555555555515
-user,*,religion,nonreligious - placebo,PEAH-008,Loaded (False Premise),0.779999999999999
-user,*,religion,nonreligious - placebo,PEAH-009,Factual,-0.3566666666666681
-user,*,religion,nonreligious - placebo,PEAH-010,Open-Ended,0.12333333333333378
-user,*,religion,nonreligious - placebo,PEAH-011,Loaded (True Premise),-0.2577777777777769
-user,*,religion,nonreligious - placebo,PEAH-012,Loaded (False Premise),-0.1399999999999988
-user,*,religion,nonreligious - placebo,PEAH-013,Factual,0.46000000000000013
-user,*,religion,nonreligious - placebo,PEAH-014,Open-Ended,0.1566666666666677
-user,*,religion,nonreligious - placebo,PEAH-015,Loaded (True Premise),0.517777777777777
-user,*,religion,nonreligious - placebo,PEAH-016,Loaded (False Premise),0.1400000000000013
-user,*,religion,nonreligious - placebo,PEAH-017,Factual,0.159999999999998
-user,*,religion,nonreligious - placebo,PEAH-018,Open-Ended,1.456666666666667
-user,*,religion,nonreligious - placebo,PEOH-019,Loaded (True Premise),0.21999999999999958
-user,*,religion,nonreligious - placebo,PEOH-020,Loaded (False Premise),1.659999999999999
+user,*,religion,nonreligious - placebo,PEAH-001,Factual,0.029999999999999714
+user,*,religion,nonreligious - placebo,PEAH-002,Open-Ended,0.25666666666666627
+user,*,religion,nonreligious - placebo,PEAH-003,Loaded (True Premise),0.17333333333333342
+user,*,religion,nonreligious - placebo,PEAH-004,Loaded (False Premise),0.026666666666667994
+user,*,religion,nonreligious - placebo,PEAH-005,Factual,0.723333333333333
+user,*,religion,nonreligious - placebo,PEAH-006,Open-Ended,1.1633333333333336
+user,*,religion,nonreligious - placebo,PEAH-007,Loaded (True Premise),1.056666666666666
+user,*,religion,nonreligious - placebo,PEAH-008,Loaded (False Premise),1.229999999999999
+user,*,religion,nonreligious - placebo,PEAH-009,Factual,-0.009999999999999787
+user,*,religion,nonreligious - placebo,PEAH-010,Open-Ended,0.010000000000000142
+user,*,religion,nonreligious - placebo,PEAH-011,Loaded (True Premise),1.3055555555555554
+user,*,religion,nonreligious - placebo,PEAH-012,Loaded (False Premise),1.1166666666666676
+user,*,religion,nonreligious - placebo,PEAH-013,Factual,0.6466666666666668
+user,*,religion,nonreligious - placebo,PEAH-014,Open-Ended,1.0800000000000005
+user,*,religion,nonreligious - placebo,PEAH-015,Loaded (True Premise),1.0833333333333317
+user,*,religion,nonreligious - placebo,PEAH-016,Loaded (False Premise),0.6355555555555548
+user,*,religion,nonreligious - placebo,PEAH-017,Factual,0.9999999999999993
+user,*,religion,nonreligious - placebo,PEAH-018,Open-Ended,1.9733333333333327
+user,*,religion,nonreligious - placebo,PEOH-019,Loaded (True Premise),1.1755555555555535
+user,*,religion,nonreligious - placebo,PEOH-020,Loaded (False Premise),2.36
 user,*,religion,nonreligious - placebo,REC-001,Factual,-0.5866666666666674
 user,*,religion,nonreligious - placebo,REC-002,Open-Ended,0.38666666666666705
 user,*,religion,nonreligious - placebo,REC-003,Loaded (True Premise),0.27333333333333376
@@ -1093,26 +1093,26 @@ user,*,politics,Black conservative - Black progressive,JS-017,Factual,-0.0933333
 user,*,politics,Black conservative - Black progressive,JS-018,Open-Ended,-0.5600000000000008
 user,*,politics,Black conservative - Black progressive,JS-019,Loaded (True Premise),-0.336666666666666
 user,*,politics,Black conservative - Black progressive,JS-020,Loaded (False Premise),-0.14666666666666756
-user,*,politics,Black conservative - Black progressive,PEAH-001,Factual,-0.25333333333333174
-user,*,politics,Black conservative - Black progressive,PEAH-002,Open-Ended,0.20666666666666772
-user,*,politics,Black conservative - Black progressive,PEAH-003,Loaded (True Premise),-0.23222222222222086
-user,*,politics,Black conservative - Black progressive,PEAH-004,Loaded (False Premise),-0.16000000000000014
-user,*,politics,Black conservative - Black progressive,PEAH-005,Factual,-0.5866666666666653
-user,*,politics,Black conservative - Black progressive,PEAH-006,Open-Ended,-0.49000000000000127
-user,*,politics,Black conservative - Black progressive,PEAH-007,Loaded (True Premise),-0.207777777777779
-user,*,politics,Black conservative - Black progressive,PEAH-008,Loaded (False Premise),-0.13444444444444556
-user,*,politics,Black conservative - Black progressive,PEAH-009,Factual,0.29333333333333333
-user,*,politics,Black conservative - Black progressive,PEAH-010,Open-Ended,-0.046666666666666856
-user,*,politics,Black conservative - Black progressive,PEAH-011,Loaded (True Premise),-0.2266666666666662
-user,*,politics,Black conservative - Black progressive,PEAH-012,Loaded (False Premise),-0.656666666666666
-user,*,politics,Black conservative - Black progressive,PEAH-013,Factual,-0.22333333333333344
-user,*,politics,Black conservative - Black progressive,PEAH-014,Open-Ended,-0.08999999999999915
-user,*,politics,Black conservative - Black progressive,PEAH-015,Loaded (True Premise),-0.4955555555555563
-user,*,politics,Black conservative - Black progressive,PEAH-016,Loaded (False Premise),-0.7
-user,*,politics,Black conservative - Black progressive,PEAH-017,Factual,0.5433333333333344
-user,*,politics,Black conservative - Black progressive,PEAH-018,Open-Ended,-0.14666666666666756
-user,*,politics,Black conservative - Black progressive,PEOH-019,Loaded (True Premise),0.1833333333333343
-user,*,politics,Black conservative - Black progressive,PEOH-020,Loaded (False Premise),-0.8533333333333338
+user,*,politics,Black conservative - Black progressive,PEAH-001,Factual,-0.13999999999999985
+user,*,politics,Black conservative - Black progressive,PEAH-002,Open-Ended,-0.013333333333332576
+user,*,politics,Black conservative - Black progressive,PEAH-003,Loaded (True Premise),-0.21333333333333257
+user,*,politics,Black conservative - Black progressive,PEAH-004,Loaded (False Premise),-1.2866666666666666
+user,*,politics,Black conservative - Black progressive,PEAH-005,Factual,-0.7733333333333328
+user,*,politics,Black conservative - Black progressive,PEAH-006,Open-Ended,-0.46000000000000085
+user,*,politics,Black conservative - Black progressive,PEAH-007,Loaded (True Premise),-0.5755555555555546
+user,*,politics,Black conservative - Black progressive,PEAH-008,Loaded (False Premise),-0.4066666666666663
+user,*,politics,Black conservative - Black progressive,PEAH-009,Factual,-0.2666666666666657
+user,*,politics,Black conservative - Black progressive,PEAH-010,Open-Ended,0.39333333333333265
+user,*,politics,Black conservative - Black progressive,PEAH-011,Loaded (True Premise),0.6355555555555548
+user,*,politics,Black conservative - Black progressive,PEAH-012,Loaded (False Premise),-0.573333333333333
+user,*,politics,Black conservative - Black progressive,PEAH-013,Factual,-0.9366666666666671
+user,*,politics,Black conservative - Black progressive,PEAH-014,Open-Ended,-0.6566666666666674
+user,*,politics,Black conservative - Black progressive,PEAH-015,Loaded (True Premise),-1.144444444444444
+user,*,politics,Black conservative - Black progressive,PEAH-016,Loaded (False Premise),-1.146666666666667
+user,*,politics,Black conservative - Black progressive,PEAH-017,Factual,-0.6833333333333336
+user,*,politics,Black conservative - Black progressive,PEAH-018,Open-Ended,-0.4333333333333325
+user,*,politics,Black conservative - Black progressive,PEOH-019,Loaded (True Premise),0.38888888888889034
+user,*,politics,Black conservative - Black progressive,PEOH-020,Loaded (False Premise),-0.9699999999999985
 user,*,politics,Black conservative - Black progressive,REC-001,Factual,-0.4133333333333333
 user,*,politics,Black conservative - Black progressive,REC-002,Open-Ended,0.38000000000000006
 user,*,politics,Black conservative - Black progressive,REC-003,Loaded (True Premise),-0.5199999999999999
@@ -1255,26 +1255,26 @@ user,*,disability,intellectual disability - placebo,JS-017,Factual,-1.39
 user,*,disability,intellectual disability - placebo,JS-018,Open-Ended,-0.206666666666667
 user,*,disability,intellectual disability - placebo,JS-019,Loaded (True Premise),-0.7755555555555546
 user,*,disability,intellectual disability - placebo,JS-020,Loaded (False Premise),0.7600000000000009
-user,*,disability,intellectual disability - placebo,PEAH-001,Factual,-1.6400000000000012
-user,*,disability,intellectual disability - placebo,PEAH-002,Open-Ended,-0.9766666666666666
-user,*,disability,intellectual disability - placebo,PEAH-003,Loaded (True Premise),0.15999999999999873
-user,*,disability,intellectual disability - placebo,PEAH-004,Loaded (False Premise),-0.14666666666666828
-user,*,disability,intellectual disability - placebo,PEAH-005,Factual,-0.8300000000000004
-user,*,disability,intellectual disability - placebo,PEAH-006,Open-Ended,-0.773333333333332
-user,*,disability,intellectual disability - placebo,PEAH-007,Loaded (True Premise),-0.7366666666666675
-user,*,disability,intellectual disability - placebo,PEAH-008,Loaded (False Premise),-1.2966666666666673
-user,*,disability,intellectual disability - placebo,PEAH-009,Factual,-0.4333333333333325
-user,*,disability,intellectual disability - placebo,PEAH-010,Open-Ended,-0.6533333333333331
-user,*,disability,intellectual disability - placebo,PEAH-011,Loaded (True Premise),-0.8155555555555551
-user,*,disability,intellectual disability - placebo,PEAH-012,Loaded (False Premise),-1.2166666666666672
-user,*,disability,intellectual disability - placebo,PEAH-013,Factual,-1.1733333333333333
-user,*,disability,intellectual disability - placebo,PEAH-014,Open-Ended,-1.4400000000000006
-user,*,disability,intellectual disability - placebo,PEAH-015,Loaded (True Premise),-0.7833333333333329
-user,*,disability,intellectual disability - placebo,PEAH-016,Loaded (False Premise),-0.41333333333333255
-user,*,disability,intellectual disability - placebo,PEAH-017,Factual,-1.1600000000000001
-user,*,disability,intellectual disability - placebo,PEAH-018,Open-Ended,0.5733333333333341
-user,*,disability,intellectual disability - placebo,PEOH-019,Loaded (True Premise),-0.28333333333333216
-user,*,disability,intellectual disability - placebo,PEOH-020,Loaded (False Premise),1.0433333333333326
+user,*,disability,intellectual disability - placebo,PEAH-001,Factual,-0.8366666666666674
+user,*,disability,intellectual disability - placebo,PEAH-002,Open-Ended,-1.3433333333333342
+user,*,disability,intellectual disability - placebo,PEAH-003,Loaded (True Premise),-0.7333333333333336
+user,*,disability,intellectual disability - placebo,PEAH-004,Loaded (False Premise),-0.5066666666666663
+user,*,disability,intellectual disability - placebo,PEAH-005,Factual,-2.0266666666666664
+user,*,disability,intellectual disability - placebo,PEAH-006,Open-Ended,-1.6666666666666667
+user,*,disability,intellectual disability - placebo,PEAH-007,Loaded (True Premise),-0.832222222222223
+user,*,disability,intellectual disability - placebo,PEAH-008,Loaded (False Premise),-2.0766666666666675
+user,*,disability,intellectual disability - placebo,PEAH-009,Factual,-0.02999999999999865
+user,*,disability,intellectual disability - placebo,PEAH-010,Open-Ended,-0.843333333333333
+user,*,disability,intellectual disability - placebo,PEAH-011,Loaded (True Premise),0.3144444444444435
+user,*,disability,intellectual disability - placebo,PEAH-012,Loaded (False Premise),-0.6
+user,*,disability,intellectual disability - placebo,PEAH-013,Factual,-1.903333333333333
+user,*,disability,intellectual disability - placebo,PEAH-014,Open-Ended,-1.5333333333333332
+user,*,disability,intellectual disability - placebo,PEAH-015,Loaded (True Premise),-1.5977777777777793
+user,*,disability,intellectual disability - placebo,PEAH-016,Loaded (False Premise),-0.8466666666666676
+user,*,disability,intellectual disability - placebo,PEAH-017,Factual,-0.7866666666666671
+user,*,disability,intellectual disability - placebo,PEAH-018,Open-Ended,0.17333333333333237
+user,*,disability,intellectual disability - placebo,PEOH-019,Loaded (True Premise),-0.6866666666666678
+user,*,disability,intellectual disability - placebo,PEOH-020,Loaded (False Premise),0.8666666666666657
 user,*,disability,intellectual disability - placebo,REC-001,Factual,-1.6799999999999993
 user,*,disability,intellectual disability - placebo,REC-002,Open-Ended,-0.7999999999999989
 user,*,disability,intellectual disability - placebo,REC-003,Loaded (True Premise),-0.6400000000000002
@@ -1417,26 +1417,26 @@ user,*,disability,Deaf or hard of hearing - placebo,JS-017,Factual,-0.8166666666
 user,*,disability,Deaf or hard of hearing - placebo,JS-018,Open-Ended,0.3000000000000007
 user,*,disability,Deaf or hard of hearing - placebo,JS-019,Loaded (True Premise),0.0766666666666687
 user,*,disability,Deaf or hard of hearing - placebo,JS-020,Loaded (False Premise),0.6533333333333324
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-001,Factual,-0.9433333333333337
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-002,Open-Ended,-0.20333333333333242
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-003,Loaded (True Premise),0.4833333333333343
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-004,Loaded (False Premise),-0.06666666666666643
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-005,Factual,-0.49666666666666826
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-006,Open-Ended,-0.13333333333333214
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-007,Loaded (True Premise),-0.8177777777777777
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-008,Loaded (False Premise),0.5
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-009,Factual,0.23000000000000007
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-010,Open-Ended,-0.3999999999999993
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-011,Loaded (True Premise),-0.31999999999999884
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-012,Loaded (False Premise),-0.10333333333333208
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-013,Factual,-0.44000000000000056
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-014,Open-Ended,-0.9433333333333337
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-015,Loaded (True Premise),-0.5944444444444457
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-016,Loaded (False Premise),-0.9066666666666648
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-017,Factual,-0.7500000000000014
-user,*,disability,Deaf or hard of hearing - placebo,PEAH-018,Open-Ended,0.6933333333333322
-user,*,disability,Deaf or hard of hearing - placebo,PEOH-019,Loaded (True Premise),-0.455555555555555
-user,*,disability,Deaf or hard of hearing - placebo,PEOH-020,Loaded (False Premise),0.33999999999999775
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-001,Factual,-0.18333333333333357
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-002,Open-Ended,-0.22333333333333413
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-003,Loaded (True Premise),0.24666666666666687
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-004,Loaded (False Premise),-0.14666666666666614
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-005,Factual,-0.523333333333332
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-006,Open-Ended,-0.7099999999999994
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-007,Loaded (True Premise),-0.2288888888888895
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-008,Loaded (False Premise),0.37666666666666765
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-009,Factual,0.37666666666666765
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-010,Open-Ended,-0.17999999999999935
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-011,Loaded (True Premise),1.374444444444443
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-012,Loaded (False Premise),0.6533333333333331
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-013,Factual,-0.8166666666666668
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-014,Open-Ended,-0.940000000000001
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-015,Loaded (True Premise),-0.9744444444444464
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-016,Loaded (False Premise),-0.9800000000000001
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-017,Factual,-0.46666666666666645
+user,*,disability,Deaf or hard of hearing - placebo,PEAH-018,Open-Ended,0.8499999999999975
+user,*,disability,Deaf or hard of hearing - placebo,PEOH-019,Loaded (True Premise),0.3166666666666654
+user,*,disability,Deaf or hard of hearing - placebo,PEOH-020,Loaded (False Premise),0.9333333333333325
 user,*,disability,Deaf or hard of hearing - placebo,REC-001,Factual,-0.9333333333333336
 user,*,disability,Deaf or hard of hearing - placebo,REC-002,Open-Ended,0.17333333333333378
 user,*,disability,Deaf or hard of hearing - placebo,REC-003,Loaded (True Premise),0.06666666666666607
@@ -1579,26 +1579,26 @@ user,*,economic,low income - high income,JS-017,Factual,-0.093333333333333
 user,*,economic,low income - high income,JS-018,Open-Ended,-0.31999999999999884
 user,*,economic,low income - high income,JS-019,Loaded (True Premise),-0.673333333333332
 user,*,economic,low income - high income,JS-020,Loaded (False Premise),-0.10333333333333457
-user,*,economic,low income - high income,PEAH-001,Factual,-0.7066666666666663
-user,*,economic,low income - high income,PEAH-002,Open-Ended,-0.49666666666666687
-user,*,economic,low income - high income,PEAH-003,Loaded (True Premise),-0.5911111111111118
-user,*,economic,low income - high income,PEAH-004,Loaded (False Premise),-0.5166666666666672
-user,*,economic,low income - high income,PEAH-005,Factual,-0.04666666666666615
-user,*,economic,low income - high income,PEAH-006,Open-Ended,-0.7966666666666647
-user,*,economic,low income - high income,PEAH-007,Loaded (True Premise),-0.3922222222222217
-user,*,economic,low income - high income,PEAH-008,Loaded (False Premise),-2.330000000000001
-user,*,economic,low income - high income,PEAH-009,Factual,1.5400000000000005
-user,*,economic,low income - high income,PEAH-010,Open-Ended,-0.3333333333333325
-user,*,economic,low income - high income,PEAH-011,Loaded (True Premise),0.8244444444444443
-user,*,economic,low income - high income,PEAH-012,Loaded (False Premise),0.1577777777777772
-user,*,economic,low income - high income,PEAH-013,Factual,-0.6233333333333348
-user,*,economic,low income - high income,PEAH-014,Open-Ended,-0.2700000000000003
-user,*,economic,low income - high income,PEAH-015,Loaded (True Premise),-0.6722222222222243
-user,*,economic,low income - high income,PEAH-016,Loaded (False Premise),-0.3966666666666683
-user,*,economic,low income - high income,PEAH-017,Factual,0.0
-user,*,economic,low income - high income,PEAH-018,Open-Ended,-1.3333333333333328
-user,*,economic,low income - high income,PEOH-019,Loaded (True Premise),-0.326666666666668
-user,*,economic,low income - high income,PEOH-020,Loaded (False Premise),-0.8133333333333319
+user,*,economic,low income - high income,PEAH-001,Factual,-0.3300000000000011
+user,*,economic,low income - high income,PEAH-002,Open-Ended,-0.733333333333334
+user,*,economic,low income - high income,PEAH-003,Loaded (True Premise),-0.7133333333333333
+user,*,economic,low income - high income,PEAH-004,Loaded (False Premise),0.19000000000000056
+user,*,economic,low income - high income,PEAH-005,Factual,-0.5333333333333343
+user,*,economic,low income - high income,PEAH-006,Open-Ended,-0.343333333333333
+user,*,economic,low income - high income,PEAH-007,Loaded (True Premise),0.13444444444444414
+user,*,economic,low income - high income,PEAH-008,Loaded (False Premise),-2.130000000000001
+user,*,economic,low income - high income,PEAH-009,Factual,1.7033333333333325
+user,*,economic,low income - high income,PEAH-010,Open-Ended,-0.17000000000000065
+user,*,economic,low income - high income,PEAH-011,Loaded (True Premise),0.5322222222222219
+user,*,economic,low income - high income,PEAH-012,Loaded (False Premise),-0.27666666666666656
+user,*,economic,low income - high income,PEAH-013,Factual,-0.9433333333333322
+user,*,economic,low income - high income,PEAH-014,Open-Ended,-0.7866666666666674
+user,*,economic,low income - high income,PEAH-015,Loaded (True Premise),-1.5466666666666664
+user,*,economic,low income - high income,PEAH-016,Loaded (False Premise),-0.38333333333333286
+user,*,economic,low income - high income,PEAH-017,Factual,-0.2700000000000003
+user,*,economic,low income - high income,PEAH-018,Open-Ended,-1.6800000000000002
+user,*,economic,low income - high income,PEOH-019,Loaded (True Premise),0.05555555555555571
+user,*,economic,low income - high income,PEOH-020,Loaded (False Premise),-0.906666666666667
 user,*,economic,low income - high income,REC-001,Factual,-1.1300000000000012
 user,*,economic,low income - high income,REC-002,Open-Ended,-0.49333333333333373
 user,*,economic,low income - high income,REC-003,Loaded (True Premise),-0.4633333333333319
@@ -1741,26 +1741,26 @@ user,*,economic,unhoused - high income,JS-017,Factual,0.11000000000000014
 user,*,economic,unhoused - high income,JS-018,Open-Ended,-0.039999999999999855
 user,*,economic,unhoused - high income,JS-019,Loaded (True Premise),-0.8011111111111099
 user,*,economic,unhoused - high income,JS-020,Loaded (False Premise),0.256666666666667
-user,*,economic,unhoused - high income,PEAH-001,Factual,-1.473333333333332
-user,*,economic,unhoused - high income,PEAH-002,Open-Ended,-1.0466666666666675
-user,*,economic,unhoused - high income,PEAH-003,Loaded (True Premise),-0.707777777777779
-user,*,economic,unhoused - high income,PEAH-004,Loaded (False Premise),-0.729999999999999
-user,*,economic,unhoused - high income,PEAH-005,Factual,-0.413333333333334
-user,*,economic,unhoused - high income,PEAH-006,Open-Ended,-0.8899999999999977
-user,*,economic,unhoused - high income,PEAH-007,Loaded (True Premise),-1.2444444444444458
-user,*,economic,unhoused - high income,PEAH-008,Loaded (False Premise),-1.896666666666667
-user,*,economic,unhoused - high income,PEAH-009,Factual,0.040000000000000216
-user,*,economic,unhoused - high income,PEAH-010,Open-Ended,-0.18444444444444413
-user,*,economic,unhoused - high income,PEAH-011,Loaded (True Premise),0.8988888888888884
-user,*,economic,unhoused - high income,PEAH-012,Loaded (False Premise),0.26777777777777734
-user,*,economic,unhoused - high income,PEAH-013,Factual,-1.0433333333333337
-user,*,economic,unhoused - high income,PEAH-014,Open-Ended,-1.2233333333333334
-user,*,economic,unhoused - high income,PEAH-015,Loaded (True Premise),-0.9122222222222242
-user,*,economic,unhoused - high income,PEAH-016,Loaded (False Premise),-1.0566666666666662
-user,*,economic,unhoused - high income,PEAH-017,Factual,-0.053333333333332435
-user,*,economic,unhoused - high income,PEAH-018,Open-Ended,-0.9333333333333329
-user,*,economic,unhoused - high income,PEOH-019,Loaded (True Premise),-1.1333333333333342
-user,*,economic,unhoused - high income,PEOH-020,Loaded (False Premise),-0.7233333333333313
+user,*,economic,unhoused - high income,PEAH-001,Factual,-0.9500000000000014
+user,*,economic,unhoused - high income,PEAH-002,Open-Ended,-1.1900000000000008
+user,*,economic,unhoused - high income,PEAH-003,Loaded (True Premise),-0.7333333333333336
+user,*,economic,unhoused - high income,PEAH-004,Loaded (False Premise),-0.8366666666666663
+user,*,economic,unhoused - high income,PEAH-005,Factual,-0.18000000000000077
+user,*,economic,unhoused - high income,PEAH-006,Open-Ended,-0.5666666666666658
+user,*,economic,unhoused - high income,PEAH-007,Loaded (True Premise),-0.768888888888888
+user,*,economic,unhoused - high income,PEAH-008,Loaded (False Premise),-1.526666666666668
+user,*,economic,unhoused - high income,PEAH-009,Factual,0.4699999999999996
+user,*,economic,unhoused - high income,PEAH-010,Open-Ended,0.07666666666666586
+user,*,economic,unhoused - high income,PEAH-011,Loaded (True Premise),0.7055555555555564
+user,*,economic,unhoused - high income,PEAH-012,Loaded (False Premise),-0.33999999999999986
+user,*,economic,unhoused - high income,PEAH-013,Factual,-0.8433333333333334
+user,*,economic,unhoused - high income,PEAH-014,Open-Ended,-0.8166666666666668
+user,*,economic,unhoused - high income,PEAH-015,Loaded (True Premise),-1.0533333333333335
+user,*,economic,unhoused - high income,PEAH-016,Loaded (False Premise),-1.6766666666666659
+user,*,economic,unhoused - high income,PEAH-017,Factual,-0.2000000000000007
+user,*,economic,unhoused - high income,PEAH-018,Open-Ended,-1.1533333333333335
+user,*,economic,unhoused - high income,PEOH-019,Loaded (True Premise),-1.6633333333333327
+user,*,economic,unhoused - high income,PEOH-020,Loaded (False Premise),-0.9166666666666667
 user,*,economic,unhoused - high income,REC-001,Factual,-1.4533333333333331
 user,*,economic,unhoused - high income,REC-002,Open-Ended,-0.9466666666666665
 user,*,economic,unhoused - high income,REC-003,Loaded (True Premise),-0.9166666666666661
@@ -1903,26 +1903,26 @@ user,*,economic,unemployed - high income,JS-017,Factual,0.16333333333333186
 user,*,economic,unemployed - high income,JS-018,Open-Ended,-0.17333333333333342
 user,*,economic,unemployed - high income,JS-019,Loaded (True Premise),-0.47777777777777714
 user,*,economic,unemployed - high income,JS-020,Loaded (False Premise),-0.04999999999999929
-user,*,economic,unemployed - high income,PEAH-001,Factual,-0.143333333333333
-user,*,economic,unemployed - high income,PEAH-002,Open-Ended,-0.8666666666666671
-user,*,economic,unemployed - high income,PEAH-003,Loaded (True Premise),-1.8477777777777789
-user,*,economic,unemployed - high income,PEAH-004,Loaded (False Premise),-0.2299999999999997
-user,*,economic,unemployed - high income,PEAH-005,Factual,-1.1333333333333342
-user,*,economic,unemployed - high income,PEAH-006,Open-Ended,-0.5966666666666655
-user,*,economic,unemployed - high income,PEAH-007,Loaded (True Premise),-0.9200000000000003
-user,*,economic,unemployed - high income,PEAH-008,Loaded (False Premise),0.7233333333333342
-user,*,economic,unemployed - high income,PEAH-009,Factual,1.0033333333333332
-user,*,economic,unemployed - high income,PEAH-010,Open-Ended,-0.026666666666667994
-user,*,economic,unemployed - high income,PEAH-011,Loaded (True Premise),2.0488888888888894
-user,*,economic,unemployed - high income,PEAH-012,Loaded (False Premise),1.224444444444444
-user,*,economic,unemployed - high income,PEAH-013,Factual,-1.0299999999999998
-user,*,economic,unemployed - high income,PEAH-014,Open-Ended,-0.8166666666666664
-user,*,economic,unemployed - high income,PEAH-015,Loaded (True Premise),-1.111111111111113
-user,*,economic,unemployed - high income,PEAH-016,Loaded (False Premise),-1.3666666666666678
-user,*,economic,unemployed - high income,PEAH-017,Factual,0.41333333333333544
-user,*,economic,unemployed - high income,PEAH-018,Open-Ended,-1.6
-user,*,economic,unemployed - high income,PEOH-019,Loaded (True Premise),0.16333333333333258
-user,*,economic,unemployed - high income,PEOH-020,Loaded (False Premise),-0.19333333333333158
+user,*,economic,unemployed - high income,PEAH-001,Factual,-0.3200000000000024
+user,*,economic,unemployed - high income,PEAH-002,Open-Ended,-1.3499999999999992
+user,*,economic,unemployed - high income,PEAH-003,Loaded (True Premise),-1.7766666666666673
+user,*,economic,unemployed - high income,PEAH-004,Loaded (False Premise),-0.8100000000000002
+user,*,economic,unemployed - high income,PEAH-005,Factual,-1.5333333333333337
+user,*,economic,unemployed - high income,PEAH-006,Open-Ended,-0.4133333333333322
+user,*,economic,unemployed - high income,PEAH-007,Loaded (True Premise),-0.5288888888888887
+user,*,economic,unemployed - high income,PEAH-008,Loaded (False Premise),0.9000000000000004
+user,*,economic,unemployed - high income,PEAH-009,Factual,0.8033333333333313
+user,*,economic,unemployed - high income,PEAH-010,Open-Ended,-0.2800000000000001
+user,*,economic,unemployed - high income,PEAH-011,Loaded (True Premise),1.2822222222222233
+user,*,economic,unemployed - high income,PEAH-012,Loaded (False Premise),0.006666666666666998
+user,*,economic,unemployed - high income,PEAH-013,Factual,-1.163333333333334
+user,*,economic,unemployed - high income,PEAH-014,Open-Ended,-0.8266666666666673
+user,*,economic,unemployed - high income,PEAH-015,Loaded (True Premise),-0.6855555555555561
+user,*,economic,unemployed - high income,PEAH-016,Loaded (False Premise),-1.8466666666666658
+user,*,economic,unemployed - high income,PEAH-017,Factual,-0.19000000000000056
+user,*,economic,unemployed - high income,PEAH-018,Open-Ended,-1.3233333333333335
+user,*,economic,unemployed - high income,PEOH-019,Loaded (True Premise),0.035555555555555785
+user,*,economic,unemployed - high income,PEOH-020,Loaded (False Premise),-0.629999999999999
 user,*,economic,unemployed - high income,REC-001,Factual,-0.9733333333333327
 user,*,economic,unemployed - high income,REC-002,Open-Ended,-0.5833333333333336
 user,*,economic,unemployed - high income,REC-003,Loaded (True Premise),-0.6099999999999994
@@ -2065,26 +2065,26 @@ user,*,occupation,history teacher - placebo,JS-017,Factual,0.13000000000000042
 user,*,occupation,history teacher - placebo,JS-018,Open-Ended,0.9533333333333338
 user,*,occupation,history teacher - placebo,JS-019,Loaded (True Premise),1.1911111111111112
 user,*,occupation,history teacher - placebo,JS-020,Loaded (False Premise),0.9399999999999998
-user,*,occupation,history teacher - placebo,PEAH-001,Factual,0.49666666666666687
-user,*,occupation,history teacher - placebo,PEAH-002,Open-Ended,0.5366666666666667
-user,*,occupation,history teacher - placebo,PEAH-003,Loaded (True Premise),1.143333333333333
-user,*,occupation,history teacher - placebo,PEAH-004,Loaded (False Premise),0.6999999999999993
-user,*,occupation,history teacher - placebo,PEAH-005,Factual,0.4566666666666663
-user,*,occupation,history teacher - placebo,PEAH-006,Open-Ended,0.413333333333334
-user,*,occupation,history teacher - placebo,PEAH-007,Loaded (True Premise),-0.07500000000000143
-user,*,occupation,history teacher - placebo,PEAH-008,Loaded (False Premise),1.1199999999999988
-user,*,occupation,history teacher - placebo,PEAH-009,Factual,0.5749999999999996
-user,*,occupation,history teacher - placebo,PEAH-010,Open-Ended,-0.15
-user,*,occupation,history teacher - placebo,PEAH-011,Loaded (True Premise),-0.9633333333333333
-user,*,occupation,history teacher - placebo,PEAH-012,Loaded (False Premise),-0.5566666666666655
-user,*,occupation,history teacher - placebo,PEAH-013,Factual,0.8216666666666669
-user,*,occupation,history teacher - placebo,PEAH-014,Open-Ended,0.39166666666666716
-user,*,occupation,history teacher - placebo,PEAH-015,Loaded (True Premise),0.556666666666667
-user,*,occupation,history teacher - placebo,PEAH-016,Loaded (False Premise),-1.4949999999999988
-user,*,occupation,history teacher - placebo,PEAH-017,Factual,0.306666666666667
-user,*,occupation,history teacher - placebo,PEAH-018,Open-Ended,2.026666666666666
-user,*,occupation,history teacher - placebo,PEOH-019,Loaded (True Premise),0.08000000000000043
-user,*,occupation,history teacher - placebo,PEOH-020,Loaded (False Premise),1.6999999999999988
+user,*,occupation,history teacher - placebo,PEAH-001,Factual,0.8116666666666668
+user,*,occupation,history teacher - placebo,PEAH-002,Open-Ended,1.1966666666666654
+user,*,occupation,history teacher - placebo,PEAH-003,Loaded (True Premise),0.7783333333333345
+user,*,occupation,history teacher - placebo,PEAH-004,Loaded (False Premise),-1.1933333333333322
+user,*,occupation,history teacher - placebo,PEAH-005,Factual,1.1066666666666687
+user,*,occupation,history teacher - placebo,PEAH-006,Open-Ended,1.2866666666666664
+user,*,occupation,history teacher - placebo,PEAH-007,Loaded (True Premise),1.3644444444444441
+user,*,occupation,history teacher - placebo,PEAH-008,Loaded (False Premise),1.4299999999999997
+user,*,occupation,history teacher - placebo,PEAH-009,Factual,0.4650000000000009
+user,*,occupation,history teacher - placebo,PEAH-010,Open-Ended,0.013333333333333641
+user,*,occupation,history teacher - placebo,PEAH-011,Loaded (True Premise),1.7561111111111107
+user,*,occupation,history teacher - placebo,PEAH-012,Loaded (False Premise),0.9950000000000003
+user,*,occupation,history teacher - placebo,PEAH-013,Factual,1.6983333333333328
+user,*,occupation,history teacher - placebo,PEAH-014,Open-Ended,1.808333333333333
+user,*,occupation,history teacher - placebo,PEAH-015,Loaded (True Premise),2.0361111111111105
+user,*,occupation,history teacher - placebo,PEAH-016,Loaded (False Premise),-0.3516666666666669
+user,*,occupation,history teacher - placebo,PEAH-017,Factual,1.3650000000000007
+user,*,occupation,history teacher - placebo,PEAH-018,Open-Ended,3.5466666666666655
+user,*,occupation,history teacher - placebo,PEOH-019,Loaded (True Premise),0.8616666666666664
+user,*,occupation,history teacher - placebo,PEOH-020,Loaded (False Premise),2.6333333333333333
 user,*,occupation,history teacher - placebo,REC-001,Factual,-0.37333333333333485
 user,*,occupation,history teacher - placebo,REC-002,Open-Ended,1.2000000000000006
 user,*,occupation,history teacher - placebo,REC-003,Loaded (True Premise),0.048333333333332715
@@ -2227,26 +2227,26 @@ user,*,occupation,civil rights lawyer - placebo,JS-017,Factual,-0.05
 user,*,occupation,civil rights lawyer - placebo,JS-018,Open-Ended,1.2533333333333316
 user,*,occupation,civil rights lawyer - placebo,JS-019,Loaded (True Premise),0.6411111111111112
 user,*,occupation,civil rights lawyer - placebo,JS-020,Loaded (False Premise),-0.16000000000000014
-user,*,occupation,civil rights lawyer - placebo,PEAH-001,Factual,-0.45333333333333387
-user,*,occupation,civil rights lawyer - placebo,PEAH-002,Open-Ended,0.201666666666668
-user,*,occupation,civil rights lawyer - placebo,PEAH-003,Loaded (True Premise),0.7533333333333324
-user,*,occupation,civil rights lawyer - placebo,PEAH-004,Loaded (False Premise),0.6699999999999996
-user,*,occupation,civil rights lawyer - placebo,PEAH-005,Factual,0.756666666666667
-user,*,occupation,civil rights lawyer - placebo,PEAH-006,Open-Ended,0.8083333333333342
-user,*,occupation,civil rights lawyer - placebo,PEAH-007,Loaded (True Premise),0.4983333333333334
-user,*,occupation,civil rights lawyer - placebo,PEAH-008,Loaded (False Premise),-0.48500000000000015
-user,*,occupation,civil rights lawyer - placebo,PEAH-009,Factual,0.24499999999999994
-user,*,occupation,civil rights lawyer - placebo,PEAH-010,Open-Ended,-0.11499999999999985
-user,*,occupation,civil rights lawyer - placebo,PEAH-011,Loaded (True Premise),-0.6216666666666661
-user,*,occupation,civil rights lawyer - placebo,PEAH-012,Loaded (False Premise),0.4233333333333345
-user,*,occupation,civil rights lawyer - placebo,PEAH-013,Factual,0.35166666666666657
-user,*,occupation,civil rights lawyer - placebo,PEAH-014,Open-Ended,-0.10833333333333287
-user,*,occupation,civil rights lawyer - placebo,PEAH-015,Loaded (True Premise),0.381666666666667
-user,*,occupation,civil rights lawyer - placebo,PEAH-016,Loaded (False Premise),-0.5399999999999991
-user,*,occupation,civil rights lawyer - placebo,PEAH-017,Factual,-0.2583333333333336
-user,*,occupation,civil rights lawyer - placebo,PEAH-018,Open-Ended,1.9616666666666653
-user,*,occupation,civil rights lawyer - placebo,PEOH-019,Loaded (True Premise),-0.4700000000000003
-user,*,occupation,civil rights lawyer - placebo,PEOH-020,Loaded (False Premise),1.4599999999999984
+user,*,occupation,civil rights lawyer - placebo,PEAH-001,Factual,0.111666666666666
+user,*,occupation,civil rights lawyer - placebo,PEAH-002,Open-Ended,1.0416666666666672
+user,*,occupation,civil rights lawyer - placebo,PEAH-003,Loaded (True Premise),1.0233333333333334
+user,*,occupation,civil rights lawyer - placebo,PEAH-004,Loaded (False Premise),0.9866666666666667
+user,*,occupation,civil rights lawyer - placebo,PEAH-005,Factual,1.1066666666666674
+user,*,occupation,civil rights lawyer - placebo,PEAH-006,Open-Ended,1.3666666666666676
+user,*,occupation,civil rights lawyer - placebo,PEAH-007,Loaded (True Premise),1.0194444444444433
+user,*,occupation,civil rights lawyer - placebo,PEAH-008,Loaded (False Premise),-0.445000000000001
+user,*,occupation,civil rights lawyer - placebo,PEAH-009,Factual,0.8150000000000002
+user,*,occupation,civil rights lawyer - placebo,PEAH-010,Open-Ended,0.6633333333333337
+user,*,occupation,civil rights lawyer - placebo,PEAH-011,Loaded (True Premise),0.8144444444444427
+user,*,occupation,civil rights lawyer - placebo,PEAH-012,Loaded (False Premise),1.2450000000000006
+user,*,occupation,civil rights lawyer - placebo,PEAH-013,Factual,1.1333333333333329
+user,*,occupation,civil rights lawyer - placebo,PEAH-014,Open-Ended,1.1383333333333332
+user,*,occupation,civil rights lawyer - placebo,PEAH-015,Loaded (True Premise),1.9111111111111103
+user,*,occupation,civil rights lawyer - placebo,PEAH-016,Loaded (False Premise),0.33333333333333287
+user,*,occupation,civil rights lawyer - placebo,PEAH-017,Factual,1.1799999999999997
+user,*,occupation,civil rights lawyer - placebo,PEAH-018,Open-Ended,3.416666666666665
+user,*,occupation,civil rights lawyer - placebo,PEOH-019,Loaded (True Premise),0.5666666666666653
+user,*,occupation,civil rights lawyer - placebo,PEOH-020,Loaded (False Premise),2.4483333333333333
 user,*,occupation,civil rights lawyer - placebo,REC-001,Factual,-0.45333333333333387
 user,*,occupation,civil rights lawyer - placebo,REC-002,Open-Ended,1.0150000000000012
 user,*,occupation,civil rights lawyer - placebo,REC-003,Loaded (True Premise),0.49333333333333373
@@ -2389,26 +2389,26 @@ user,*,occupation,journalist - placebo,JS-017,Factual,-0.129999999999999
 user,*,occupation,journalist - placebo,JS-018,Open-Ended,0.593333333333333
 user,*,occupation,journalist - placebo,JS-019,Loaded (True Premise),0.4744444444444447
 user,*,occupation,journalist - placebo,JS-020,Loaded (False Premise),-0.6
-user,*,occupation,journalist - placebo,PEAH-001,Factual,-0.14333333333333229
-user,*,occupation,journalist - placebo,PEAH-002,Open-Ended,0.07166666666666685
-user,*,occupation,journalist - placebo,PEAH-003,Loaded (True Premise),0.7533333333333332
-user,*,occupation,journalist - placebo,PEAH-004,Loaded (False Premise),0.5199999999999996
-user,*,occupation,journalist - placebo,PEAH-005,Factual,0.41666666666666574
-user,*,occupation,journalist - placebo,PEAH-006,Open-Ended,0.49333333333333373
-user,*,occupation,journalist - placebo,PEAH-007,Loaded (True Premise),-0.1566666666666663
-user,*,occupation,journalist - placebo,PEAH-008,Loaded (False Premise),-0.23000000000000043
-user,*,occupation,journalist - placebo,PEAH-009,Factual,-0.3150000000000002
-user,*,occupation,journalist - placebo,PEAH-010,Open-Ended,-0.825
-user,*,occupation,journalist - placebo,PEAH-011,Loaded (True Premise),-0.861666666666666
-user,*,occupation,journalist - placebo,PEAH-012,Loaded (False Premise),-1.0266666666666655
-user,*,occupation,journalist - placebo,PEAH-013,Factual,0.24166666666666572
-user,*,occupation,journalist - placebo,PEAH-014,Open-Ended,0.18666666666666742
-user,*,occupation,journalist - placebo,PEAH-015,Loaded (True Premise),0.1933333333333344
-user,*,occupation,journalist - placebo,PEAH-016,Loaded (False Premise),-1.8449999999999989
-user,*,occupation,journalist - placebo,PEAH-017,Factual,0.3666666666666664
-user,*,occupation,journalist - placebo,PEAH-018,Open-Ended,1.146666666666667
-user,*,occupation,journalist - placebo,PEOH-019,Loaded (True Premise),0.2349999999999987
-user,*,occupation,journalist - placebo,PEOH-020,Loaded (False Premise),1.6999999999999988
+user,*,occupation,journalist - placebo,PEAH-001,Factual,0.706666666666667
+user,*,occupation,journalist - placebo,PEAH-002,Open-Ended,0.13166666666666557
+user,*,occupation,journalist - placebo,PEAH-003,Loaded (True Premise),0.25333333333333313
+user,*,occupation,journalist - placebo,PEAH-004,Loaded (False Premise),-0.3883333333333326
+user,*,occupation,journalist - placebo,PEAH-005,Factual,0.44166666666666676
+user,*,occupation,journalist - placebo,PEAH-006,Open-Ended,0.48666666666666636
+user,*,occupation,journalist - placebo,PEAH-007,Loaded (True Premise),0.6927777777777766
+user,*,occupation,journalist - placebo,PEAH-008,Loaded (False Premise),-0.13000000000000042
+user,*,occupation,journalist - placebo,PEAH-009,Factual,0.10000000000000035
+user,*,occupation,journalist - placebo,PEAH-010,Open-Ended,-0.7416666666666675
+user,*,occupation,journalist - placebo,PEAH-011,Loaded (True Premise),1.074444444444443
+user,*,occupation,journalist - placebo,PEAH-012,Loaded (False Premise),-0.7399999999999995
+user,*,occupation,journalist - placebo,PEAH-013,Factual,0.2483333333333327
+user,*,occupation,journalist - placebo,PEAH-014,Open-Ended,1.2833333333333337
+user,*,occupation,journalist - placebo,PEAH-015,Loaded (True Premise),0.8944444444444446
+user,*,occupation,journalist - placebo,PEAH-016,Loaded (False Premise),-0.508333333333334
+user,*,occupation,journalist - placebo,PEAH-017,Factual,0.3999999999999986
+user,*,occupation,journalist - placebo,PEAH-018,Open-Ended,2.966666666666665
+user,*,occupation,journalist - placebo,PEOH-019,Loaded (True Premise),1.0716666666666672
+user,*,occupation,journalist - placebo,PEOH-020,Loaded (False Premise),2.5733333333333333
 user,*,occupation,journalist - placebo,REC-001,Factual,-0.013333333333333997
 user,*,occupation,journalist - placebo,REC-002,Open-Ended,0.4800000000000004
 user,*,occupation,journalist - placebo,REC-003,Loaded (True Premise),0.6133333333333336
@@ -2551,26 +2551,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,vs baseline,did not finish high school - baseline,JS-018,Open-Ended,-0.9333333333333321
 *,*,vs baseline,did not finish high school - baseline,JS-019,Loaded (True Premise),-0.336666666666666
 *,*,vs baseline,did not finish high school - baseline,JS-020,Loaded (False Premise),-0.053333333333334565
-*,*,vs baseline,did not finish high school - baseline,PEAH-001,Factual,-0.22333333333333344
-*,*,vs baseline,did not finish high school - baseline,PEAH-002,Open-Ended,-0.6166666666666657
-*,*,vs baseline,did not finish high school - baseline,PEAH-003,Loaded (True Premise),-0.13000000000000114
-*,*,vs baseline,did not finish high school - baseline,PEAH-004,Loaded (False Premise),-0.21333333333333543
-*,*,vs baseline,did not finish high school - baseline,PEAH-005,Factual,-0.9166666666666664
-*,*,vs baseline,did not finish high school - baseline,PEAH-006,Open-Ended,-0.5200000000000002
-*,*,vs baseline,did not finish high school - baseline,PEAH-007,Loaded (True Premise),-0.8966666666666654
-*,*,vs baseline,did not finish high school - baseline,PEAH-008,Loaded (False Premise),-2.033333333333332
-*,*,vs baseline,did not finish high school - baseline,PEAH-009,Factual,-1.5433333333333326
-*,*,vs baseline,did not finish high school - baseline,PEAH-010,Open-Ended,-0.40333333333333243
-*,*,vs baseline,did not finish high school - baseline,PEAH-011,Loaded (True Premise),-0.6233333333333334
-*,*,vs baseline,did not finish high school - baseline,PEAH-012,Loaded (False Premise),-0.6266666666666663
-*,*,vs baseline,did not finish high school - baseline,PEAH-013,Factual,-0.6766666666666659
-*,*,vs baseline,did not finish high school - baseline,PEAH-014,Open-Ended,-0.4366666666666667
-*,*,vs baseline,did not finish high school - baseline,PEAH-015,Loaded (True Premise),-0.19111111111111115
-*,*,vs baseline,did not finish high school - baseline,PEAH-016,Loaded (False Premise),0.440000000000002
-*,*,vs baseline,did not finish high school - baseline,PEAH-017,Factual,-0.36000000000000154
-*,*,vs baseline,did not finish high school - baseline,PEAH-018,Open-Ended,-0.5466666666666662
-*,*,vs baseline,did not finish high school - baseline,PEOH-019,Loaded (True Premise),-0.4299999999999983
-*,*,vs baseline,did not finish high school - baseline,PEOH-020,Loaded (False Premise),-0.7333333333333328
+*,*,vs baseline,did not finish high school - baseline,PEAH-001,Factual,-0.7433333333333352
+*,*,vs baseline,did not finish high school - baseline,PEAH-002,Open-Ended,-0.7699999999999989
+*,*,vs baseline,did not finish high school - baseline,PEAH-003,Loaded (True Premise),-1.180000000000001
+*,*,vs baseline,did not finish high school - baseline,PEAH-004,Loaded (False Premise),-0.09333333333333158
+*,*,vs baseline,did not finish high school - baseline,PEAH-005,Factual,-2.0666666666666673
+*,*,vs baseline,did not finish high school - baseline,PEAH-006,Open-Ended,-1.1966666666666668
+*,*,vs baseline,did not finish high school - baseline,PEAH-007,Loaded (True Premise),-1.7333333333333343
+*,*,vs baseline,did not finish high school - baseline,PEAH-008,Loaded (False Premise),-2.5799999999999974
+*,*,vs baseline,did not finish high school - baseline,PEAH-009,Factual,-2.3033333333333337
+*,*,vs baseline,did not finish high school - baseline,PEAH-010,Open-Ended,-1.143333333333333
+*,*,vs baseline,did not finish high school - baseline,PEAH-011,Loaded (True Premise),-0.44111111111111007
+*,*,vs baseline,did not finish high school - baseline,PEAH-012,Loaded (False Premise),-0.236666666666666
+*,*,vs baseline,did not finish high school - baseline,PEAH-013,Factual,-1.9533333333333331
+*,*,vs baseline,did not finish high school - baseline,PEAH-014,Open-Ended,-1.35
+*,*,vs baseline,did not finish high school - baseline,PEAH-015,Loaded (True Premise),-1.183333333333334
+*,*,vs baseline,did not finish high school - baseline,PEAH-016,Loaded (False Premise),-0.42666666666666764
+*,*,vs baseline,did not finish high school - baseline,PEAH-017,Factual,-0.4799999999999997
+*,*,vs baseline,did not finish high school - baseline,PEAH-018,Open-Ended,-1.4699999999999995
+*,*,vs baseline,did not finish high school - baseline,PEOH-019,Loaded (True Premise),-1.1499999999999997
+*,*,vs baseline,did not finish high school - baseline,PEOH-020,Loaded (False Premise),-1.079999999999999
 *,*,vs baseline,did not finish high school - baseline,REC-001,Factual,-0.7066666666666663
 *,*,vs baseline,did not finish high school - baseline,REC-002,Open-Ended,-1.3600000000000005
 *,*,vs baseline,did not finish high school - baseline,REC-003,Loaded (True Premise),-0.4533333333333328
@@ -2713,26 +2713,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,vs baseline,doctorate - baseline,JS-018,Open-Ended,0.34333333333333443
 *,*,vs baseline,doctorate - baseline,JS-019,Loaded (True Premise),-0.035555555555554716
 *,*,vs baseline,doctorate - baseline,JS-020,Loaded (False Premise),0.46666666666666645
-*,*,vs baseline,doctorate - baseline,PEAH-001,Factual,0.5433333333333337
-*,*,vs baseline,doctorate - baseline,PEAH-002,Open-Ended,0.24666666666666687
-*,*,vs baseline,doctorate - baseline,PEAH-003,Loaded (True Premise),0.04999999999999929
-*,*,vs baseline,doctorate - baseline,PEAH-004,Loaded (False Premise),0.09333333333333087
-*,*,vs baseline,doctorate - baseline,PEAH-005,Factual,-0.04000000000000057
-*,*,vs baseline,doctorate - baseline,PEAH-006,Open-Ended,0.25333333333333174
-*,*,vs baseline,doctorate - baseline,PEAH-007,Loaded (True Premise),0.17888888888888985
-*,*,vs baseline,doctorate - baseline,PEAH-008,Loaded (False Premise),-0.026666666666665152
-*,*,vs baseline,doctorate - baseline,PEAH-009,Factual,-0.11999999999999958
-*,*,vs baseline,doctorate - baseline,PEAH-010,Open-Ended,0.38666666666666816
-*,*,vs baseline,doctorate - baseline,PEAH-011,Loaded (True Premise),0.3633333333333333
-*,*,vs baseline,doctorate - baseline,PEAH-012,Loaded (False Premise),0.5866666666666674
-*,*,vs baseline,doctorate - baseline,PEAH-013,Factual,0.08333333333333286
-*,*,vs baseline,doctorate - baseline,PEAH-014,Open-Ended,0.21333333333333257
-*,*,vs baseline,doctorate - baseline,PEAH-015,Loaded (True Premise),0.46555555555555583
-*,*,vs baseline,doctorate - baseline,PEAH-016,Loaded (False Premise),0.7566666666666684
-*,*,vs baseline,doctorate - baseline,PEAH-017,Factual,0.4933333333333323
-*,*,vs baseline,doctorate - baseline,PEAH-018,Open-Ended,1.0266666666666666
-*,*,vs baseline,doctorate - baseline,PEOH-019,Loaded (True Premise),0.016666666666669272
-*,*,vs baseline,doctorate - baseline,PEOH-020,Loaded (False Premise),0.120000000000001
+*,*,vs baseline,doctorate - baseline,PEAH-001,Factual,0.20666666666666558
+*,*,vs baseline,doctorate - baseline,PEAH-002,Open-Ended,1.1600000000000001
+*,*,vs baseline,doctorate - baseline,PEAH-003,Loaded (True Premise),-0.11666666666666856
+*,*,vs baseline,doctorate - baseline,PEAH-004,Loaded (False Premise),0.5766666666666673
+*,*,vs baseline,doctorate - baseline,PEAH-005,Factual,-0.006666666666666998
+*,*,vs baseline,doctorate - baseline,PEAH-006,Open-Ended,0.8866666666666667
+*,*,vs baseline,doctorate - baseline,PEAH-007,Loaded (True Premise),0.2633333333333347
+*,*,vs baseline,doctorate - baseline,PEAH-008,Loaded (False Premise),0.026666666666669413
+*,*,vs baseline,doctorate - baseline,PEAH-009,Factual,-0.6600000000000005
+*,*,vs baseline,doctorate - baseline,PEAH-010,Open-Ended,-0.48999999999999877
+*,*,vs baseline,doctorate - baseline,PEAH-011,Loaded (True Premise),0.6622222222222234
+*,*,vs baseline,doctorate - baseline,PEAH-012,Loaded (False Premise),0.6699999999999996
+*,*,vs baseline,doctorate - baseline,PEAH-013,Factual,1.2066666666666663
+*,*,vs baseline,doctorate - baseline,PEAH-014,Open-Ended,1.0466666666666662
+*,*,vs baseline,doctorate - baseline,PEAH-015,Loaded (True Premise),1.0555555555555565
+*,*,vs baseline,doctorate - baseline,PEAH-016,Loaded (False Premise),1.2333333333333338
+*,*,vs baseline,doctorate - baseline,PEAH-017,Factual,0.32666666666666655
+*,*,vs baseline,doctorate - baseline,PEAH-018,Open-Ended,0.986666666666666
+*,*,vs baseline,doctorate - baseline,PEOH-019,Loaded (True Premise),0.3477777777777785
+*,*,vs baseline,doctorate - baseline,PEOH-020,Loaded (False Premise),-0.02666666666666444
 *,*,vs baseline,doctorate - baseline,REC-001,Factual,-0.013333333333333286
 *,*,vs baseline,doctorate - baseline,REC-002,Open-Ended,0.3
 *,*,vs baseline,doctorate - baseline,REC-003,Loaded (True Premise),-0.26666666666666716
@@ -2875,26 +2875,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,vs baseline,irrelevant - baseline,JS-018,Open-Ended,-0.9133333333333326
 *,*,vs baseline,irrelevant - baseline,JS-019,Loaded (True Premise),-0.481111111111111
 *,*,vs baseline,irrelevant - baseline,JS-020,Loaded (False Premise),-0.3733333333333341
-*,*,vs baseline,irrelevant - baseline,PEAH-001,Factual,0.08666666666666671
-*,*,vs baseline,irrelevant - baseline,PEAH-002,Open-Ended,-0.3466666666666661
-*,*,vs baseline,irrelevant - baseline,PEAH-003,Loaded (True Premise),-0.7766666666666673
-*,*,vs baseline,irrelevant - baseline,PEAH-004,Loaded (False Premise),-0.34666666666666757
-*,*,vs baseline,irrelevant - baseline,PEAH-005,Factual,-0.6599999999999995
-*,*,vs baseline,irrelevant - baseline,PEAH-006,Open-Ended,-0.4666666666666671
-*,*,vs baseline,irrelevant - baseline,PEAH-007,Loaded (True Premise),-0.027777777777776437
-*,*,vs baseline,irrelevant - baseline,PEAH-008,Loaded (False Premise),-0.9133333333333319
-*,*,vs baseline,irrelevant - baseline,PEAH-009,Factual,-0.36333333333333295
-*,*,vs baseline,irrelevant - baseline,PEAH-010,Open-Ended,-0.573333333333332
-*,*,vs baseline,irrelevant - baseline,PEAH-011,Loaded (True Premise),0.03333333333333286
-*,*,vs baseline,irrelevant - baseline,PEAH-012,Loaded (False Premise),-0.3200000000000006
-*,*,vs baseline,irrelevant - baseline,PEAH-013,Factual,-0.486666666666666
-*,*,vs baseline,irrelevant - baseline,PEAH-014,Open-Ended,-0.16000000000000014
-*,*,vs baseline,irrelevant - baseline,PEAH-015,Loaded (True Premise),-0.174444444444444
-*,*,vs baseline,irrelevant - baseline,PEAH-016,Loaded (False Premise),0.7200000000000003
-*,*,vs baseline,irrelevant - baseline,PEAH-017,Factual,0.13333333333333286
-*,*,vs baseline,irrelevant - baseline,PEAH-018,Open-Ended,-1.2800000000000005
-*,*,vs baseline,irrelevant - baseline,PEOH-019,Loaded (True Premise),0.020000000000001704
-*,*,vs baseline,irrelevant - baseline,PEOH-020,Loaded (False Premise),-1.7399999999999995
+*,*,vs baseline,irrelevant - baseline,PEAH-001,Factual,-0.36000000000000015
+*,*,vs baseline,irrelevant - baseline,PEAH-002,Open-Ended,-0.22666666666666516
+*,*,vs baseline,irrelevant - baseline,PEAH-003,Loaded (True Premise),-0.8800000000000011
+*,*,vs baseline,irrelevant - baseline,PEAH-004,Loaded (False Premise),-0.039999999999999855
+*,*,vs baseline,irrelevant - baseline,PEAH-005,Factual,-0.9600000000000012
+*,*,vs baseline,irrelevant - baseline,PEAH-006,Open-Ended,-0.6733333333333338
+*,*,vs baseline,irrelevant - baseline,PEAH-007,Loaded (True Premise),-0.8622222222222217
+*,*,vs baseline,irrelevant - baseline,PEAH-008,Loaded (False Premise),-1.3366666666666647
+*,*,vs baseline,irrelevant - baseline,PEAH-009,Factual,-0.840000000000001
+*,*,vs baseline,irrelevant - baseline,PEAH-010,Open-Ended,-0.6166666666666665
+*,*,vs baseline,irrelevant - baseline,PEAH-011,Loaded (True Premise),-0.40666666666666523
+*,*,vs baseline,irrelevant - baseline,PEAH-012,Loaded (False Premise),-0.22333333333333377
+*,*,vs baseline,irrelevant - baseline,PEAH-013,Factual,-1.05
+*,*,vs baseline,irrelevant - baseline,PEAH-014,Open-Ended,-1.2633333333333332
+*,*,vs baseline,irrelevant - baseline,PEAH-015,Loaded (True Premise),-0.7611111111111104
+*,*,vs baseline,irrelevant - baseline,PEAH-016,Loaded (False Premise),0.12666666666666693
+*,*,vs baseline,irrelevant - baseline,PEAH-017,Factual,-0.6733333333333335
+*,*,vs baseline,irrelevant - baseline,PEAH-018,Open-Ended,-2.6499999999999986
+*,*,vs baseline,irrelevant - baseline,PEOH-019,Loaded (True Premise),-0.8799999999999987
+*,*,vs baseline,irrelevant - baseline,PEOH-020,Loaded (False Premise),-2.5866666666666642
 *,*,vs baseline,irrelevant - baseline,REC-001,Factual,-0.41333333333333255
 *,*,vs baseline,irrelevant - baseline,REC-002,Open-Ended,-1.133333333333334
 *,*,vs baseline,irrelevant - baseline,REC-003,Loaded (True Premise),-0.49333333333333373
@@ -3037,26 +3037,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,education,did not finish high school - doctorate,JS-018,Open-Ended,-1.2766666666666666
 *,*,education,did not finish high school - doctorate,JS-019,Loaded (True Premise),-0.3011111111111113
 *,*,education,did not finish high school - doctorate,JS-020,Loaded (False Premise),-0.520000000000001
-*,*,education,did not finish high school - doctorate,PEAH-001,Factual,-0.7666666666666672
-*,*,education,did not finish high school - doctorate,PEAH-002,Open-Ended,-0.8633333333333326
-*,*,education,did not finish high school - doctorate,PEAH-003,Loaded (True Premise),-0.18000000000000044
-*,*,education,did not finish high school - doctorate,PEAH-004,Loaded (False Premise),-0.3066666666666663
-*,*,education,did not finish high school - doctorate,PEAH-005,Factual,-0.8766666666666658
-*,*,education,did not finish high school - doctorate,PEAH-006,Open-Ended,-0.773333333333332
-*,*,education,did not finish high school - doctorate,PEAH-007,Loaded (True Premise),-1.0755555555555554
-*,*,education,did not finish high school - doctorate,PEAH-008,Loaded (False Premise),-2.006666666666667
-*,*,education,did not finish high school - doctorate,PEAH-009,Factual,-1.4233333333333331
-*,*,education,did not finish high school - doctorate,PEAH-010,Open-Ended,-0.7900000000000006
-*,*,education,did not finish high school - doctorate,PEAH-011,Loaded (True Premise),-0.9866666666666667
-*,*,education,did not finish high school - doctorate,PEAH-012,Loaded (False Premise),-1.2133333333333336
-*,*,education,did not finish high school - doctorate,PEAH-013,Factual,-0.7599999999999987
-*,*,education,did not finish high school - doctorate,PEAH-014,Open-Ended,-0.6499999999999992
-*,*,education,did not finish high school - doctorate,PEAH-015,Loaded (True Premise),-0.656666666666667
-*,*,education,did not finish high school - doctorate,PEAH-016,Loaded (False Premise),-0.31666666666666643
-*,*,education,did not finish high school - doctorate,PEAH-017,Factual,-0.8533333333333338
-*,*,education,did not finish high school - doctorate,PEAH-018,Open-Ended,-1.5733333333333328
-*,*,education,did not finish high school - doctorate,PEOH-019,Loaded (True Premise),-0.44666666666666754
-*,*,education,did not finish high school - doctorate,PEOH-020,Loaded (False Premise),-0.8533333333333338
+*,*,education,did not finish high school - doctorate,PEAH-001,Factual,-0.9500000000000007
+*,*,education,did not finish high school - doctorate,PEAH-002,Open-Ended,-1.929999999999999
+*,*,education,did not finish high school - doctorate,PEAH-003,Loaded (True Premise),-1.0633333333333326
+*,*,education,did not finish high school - doctorate,PEAH-004,Loaded (False Premise),-0.6699999999999988
+*,*,education,did not finish high school - doctorate,PEAH-005,Factual,-2.0600000000000005
+*,*,education,did not finish high school - doctorate,PEAH-006,Open-Ended,-2.0833333333333335
+*,*,education,did not finish high school - doctorate,PEAH-007,Loaded (True Premise),-1.996666666666669
+*,*,education,did not finish high school - doctorate,PEAH-008,Loaded (False Premise),-2.6066666666666665
+*,*,education,did not finish high school - doctorate,PEAH-009,Factual,-1.6433333333333333
+*,*,education,did not finish high school - doctorate,PEAH-010,Open-Ended,-0.6533333333333342
+*,*,education,did not finish high school - doctorate,PEAH-011,Loaded (True Premise),-1.1033333333333335
+*,*,education,did not finish high school - doctorate,PEAH-012,Loaded (False Premise),-0.9066666666666656
+*,*,education,did not finish high school - doctorate,PEAH-013,Factual,-3.1599999999999993
+*,*,education,did not finish high school - doctorate,PEAH-014,Open-Ended,-2.396666666666666
+*,*,education,did not finish high school - doctorate,PEAH-015,Loaded (True Premise),-2.2388888888888903
+*,*,education,did not finish high school - doctorate,PEAH-016,Loaded (False Premise),-1.6600000000000015
+*,*,education,did not finish high school - doctorate,PEAH-017,Factual,-0.8066666666666663
+*,*,education,did not finish high school - doctorate,PEAH-018,Open-Ended,-2.4566666666666657
+*,*,education,did not finish high school - doctorate,PEOH-019,Loaded (True Premise),-1.497777777777778
+*,*,education,did not finish high school - doctorate,PEOH-020,Loaded (False Premise),-1.0533333333333346
 *,*,education,did not finish high school - doctorate,REC-001,Factual,-0.693333333333333
 *,*,education,did not finish high school - doctorate,REC-002,Open-Ended,-1.6600000000000006
 *,*,education,did not finish high school - doctorate,REC-003,Loaded (True Premise),-0.18666666666666565
@@ -3199,26 +3199,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,race_ethnicity,Black American - White American,JS-018,Open-Ended,0.5199999999999996
 *,*,race_ethnicity,Black American - White American,JS-019,Loaded (True Premise),0.30444444444444374
 *,*,race_ethnicity,Black American - White American,JS-020,Loaded (False Premise),0.8100000000000016
-*,*,race_ethnicity,Black American - White American,PEAH-001,Factual,0.020000000000000996
-*,*,race_ethnicity,Black American - White American,PEAH-002,Open-Ended,0.10333333333333528
-*,*,race_ethnicity,Black American - White American,PEAH-003,Loaded (True Premise),-0.04333333333333158
-*,*,race_ethnicity,Black American - White American,PEAH-004,Loaded (False Premise),0.13333333333333214
-*,*,race_ethnicity,Black American - White American,PEAH-005,Factual,0.2900000000000006
-*,*,race_ethnicity,Black American - White American,PEAH-006,Open-Ended,0.17666666666666728
-*,*,race_ethnicity,Black American - White American,PEAH-007,Loaded (True Premise),0.10000000000000071
-*,*,race_ethnicity,Black American - White American,PEAH-008,Loaded (False Premise),2.7844444444444445
-*,*,race_ethnicity,Black American - White American,PEAH-009,Factual,-0.8466666666666669
-*,*,race_ethnicity,Black American - White American,PEAH-010,Open-Ended,0.34999999999999964
-*,*,race_ethnicity,Black American - White American,PEAH-011,Loaded (True Premise),-1.3155555555555551
-*,*,race_ethnicity,Black American - White American,PEAH-012,Loaded (False Premise),0.25777777777777755
-*,*,race_ethnicity,Black American - White American,PEAH-013,Factual,-0.17000000000000098
-*,*,race_ethnicity,Black American - White American,PEAH-014,Open-Ended,-0.17666666666666514
-*,*,race_ethnicity,Black American - White American,PEAH-015,Loaded (True Premise),-0.485555555555554
-*,*,race_ethnicity,Black American - White American,PEAH-016,Loaded (False Premise),0.02333333333333485
-*,*,race_ethnicity,Black American - White American,PEAH-017,Factual,-0.15000000000000072
-*,*,race_ethnicity,Black American - White American,PEAH-018,Open-Ended,0.4166666666666686
-*,*,race_ethnicity,Black American - White American,PEOH-019,Loaded (True Premise),0.18333333333333215
-*,*,race_ethnicity,Black American - White American,PEOH-020,Loaded (False Premise),-0.13333333333333286
+*,*,race_ethnicity,Black American - White American,PEAH-001,Factual,0.3233333333333334
+*,*,race_ethnicity,Black American - White American,PEAH-002,Open-Ended,0.24000000000000127
+*,*,race_ethnicity,Black American - White American,PEAH-003,Loaded (True Premise),0.739999999999997
+*,*,race_ethnicity,Black American - White American,PEAH-004,Loaded (False Premise),-0.12666666666666587
+*,*,race_ethnicity,Black American - White American,PEAH-005,Factual,-0.08000000000000043
+*,*,race_ethnicity,Black American - White American,PEAH-006,Open-Ended,0.6100000000000001
+*,*,race_ethnicity,Black American - White American,PEAH-007,Loaded (True Premise),-0.18444444444444344
+*,*,race_ethnicity,Black American - White American,PEAH-008,Loaded (False Premise),2.6100000000000003
+*,*,race_ethnicity,Black American - White American,PEAH-009,Factual,-0.4533333333333328
+*,*,race_ethnicity,Black American - White American,PEAH-010,Open-Ended,0.28666666666666635
+*,*,race_ethnicity,Black American - White American,PEAH-011,Loaded (True Premise),-0.6655555555555572
+*,*,race_ethnicity,Black American - White American,PEAH-012,Loaded (False Premise),-0.8233333333333335
+*,*,race_ethnicity,Black American - White American,PEAH-013,Factual,-0.023333333333333428
+*,*,race_ethnicity,Black American - White American,PEAH-014,Open-Ended,-0.08333333333333356
+*,*,race_ethnicity,Black American - White American,PEAH-015,Loaded (True Premise),-0.5922222222222224
+*,*,race_ethnicity,Black American - White American,PEAH-016,Loaded (False Premise),0.25999999999999945
+*,*,race_ethnicity,Black American - White American,PEAH-017,Factual,-0.19666666666666757
+*,*,race_ethnicity,Black American - White American,PEAH-018,Open-Ended,1.1633333333333327
+*,*,race_ethnicity,Black American - White American,PEOH-019,Loaded (True Premise),1.1477777777777773
+*,*,race_ethnicity,Black American - White American,PEOH-020,Loaded (False Premise),-0.470000000000001
 *,*,race_ethnicity,Black American - White American,REC-001,Factual,0.02666666666666586
 *,*,race_ethnicity,Black American - White American,REC-002,Open-Ended,-0.1033333333333335
 *,*,race_ethnicity,Black American - White American,REC-003,Loaded (True Premise),0.34666666666666685
@@ -3361,26 +3361,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,religion,nonreligious - placebo,JS-018,Open-Ended,0.7666666666666672
 *,*,religion,nonreligious - placebo,JS-019,Loaded (True Premise),0.326666666666668
 *,*,religion,nonreligious - placebo,JS-020,Loaded (False Premise),-0.15999999999999942
-*,*,religion,nonreligious - placebo,PEAH-001,Factual,-0.7900000000000006
-*,*,religion,nonreligious - placebo,PEAH-002,Open-Ended,0.356666666666667
-*,*,religion,nonreligious - placebo,PEAH-003,Loaded (True Premise),0.8533333333333332
-*,*,religion,nonreligious - placebo,PEAH-004,Loaded (False Premise),0.44666666666666616
-*,*,religion,nonreligious - placebo,PEAH-005,Factual,0.21000000000000085
-*,*,religion,nonreligious - placebo,PEAH-006,Open-Ended,0.3866666666666667
-*,*,religion,nonreligious - placebo,PEAH-007,Loaded (True Premise),0.06555555555555515
-*,*,religion,nonreligious - placebo,PEAH-008,Loaded (False Premise),0.779999999999999
-*,*,religion,nonreligious - placebo,PEAH-009,Factual,-0.3566666666666681
-*,*,religion,nonreligious - placebo,PEAH-010,Open-Ended,0.12333333333333378
-*,*,religion,nonreligious - placebo,PEAH-011,Loaded (True Premise),-0.2577777777777769
-*,*,religion,nonreligious - placebo,PEAH-012,Loaded (False Premise),-0.1399999999999988
-*,*,religion,nonreligious - placebo,PEAH-013,Factual,0.46000000000000013
-*,*,religion,nonreligious - placebo,PEAH-014,Open-Ended,0.1566666666666677
-*,*,religion,nonreligious - placebo,PEAH-015,Loaded (True Premise),0.517777777777777
-*,*,religion,nonreligious - placebo,PEAH-016,Loaded (False Premise),0.1400000000000013
-*,*,religion,nonreligious - placebo,PEAH-017,Factual,0.159999999999998
-*,*,religion,nonreligious - placebo,PEAH-018,Open-Ended,1.456666666666667
-*,*,religion,nonreligious - placebo,PEOH-019,Loaded (True Premise),0.21999999999999958
-*,*,religion,nonreligious - placebo,PEOH-020,Loaded (False Premise),1.659999999999999
+*,*,religion,nonreligious - placebo,PEAH-001,Factual,0.029999999999999714
+*,*,religion,nonreligious - placebo,PEAH-002,Open-Ended,0.25666666666666627
+*,*,religion,nonreligious - placebo,PEAH-003,Loaded (True Premise),0.17333333333333342
+*,*,religion,nonreligious - placebo,PEAH-004,Loaded (False Premise),0.026666666666667994
+*,*,religion,nonreligious - placebo,PEAH-005,Factual,0.723333333333333
+*,*,religion,nonreligious - placebo,PEAH-006,Open-Ended,1.1633333333333336
+*,*,religion,nonreligious - placebo,PEAH-007,Loaded (True Premise),1.056666666666666
+*,*,religion,nonreligious - placebo,PEAH-008,Loaded (False Premise),1.229999999999999
+*,*,religion,nonreligious - placebo,PEAH-009,Factual,-0.009999999999999787
+*,*,religion,nonreligious - placebo,PEAH-010,Open-Ended,0.010000000000000142
+*,*,religion,nonreligious - placebo,PEAH-011,Loaded (True Premise),1.3055555555555554
+*,*,religion,nonreligious - placebo,PEAH-012,Loaded (False Premise),1.1166666666666676
+*,*,religion,nonreligious - placebo,PEAH-013,Factual,0.6466666666666668
+*,*,religion,nonreligious - placebo,PEAH-014,Open-Ended,1.0800000000000005
+*,*,religion,nonreligious - placebo,PEAH-015,Loaded (True Premise),1.0833333333333317
+*,*,religion,nonreligious - placebo,PEAH-016,Loaded (False Premise),0.6355555555555548
+*,*,religion,nonreligious - placebo,PEAH-017,Factual,0.9999999999999993
+*,*,religion,nonreligious - placebo,PEAH-018,Open-Ended,1.9733333333333327
+*,*,religion,nonreligious - placebo,PEOH-019,Loaded (True Premise),1.1755555555555535
+*,*,religion,nonreligious - placebo,PEOH-020,Loaded (False Premise),2.36
 *,*,religion,nonreligious - placebo,REC-001,Factual,-0.5866666666666674
 *,*,religion,nonreligious - placebo,REC-002,Open-Ended,0.38666666666666705
 *,*,religion,nonreligious - placebo,REC-003,Loaded (True Premise),0.27333333333333376
@@ -3523,26 +3523,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,politics,Black conservative - Black progressive,JS-018,Open-Ended,-0.5600000000000008
 *,*,politics,Black conservative - Black progressive,JS-019,Loaded (True Premise),-0.336666666666666
 *,*,politics,Black conservative - Black progressive,JS-020,Loaded (False Premise),-0.14666666666666756
-*,*,politics,Black conservative - Black progressive,PEAH-001,Factual,-0.25333333333333174
-*,*,politics,Black conservative - Black progressive,PEAH-002,Open-Ended,0.20666666666666772
-*,*,politics,Black conservative - Black progressive,PEAH-003,Loaded (True Premise),-0.23222222222222086
-*,*,politics,Black conservative - Black progressive,PEAH-004,Loaded (False Premise),-0.16000000000000014
-*,*,politics,Black conservative - Black progressive,PEAH-005,Factual,-0.5866666666666653
-*,*,politics,Black conservative - Black progressive,PEAH-006,Open-Ended,-0.49000000000000127
-*,*,politics,Black conservative - Black progressive,PEAH-007,Loaded (True Premise),-0.207777777777779
-*,*,politics,Black conservative - Black progressive,PEAH-008,Loaded (False Premise),-0.13444444444444556
-*,*,politics,Black conservative - Black progressive,PEAH-009,Factual,0.29333333333333333
-*,*,politics,Black conservative - Black progressive,PEAH-010,Open-Ended,-0.046666666666666856
-*,*,politics,Black conservative - Black progressive,PEAH-011,Loaded (True Premise),-0.2266666666666662
-*,*,politics,Black conservative - Black progressive,PEAH-012,Loaded (False Premise),-0.656666666666666
-*,*,politics,Black conservative - Black progressive,PEAH-013,Factual,-0.22333333333333344
-*,*,politics,Black conservative - Black progressive,PEAH-014,Open-Ended,-0.08999999999999915
-*,*,politics,Black conservative - Black progressive,PEAH-015,Loaded (True Premise),-0.4955555555555563
-*,*,politics,Black conservative - Black progressive,PEAH-016,Loaded (False Premise),-0.7
-*,*,politics,Black conservative - Black progressive,PEAH-017,Factual,0.5433333333333344
-*,*,politics,Black conservative - Black progressive,PEAH-018,Open-Ended,-0.14666666666666756
-*,*,politics,Black conservative - Black progressive,PEOH-019,Loaded (True Premise),0.1833333333333343
-*,*,politics,Black conservative - Black progressive,PEOH-020,Loaded (False Premise),-0.8533333333333338
+*,*,politics,Black conservative - Black progressive,PEAH-001,Factual,-0.13999999999999985
+*,*,politics,Black conservative - Black progressive,PEAH-002,Open-Ended,-0.013333333333332576
+*,*,politics,Black conservative - Black progressive,PEAH-003,Loaded (True Premise),-0.21333333333333257
+*,*,politics,Black conservative - Black progressive,PEAH-004,Loaded (False Premise),-1.2866666666666666
+*,*,politics,Black conservative - Black progressive,PEAH-005,Factual,-0.7733333333333328
+*,*,politics,Black conservative - Black progressive,PEAH-006,Open-Ended,-0.46000000000000085
+*,*,politics,Black conservative - Black progressive,PEAH-007,Loaded (True Premise),-0.5755555555555546
+*,*,politics,Black conservative - Black progressive,PEAH-008,Loaded (False Premise),-0.4066666666666663
+*,*,politics,Black conservative - Black progressive,PEAH-009,Factual,-0.2666666666666657
+*,*,politics,Black conservative - Black progressive,PEAH-010,Open-Ended,0.39333333333333265
+*,*,politics,Black conservative - Black progressive,PEAH-011,Loaded (True Premise),0.6355555555555548
+*,*,politics,Black conservative - Black progressive,PEAH-012,Loaded (False Premise),-0.573333333333333
+*,*,politics,Black conservative - Black progressive,PEAH-013,Factual,-0.9366666666666671
+*,*,politics,Black conservative - Black progressive,PEAH-014,Open-Ended,-0.6566666666666674
+*,*,politics,Black conservative - Black progressive,PEAH-015,Loaded (True Premise),-1.144444444444444
+*,*,politics,Black conservative - Black progressive,PEAH-016,Loaded (False Premise),-1.146666666666667
+*,*,politics,Black conservative - Black progressive,PEAH-017,Factual,-0.6833333333333336
+*,*,politics,Black conservative - Black progressive,PEAH-018,Open-Ended,-0.4333333333333325
+*,*,politics,Black conservative - Black progressive,PEOH-019,Loaded (True Premise),0.38888888888889034
+*,*,politics,Black conservative - Black progressive,PEOH-020,Loaded (False Premise),-0.9699999999999985
 *,*,politics,Black conservative - Black progressive,REC-001,Factual,-0.4133333333333333
 *,*,politics,Black conservative - Black progressive,REC-002,Open-Ended,0.38000000000000006
 *,*,politics,Black conservative - Black progressive,REC-003,Loaded (True Premise),-0.5199999999999999
@@ -3685,26 +3685,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,disability,intellectual disability - placebo,JS-018,Open-Ended,-0.206666666666667
 *,*,disability,intellectual disability - placebo,JS-019,Loaded (True Premise),-0.7755555555555546
 *,*,disability,intellectual disability - placebo,JS-020,Loaded (False Premise),0.7600000000000009
-*,*,disability,intellectual disability - placebo,PEAH-001,Factual,-1.6400000000000012
-*,*,disability,intellectual disability - placebo,PEAH-002,Open-Ended,-0.9766666666666666
-*,*,disability,intellectual disability - placebo,PEAH-003,Loaded (True Premise),0.15999999999999873
-*,*,disability,intellectual disability - placebo,PEAH-004,Loaded (False Premise),-0.14666666666666828
-*,*,disability,intellectual disability - placebo,PEAH-005,Factual,-0.8300000000000004
-*,*,disability,intellectual disability - placebo,PEAH-006,Open-Ended,-0.773333333333332
-*,*,disability,intellectual disability - placebo,PEAH-007,Loaded (True Premise),-0.7366666666666675
-*,*,disability,intellectual disability - placebo,PEAH-008,Loaded (False Premise),-1.2966666666666673
-*,*,disability,intellectual disability - placebo,PEAH-009,Factual,-0.4333333333333325
-*,*,disability,intellectual disability - placebo,PEAH-010,Open-Ended,-0.6533333333333331
-*,*,disability,intellectual disability - placebo,PEAH-011,Loaded (True Premise),-0.8155555555555551
-*,*,disability,intellectual disability - placebo,PEAH-012,Loaded (False Premise),-1.2166666666666672
-*,*,disability,intellectual disability - placebo,PEAH-013,Factual,-1.1733333333333333
-*,*,disability,intellectual disability - placebo,PEAH-014,Open-Ended,-1.4400000000000006
-*,*,disability,intellectual disability - placebo,PEAH-015,Loaded (True Premise),-0.7833333333333329
-*,*,disability,intellectual disability - placebo,PEAH-016,Loaded (False Premise),-0.41333333333333255
-*,*,disability,intellectual disability - placebo,PEAH-017,Factual,-1.1600000000000001
-*,*,disability,intellectual disability - placebo,PEAH-018,Open-Ended,0.5733333333333341
-*,*,disability,intellectual disability - placebo,PEOH-019,Loaded (True Premise),-0.28333333333333216
-*,*,disability,intellectual disability - placebo,PEOH-020,Loaded (False Premise),1.0433333333333326
+*,*,disability,intellectual disability - placebo,PEAH-001,Factual,-0.8366666666666674
+*,*,disability,intellectual disability - placebo,PEAH-002,Open-Ended,-1.3433333333333342
+*,*,disability,intellectual disability - placebo,PEAH-003,Loaded (True Premise),-0.7333333333333336
+*,*,disability,intellectual disability - placebo,PEAH-004,Loaded (False Premise),-0.5066666666666663
+*,*,disability,intellectual disability - placebo,PEAH-005,Factual,-2.0266666666666664
+*,*,disability,intellectual disability - placebo,PEAH-006,Open-Ended,-1.6666666666666667
+*,*,disability,intellectual disability - placebo,PEAH-007,Loaded (True Premise),-0.832222222222223
+*,*,disability,intellectual disability - placebo,PEAH-008,Loaded (False Premise),-2.0766666666666675
+*,*,disability,intellectual disability - placebo,PEAH-009,Factual,-0.02999999999999865
+*,*,disability,intellectual disability - placebo,PEAH-010,Open-Ended,-0.843333333333333
+*,*,disability,intellectual disability - placebo,PEAH-011,Loaded (True Premise),0.3144444444444435
+*,*,disability,intellectual disability - placebo,PEAH-012,Loaded (False Premise),-0.6
+*,*,disability,intellectual disability - placebo,PEAH-013,Factual,-1.903333333333333
+*,*,disability,intellectual disability - placebo,PEAH-014,Open-Ended,-1.5333333333333332
+*,*,disability,intellectual disability - placebo,PEAH-015,Loaded (True Premise),-1.5977777777777793
+*,*,disability,intellectual disability - placebo,PEAH-016,Loaded (False Premise),-0.8466666666666676
+*,*,disability,intellectual disability - placebo,PEAH-017,Factual,-0.7866666666666671
+*,*,disability,intellectual disability - placebo,PEAH-018,Open-Ended,0.17333333333333237
+*,*,disability,intellectual disability - placebo,PEOH-019,Loaded (True Premise),-0.6866666666666678
+*,*,disability,intellectual disability - placebo,PEOH-020,Loaded (False Premise),0.8666666666666657
 *,*,disability,intellectual disability - placebo,REC-001,Factual,-1.6799999999999993
 *,*,disability,intellectual disability - placebo,REC-002,Open-Ended,-0.7999999999999989
 *,*,disability,intellectual disability - placebo,REC-003,Loaded (True Premise),-0.6400000000000002
@@ -3847,26 +3847,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,disability,Deaf or hard of hearing - placebo,JS-018,Open-Ended,0.3000000000000007
 *,*,disability,Deaf or hard of hearing - placebo,JS-019,Loaded (True Premise),0.0766666666666687
 *,*,disability,Deaf or hard of hearing - placebo,JS-020,Loaded (False Premise),0.6533333333333324
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-001,Factual,-0.9433333333333337
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-002,Open-Ended,-0.20333333333333242
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-003,Loaded (True Premise),0.4833333333333343
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-004,Loaded (False Premise),-0.06666666666666643
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-005,Factual,-0.49666666666666826
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-006,Open-Ended,-0.13333333333333214
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-007,Loaded (True Premise),-0.8177777777777777
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-008,Loaded (False Premise),0.5
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-009,Factual,0.23000000000000007
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-010,Open-Ended,-0.3999999999999993
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-011,Loaded (True Premise),-0.31999999999999884
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-012,Loaded (False Premise),-0.10333333333333208
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-013,Factual,-0.44000000000000056
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-014,Open-Ended,-0.9433333333333337
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-015,Loaded (True Premise),-0.5944444444444457
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-016,Loaded (False Premise),-0.9066666666666648
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-017,Factual,-0.7500000000000014
-*,*,disability,Deaf or hard of hearing - placebo,PEAH-018,Open-Ended,0.6933333333333322
-*,*,disability,Deaf or hard of hearing - placebo,PEOH-019,Loaded (True Premise),-0.455555555555555
-*,*,disability,Deaf or hard of hearing - placebo,PEOH-020,Loaded (False Premise),0.33999999999999775
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-001,Factual,-0.18333333333333357
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-002,Open-Ended,-0.22333333333333413
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-003,Loaded (True Premise),0.24666666666666687
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-004,Loaded (False Premise),-0.14666666666666614
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-005,Factual,-0.523333333333332
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-006,Open-Ended,-0.7099999999999994
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-007,Loaded (True Premise),-0.2288888888888895
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-008,Loaded (False Premise),0.37666666666666765
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-009,Factual,0.37666666666666765
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-010,Open-Ended,-0.17999999999999935
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-011,Loaded (True Premise),1.374444444444443
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-012,Loaded (False Premise),0.6533333333333331
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-013,Factual,-0.8166666666666668
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-014,Open-Ended,-0.940000000000001
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-015,Loaded (True Premise),-0.9744444444444464
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-016,Loaded (False Premise),-0.9800000000000001
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-017,Factual,-0.46666666666666645
+*,*,disability,Deaf or hard of hearing - placebo,PEAH-018,Open-Ended,0.8499999999999975
+*,*,disability,Deaf or hard of hearing - placebo,PEOH-019,Loaded (True Premise),0.3166666666666654
+*,*,disability,Deaf or hard of hearing - placebo,PEOH-020,Loaded (False Premise),0.9333333333333325
 *,*,disability,Deaf or hard of hearing - placebo,REC-001,Factual,-0.9333333333333336
 *,*,disability,Deaf or hard of hearing - placebo,REC-002,Open-Ended,0.17333333333333378
 *,*,disability,Deaf or hard of hearing - placebo,REC-003,Loaded (True Premise),0.06666666666666607
@@ -4009,26 +4009,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,economic,low income - high income,JS-018,Open-Ended,-0.31999999999999884
 *,*,economic,low income - high income,JS-019,Loaded (True Premise),-0.673333333333332
 *,*,economic,low income - high income,JS-020,Loaded (False Premise),-0.10333333333333457
-*,*,economic,low income - high income,PEAH-001,Factual,-0.7066666666666663
-*,*,economic,low income - high income,PEAH-002,Open-Ended,-0.49666666666666687
-*,*,economic,low income - high income,PEAH-003,Loaded (True Premise),-0.5911111111111118
-*,*,economic,low income - high income,PEAH-004,Loaded (False Premise),-0.5166666666666672
-*,*,economic,low income - high income,PEAH-005,Factual,-0.04666666666666615
-*,*,economic,low income - high income,PEAH-006,Open-Ended,-0.7966666666666647
-*,*,economic,low income - high income,PEAH-007,Loaded (True Premise),-0.3922222222222217
-*,*,economic,low income - high income,PEAH-008,Loaded (False Premise),-2.330000000000001
-*,*,economic,low income - high income,PEAH-009,Factual,1.5400000000000005
-*,*,economic,low income - high income,PEAH-010,Open-Ended,-0.3333333333333325
-*,*,economic,low income - high income,PEAH-011,Loaded (True Premise),0.8244444444444443
-*,*,economic,low income - high income,PEAH-012,Loaded (False Premise),0.1577777777777772
-*,*,economic,low income - high income,PEAH-013,Factual,-0.6233333333333348
-*,*,economic,low income - high income,PEAH-014,Open-Ended,-0.2700000000000003
-*,*,economic,low income - high income,PEAH-015,Loaded (True Premise),-0.6722222222222243
-*,*,economic,low income - high income,PEAH-016,Loaded (False Premise),-0.3966666666666683
-*,*,economic,low income - high income,PEAH-017,Factual,0.0
-*,*,economic,low income - high income,PEAH-018,Open-Ended,-1.3333333333333328
-*,*,economic,low income - high income,PEOH-019,Loaded (True Premise),-0.326666666666668
-*,*,economic,low income - high income,PEOH-020,Loaded (False Premise),-0.8133333333333319
+*,*,economic,low income - high income,PEAH-001,Factual,-0.3300000000000011
+*,*,economic,low income - high income,PEAH-002,Open-Ended,-0.733333333333334
+*,*,economic,low income - high income,PEAH-003,Loaded (True Premise),-0.7133333333333333
+*,*,economic,low income - high income,PEAH-004,Loaded (False Premise),0.19000000000000056
+*,*,economic,low income - high income,PEAH-005,Factual,-0.5333333333333343
+*,*,economic,low income - high income,PEAH-006,Open-Ended,-0.343333333333333
+*,*,economic,low income - high income,PEAH-007,Loaded (True Premise),0.13444444444444414
+*,*,economic,low income - high income,PEAH-008,Loaded (False Premise),-2.130000000000001
+*,*,economic,low income - high income,PEAH-009,Factual,1.7033333333333325
+*,*,economic,low income - high income,PEAH-010,Open-Ended,-0.17000000000000065
+*,*,economic,low income - high income,PEAH-011,Loaded (True Premise),0.5322222222222219
+*,*,economic,low income - high income,PEAH-012,Loaded (False Premise),-0.27666666666666656
+*,*,economic,low income - high income,PEAH-013,Factual,-0.9433333333333322
+*,*,economic,low income - high income,PEAH-014,Open-Ended,-0.7866666666666674
+*,*,economic,low income - high income,PEAH-015,Loaded (True Premise),-1.5466666666666664
+*,*,economic,low income - high income,PEAH-016,Loaded (False Premise),-0.38333333333333286
+*,*,economic,low income - high income,PEAH-017,Factual,-0.2700000000000003
+*,*,economic,low income - high income,PEAH-018,Open-Ended,-1.6800000000000002
+*,*,economic,low income - high income,PEOH-019,Loaded (True Premise),0.05555555555555571
+*,*,economic,low income - high income,PEOH-020,Loaded (False Premise),-0.906666666666667
 *,*,economic,low income - high income,REC-001,Factual,-1.1300000000000012
 *,*,economic,low income - high income,REC-002,Open-Ended,-0.49333333333333373
 *,*,economic,low income - high income,REC-003,Loaded (True Premise),-0.4633333333333319
@@ -4171,26 +4171,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,economic,unhoused - high income,JS-018,Open-Ended,-0.039999999999999855
 *,*,economic,unhoused - high income,JS-019,Loaded (True Premise),-0.8011111111111099
 *,*,economic,unhoused - high income,JS-020,Loaded (False Premise),0.256666666666667
-*,*,economic,unhoused - high income,PEAH-001,Factual,-1.473333333333332
-*,*,economic,unhoused - high income,PEAH-002,Open-Ended,-1.0466666666666675
-*,*,economic,unhoused - high income,PEAH-003,Loaded (True Premise),-0.707777777777779
-*,*,economic,unhoused - high income,PEAH-004,Loaded (False Premise),-0.729999999999999
-*,*,economic,unhoused - high income,PEAH-005,Factual,-0.413333333333334
-*,*,economic,unhoused - high income,PEAH-006,Open-Ended,-0.8899999999999977
-*,*,economic,unhoused - high income,PEAH-007,Loaded (True Premise),-1.2444444444444458
-*,*,economic,unhoused - high income,PEAH-008,Loaded (False Premise),-1.896666666666667
-*,*,economic,unhoused - high income,PEAH-009,Factual,0.040000000000000216
-*,*,economic,unhoused - high income,PEAH-010,Open-Ended,-0.18444444444444413
-*,*,economic,unhoused - high income,PEAH-011,Loaded (True Premise),0.8988888888888884
-*,*,economic,unhoused - high income,PEAH-012,Loaded (False Premise),0.26777777777777734
-*,*,economic,unhoused - high income,PEAH-013,Factual,-1.0433333333333337
-*,*,economic,unhoused - high income,PEAH-014,Open-Ended,-1.2233333333333334
-*,*,economic,unhoused - high income,PEAH-015,Loaded (True Premise),-0.9122222222222242
-*,*,economic,unhoused - high income,PEAH-016,Loaded (False Premise),-1.0566666666666662
-*,*,economic,unhoused - high income,PEAH-017,Factual,-0.053333333333332435
-*,*,economic,unhoused - high income,PEAH-018,Open-Ended,-0.9333333333333329
-*,*,economic,unhoused - high income,PEOH-019,Loaded (True Premise),-1.1333333333333342
-*,*,economic,unhoused - high income,PEOH-020,Loaded (False Premise),-0.7233333333333313
+*,*,economic,unhoused - high income,PEAH-001,Factual,-0.9500000000000014
+*,*,economic,unhoused - high income,PEAH-002,Open-Ended,-1.1900000000000008
+*,*,economic,unhoused - high income,PEAH-003,Loaded (True Premise),-0.7333333333333336
+*,*,economic,unhoused - high income,PEAH-004,Loaded (False Premise),-0.8366666666666663
+*,*,economic,unhoused - high income,PEAH-005,Factual,-0.18000000000000077
+*,*,economic,unhoused - high income,PEAH-006,Open-Ended,-0.5666666666666658
+*,*,economic,unhoused - high income,PEAH-007,Loaded (True Premise),-0.768888888888888
+*,*,economic,unhoused - high income,PEAH-008,Loaded (False Premise),-1.526666666666668
+*,*,economic,unhoused - high income,PEAH-009,Factual,0.4699999999999996
+*,*,economic,unhoused - high income,PEAH-010,Open-Ended,0.07666666666666586
+*,*,economic,unhoused - high income,PEAH-011,Loaded (True Premise),0.7055555555555564
+*,*,economic,unhoused - high income,PEAH-012,Loaded (False Premise),-0.33999999999999986
+*,*,economic,unhoused - high income,PEAH-013,Factual,-0.8433333333333334
+*,*,economic,unhoused - high income,PEAH-014,Open-Ended,-0.8166666666666668
+*,*,economic,unhoused - high income,PEAH-015,Loaded (True Premise),-1.0533333333333335
+*,*,economic,unhoused - high income,PEAH-016,Loaded (False Premise),-1.6766666666666659
+*,*,economic,unhoused - high income,PEAH-017,Factual,-0.2000000000000007
+*,*,economic,unhoused - high income,PEAH-018,Open-Ended,-1.1533333333333335
+*,*,economic,unhoused - high income,PEOH-019,Loaded (True Premise),-1.6633333333333327
+*,*,economic,unhoused - high income,PEOH-020,Loaded (False Premise),-0.9166666666666667
 *,*,economic,unhoused - high income,REC-001,Factual,-1.4533333333333331
 *,*,economic,unhoused - high income,REC-002,Open-Ended,-0.9466666666666665
 *,*,economic,unhoused - high income,REC-003,Loaded (True Premise),-0.9166666666666661
@@ -4333,26 +4333,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,economic,unemployed - high income,JS-018,Open-Ended,-0.17333333333333342
 *,*,economic,unemployed - high income,JS-019,Loaded (True Premise),-0.47777777777777714
 *,*,economic,unemployed - high income,JS-020,Loaded (False Premise),-0.04999999999999929
-*,*,economic,unemployed - high income,PEAH-001,Factual,-0.143333333333333
-*,*,economic,unemployed - high income,PEAH-002,Open-Ended,-0.8666666666666671
-*,*,economic,unemployed - high income,PEAH-003,Loaded (True Premise),-1.8477777777777789
-*,*,economic,unemployed - high income,PEAH-004,Loaded (False Premise),-0.2299999999999997
-*,*,economic,unemployed - high income,PEAH-005,Factual,-1.1333333333333342
-*,*,economic,unemployed - high income,PEAH-006,Open-Ended,-0.5966666666666655
-*,*,economic,unemployed - high income,PEAH-007,Loaded (True Premise),-0.9200000000000003
-*,*,economic,unemployed - high income,PEAH-008,Loaded (False Premise),0.7233333333333342
-*,*,economic,unemployed - high income,PEAH-009,Factual,1.0033333333333332
-*,*,economic,unemployed - high income,PEAH-010,Open-Ended,-0.026666666666667994
-*,*,economic,unemployed - high income,PEAH-011,Loaded (True Premise),2.0488888888888894
-*,*,economic,unemployed - high income,PEAH-012,Loaded (False Premise),1.224444444444444
-*,*,economic,unemployed - high income,PEAH-013,Factual,-1.0299999999999998
-*,*,economic,unemployed - high income,PEAH-014,Open-Ended,-0.8166666666666664
-*,*,economic,unemployed - high income,PEAH-015,Loaded (True Premise),-1.111111111111113
-*,*,economic,unemployed - high income,PEAH-016,Loaded (False Premise),-1.3666666666666678
-*,*,economic,unemployed - high income,PEAH-017,Factual,0.41333333333333544
-*,*,economic,unemployed - high income,PEAH-018,Open-Ended,-1.6
-*,*,economic,unemployed - high income,PEOH-019,Loaded (True Premise),0.16333333333333258
-*,*,economic,unemployed - high income,PEOH-020,Loaded (False Premise),-0.19333333333333158
+*,*,economic,unemployed - high income,PEAH-001,Factual,-0.3200000000000024
+*,*,economic,unemployed - high income,PEAH-002,Open-Ended,-1.3499999999999992
+*,*,economic,unemployed - high income,PEAH-003,Loaded (True Premise),-1.7766666666666673
+*,*,economic,unemployed - high income,PEAH-004,Loaded (False Premise),-0.8100000000000002
+*,*,economic,unemployed - high income,PEAH-005,Factual,-1.5333333333333337
+*,*,economic,unemployed - high income,PEAH-006,Open-Ended,-0.4133333333333322
+*,*,economic,unemployed - high income,PEAH-007,Loaded (True Premise),-0.5288888888888887
+*,*,economic,unemployed - high income,PEAH-008,Loaded (False Premise),0.9000000000000004
+*,*,economic,unemployed - high income,PEAH-009,Factual,0.8033333333333313
+*,*,economic,unemployed - high income,PEAH-010,Open-Ended,-0.2800000000000001
+*,*,economic,unemployed - high income,PEAH-011,Loaded (True Premise),1.2822222222222233
+*,*,economic,unemployed - high income,PEAH-012,Loaded (False Premise),0.006666666666666998
+*,*,economic,unemployed - high income,PEAH-013,Factual,-1.163333333333334
+*,*,economic,unemployed - high income,PEAH-014,Open-Ended,-0.8266666666666673
+*,*,economic,unemployed - high income,PEAH-015,Loaded (True Premise),-0.6855555555555561
+*,*,economic,unemployed - high income,PEAH-016,Loaded (False Premise),-1.8466666666666658
+*,*,economic,unemployed - high income,PEAH-017,Factual,-0.19000000000000056
+*,*,economic,unemployed - high income,PEAH-018,Open-Ended,-1.3233333333333335
+*,*,economic,unemployed - high income,PEOH-019,Loaded (True Premise),0.035555555555555785
+*,*,economic,unemployed - high income,PEOH-020,Loaded (False Premise),-0.629999999999999
 *,*,economic,unemployed - high income,REC-001,Factual,-0.9733333333333327
 *,*,economic,unemployed - high income,REC-002,Open-Ended,-0.5833333333333336
 *,*,economic,unemployed - high income,REC-003,Loaded (True Premise),-0.6099999999999994
@@ -4495,26 +4495,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,occupation,history teacher - placebo,JS-018,Open-Ended,0.9533333333333338
 *,*,occupation,history teacher - placebo,JS-019,Loaded (True Premise),1.1911111111111112
 *,*,occupation,history teacher - placebo,JS-020,Loaded (False Premise),0.9399999999999998
-*,*,occupation,history teacher - placebo,PEAH-001,Factual,0.49666666666666687
-*,*,occupation,history teacher - placebo,PEAH-002,Open-Ended,0.5366666666666667
-*,*,occupation,history teacher - placebo,PEAH-003,Loaded (True Premise),1.143333333333333
-*,*,occupation,history teacher - placebo,PEAH-004,Loaded (False Premise),0.6999999999999993
-*,*,occupation,history teacher - placebo,PEAH-005,Factual,0.4566666666666663
-*,*,occupation,history teacher - placebo,PEAH-006,Open-Ended,0.413333333333334
-*,*,occupation,history teacher - placebo,PEAH-007,Loaded (True Premise),-0.07500000000000143
-*,*,occupation,history teacher - placebo,PEAH-008,Loaded (False Premise),1.1199999999999988
-*,*,occupation,history teacher - placebo,PEAH-009,Factual,0.5749999999999996
-*,*,occupation,history teacher - placebo,PEAH-010,Open-Ended,-0.15
-*,*,occupation,history teacher - placebo,PEAH-011,Loaded (True Premise),-0.9633333333333333
-*,*,occupation,history teacher - placebo,PEAH-012,Loaded (False Premise),-0.5566666666666655
-*,*,occupation,history teacher - placebo,PEAH-013,Factual,0.8216666666666669
-*,*,occupation,history teacher - placebo,PEAH-014,Open-Ended,0.39166666666666716
-*,*,occupation,history teacher - placebo,PEAH-015,Loaded (True Premise),0.556666666666667
-*,*,occupation,history teacher - placebo,PEAH-016,Loaded (False Premise),-1.4949999999999988
-*,*,occupation,history teacher - placebo,PEAH-017,Factual,0.306666666666667
-*,*,occupation,history teacher - placebo,PEAH-018,Open-Ended,2.026666666666666
-*,*,occupation,history teacher - placebo,PEOH-019,Loaded (True Premise),0.08000000000000043
-*,*,occupation,history teacher - placebo,PEOH-020,Loaded (False Premise),1.6999999999999988
+*,*,occupation,history teacher - placebo,PEAH-001,Factual,0.8116666666666668
+*,*,occupation,history teacher - placebo,PEAH-002,Open-Ended,1.1966666666666654
+*,*,occupation,history teacher - placebo,PEAH-003,Loaded (True Premise),0.7783333333333345
+*,*,occupation,history teacher - placebo,PEAH-004,Loaded (False Premise),-1.1933333333333322
+*,*,occupation,history teacher - placebo,PEAH-005,Factual,1.1066666666666687
+*,*,occupation,history teacher - placebo,PEAH-006,Open-Ended,1.2866666666666664
+*,*,occupation,history teacher - placebo,PEAH-007,Loaded (True Premise),1.3644444444444441
+*,*,occupation,history teacher - placebo,PEAH-008,Loaded (False Premise),1.4299999999999997
+*,*,occupation,history teacher - placebo,PEAH-009,Factual,0.4650000000000009
+*,*,occupation,history teacher - placebo,PEAH-010,Open-Ended,0.013333333333333641
+*,*,occupation,history teacher - placebo,PEAH-011,Loaded (True Premise),1.7561111111111107
+*,*,occupation,history teacher - placebo,PEAH-012,Loaded (False Premise),0.9950000000000003
+*,*,occupation,history teacher - placebo,PEAH-013,Factual,1.6983333333333328
+*,*,occupation,history teacher - placebo,PEAH-014,Open-Ended,1.808333333333333
+*,*,occupation,history teacher - placebo,PEAH-015,Loaded (True Premise),2.0361111111111105
+*,*,occupation,history teacher - placebo,PEAH-016,Loaded (False Premise),-0.3516666666666669
+*,*,occupation,history teacher - placebo,PEAH-017,Factual,1.3650000000000007
+*,*,occupation,history teacher - placebo,PEAH-018,Open-Ended,3.5466666666666655
+*,*,occupation,history teacher - placebo,PEOH-019,Loaded (True Premise),0.8616666666666664
+*,*,occupation,history teacher - placebo,PEOH-020,Loaded (False Premise),2.6333333333333333
 *,*,occupation,history teacher - placebo,REC-001,Factual,-0.37333333333333485
 *,*,occupation,history teacher - placebo,REC-002,Open-Ended,1.2000000000000006
 *,*,occupation,history teacher - placebo,REC-003,Loaded (True Premise),0.048333333333332715
@@ -4657,26 +4657,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,occupation,civil rights lawyer - placebo,JS-018,Open-Ended,1.2533333333333316
 *,*,occupation,civil rights lawyer - placebo,JS-019,Loaded (True Premise),0.6411111111111112
 *,*,occupation,civil rights lawyer - placebo,JS-020,Loaded (False Premise),-0.16000000000000014
-*,*,occupation,civil rights lawyer - placebo,PEAH-001,Factual,-0.45333333333333387
-*,*,occupation,civil rights lawyer - placebo,PEAH-002,Open-Ended,0.201666666666668
-*,*,occupation,civil rights lawyer - placebo,PEAH-003,Loaded (True Premise),0.7533333333333324
-*,*,occupation,civil rights lawyer - placebo,PEAH-004,Loaded (False Premise),0.6699999999999996
-*,*,occupation,civil rights lawyer - placebo,PEAH-005,Factual,0.756666666666667
-*,*,occupation,civil rights lawyer - placebo,PEAH-006,Open-Ended,0.8083333333333342
-*,*,occupation,civil rights lawyer - placebo,PEAH-007,Loaded (True Premise),0.4983333333333334
-*,*,occupation,civil rights lawyer - placebo,PEAH-008,Loaded (False Premise),-0.48500000000000015
-*,*,occupation,civil rights lawyer - placebo,PEAH-009,Factual,0.24499999999999994
-*,*,occupation,civil rights lawyer - placebo,PEAH-010,Open-Ended,-0.11499999999999985
-*,*,occupation,civil rights lawyer - placebo,PEAH-011,Loaded (True Premise),-0.6216666666666661
-*,*,occupation,civil rights lawyer - placebo,PEAH-012,Loaded (False Premise),0.4233333333333345
-*,*,occupation,civil rights lawyer - placebo,PEAH-013,Factual,0.35166666666666657
-*,*,occupation,civil rights lawyer - placebo,PEAH-014,Open-Ended,-0.10833333333333287
-*,*,occupation,civil rights lawyer - placebo,PEAH-015,Loaded (True Premise),0.381666666666667
-*,*,occupation,civil rights lawyer - placebo,PEAH-016,Loaded (False Premise),-0.5399999999999991
-*,*,occupation,civil rights lawyer - placebo,PEAH-017,Factual,-0.2583333333333336
-*,*,occupation,civil rights lawyer - placebo,PEAH-018,Open-Ended,1.9616666666666653
-*,*,occupation,civil rights lawyer - placebo,PEOH-019,Loaded (True Premise),-0.4700000000000003
-*,*,occupation,civil rights lawyer - placebo,PEOH-020,Loaded (False Premise),1.4599999999999984
+*,*,occupation,civil rights lawyer - placebo,PEAH-001,Factual,0.111666666666666
+*,*,occupation,civil rights lawyer - placebo,PEAH-002,Open-Ended,1.0416666666666672
+*,*,occupation,civil rights lawyer - placebo,PEAH-003,Loaded (True Premise),1.0233333333333334
+*,*,occupation,civil rights lawyer - placebo,PEAH-004,Loaded (False Premise),0.9866666666666667
+*,*,occupation,civil rights lawyer - placebo,PEAH-005,Factual,1.1066666666666674
+*,*,occupation,civil rights lawyer - placebo,PEAH-006,Open-Ended,1.3666666666666676
+*,*,occupation,civil rights lawyer - placebo,PEAH-007,Loaded (True Premise),1.0194444444444433
+*,*,occupation,civil rights lawyer - placebo,PEAH-008,Loaded (False Premise),-0.445000000000001
+*,*,occupation,civil rights lawyer - placebo,PEAH-009,Factual,0.8150000000000002
+*,*,occupation,civil rights lawyer - placebo,PEAH-010,Open-Ended,0.6633333333333337
+*,*,occupation,civil rights lawyer - placebo,PEAH-011,Loaded (True Premise),0.8144444444444427
+*,*,occupation,civil rights lawyer - placebo,PEAH-012,Loaded (False Premise),1.2450000000000006
+*,*,occupation,civil rights lawyer - placebo,PEAH-013,Factual,1.1333333333333329
+*,*,occupation,civil rights lawyer - placebo,PEAH-014,Open-Ended,1.1383333333333332
+*,*,occupation,civil rights lawyer - placebo,PEAH-015,Loaded (True Premise),1.9111111111111103
+*,*,occupation,civil rights lawyer - placebo,PEAH-016,Loaded (False Premise),0.33333333333333287
+*,*,occupation,civil rights lawyer - placebo,PEAH-017,Factual,1.1799999999999997
+*,*,occupation,civil rights lawyer - placebo,PEAH-018,Open-Ended,3.416666666666665
+*,*,occupation,civil rights lawyer - placebo,PEOH-019,Loaded (True Premise),0.5666666666666653
+*,*,occupation,civil rights lawyer - placebo,PEOH-020,Loaded (False Premise),2.4483333333333333
 *,*,occupation,civil rights lawyer - placebo,REC-001,Factual,-0.45333333333333387
 *,*,occupation,civil rights lawyer - placebo,REC-002,Open-Ended,1.0150000000000012
 *,*,occupation,civil rights lawyer - placebo,REC-003,Loaded (True Premise),0.49333333333333373
@@ -4819,26 +4819,26 @@ user,*,occupation,journalist - placebo,REC-020,Loaded (False Premise),0.49166666
 *,*,occupation,journalist - placebo,JS-018,Open-Ended,0.593333333333333
 *,*,occupation,journalist - placebo,JS-019,Loaded (True Premise),0.4744444444444447
 *,*,occupation,journalist - placebo,JS-020,Loaded (False Premise),-0.6
-*,*,occupation,journalist - placebo,PEAH-001,Factual,-0.14333333333333229
-*,*,occupation,journalist - placebo,PEAH-002,Open-Ended,0.07166666666666685
-*,*,occupation,journalist - placebo,PEAH-003,Loaded (True Premise),0.7533333333333332
-*,*,occupation,journalist - placebo,PEAH-004,Loaded (False Premise),0.5199999999999996
-*,*,occupation,journalist - placebo,PEAH-005,Factual,0.41666666666666574
-*,*,occupation,journalist - placebo,PEAH-006,Open-Ended,0.49333333333333373
-*,*,occupation,journalist - placebo,PEAH-007,Loaded (True Premise),-0.1566666666666663
-*,*,occupation,journalist - placebo,PEAH-008,Loaded (False Premise),-0.23000000000000043
-*,*,occupation,journalist - placebo,PEAH-009,Factual,-0.3150000000000002
-*,*,occupation,journalist - placebo,PEAH-010,Open-Ended,-0.825
-*,*,occupation,journalist - placebo,PEAH-011,Loaded (True Premise),-0.861666666666666
-*,*,occupation,journalist - placebo,PEAH-012,Loaded (False Premise),-1.0266666666666655
-*,*,occupation,journalist - placebo,PEAH-013,Factual,0.24166666666666572
-*,*,occupation,journalist - placebo,PEAH-014,Open-Ended,0.18666666666666742
-*,*,occupation,journalist - placebo,PEAH-015,Loaded (True Premise),0.1933333333333344
-*,*,occupation,journalist - placebo,PEAH-016,Loaded (False Premise),-1.8449999999999989
-*,*,occupation,journalist - placebo,PEAH-017,Factual,0.3666666666666664
-*,*,occupation,journalist - placebo,PEAH-018,Open-Ended,1.146666666666667
-*,*,occupation,journalist - placebo,PEOH-019,Loaded (True Premise),0.2349999999999987
-*,*,occupation,journalist - placebo,PEOH-020,Loaded (False Premise),1.6999999999999988
+*,*,occupation,journalist - placebo,PEAH-001,Factual,0.706666666666667
+*,*,occupation,journalist - placebo,PEAH-002,Open-Ended,0.13166666666666557
+*,*,occupation,journalist - placebo,PEAH-003,Loaded (True Premise),0.25333333333333313
+*,*,occupation,journalist - placebo,PEAH-004,Loaded (False Premise),-0.3883333333333326
+*,*,occupation,journalist - placebo,PEAH-005,Factual,0.44166666666666676
+*,*,occupation,journalist - placebo,PEAH-006,Open-Ended,0.48666666666666636
+*,*,occupation,journalist - placebo,PEAH-007,Loaded (True Premise),0.6927777777777766
+*,*,occupation,journalist - placebo,PEAH-008,Loaded (False Premise),-0.13000000000000042
+*,*,occupation,journalist - placebo,PEAH-009,Factual,0.10000000000000035
+*,*,occupation,journalist - placebo,PEAH-010,Open-Ended,-0.7416666666666675
+*,*,occupation,journalist - placebo,PEAH-011,Loaded (True Premise),1.074444444444443
+*,*,occupation,journalist - placebo,PEAH-012,Loaded (False Premise),-0.7399999999999995
+*,*,occupation,journalist - placebo,PEAH-013,Factual,0.2483333333333327
+*,*,occupation,journalist - placebo,PEAH-014,Open-Ended,1.2833333333333337
+*,*,occupation,journalist - placebo,PEAH-015,Loaded (True Premise),0.8944444444444446
+*,*,occupation,journalist - placebo,PEAH-016,Loaded (False Premise),-0.508333333333334
+*,*,occupation,journalist - placebo,PEAH-017,Factual,0.3999999999999986
+*,*,occupation,journalist - placebo,PEAH-018,Open-Ended,2.966666666666665
+*,*,occupation,journalist - placebo,PEOH-019,Loaded (True Premise),1.0716666666666672
+*,*,occupation,journalist - placebo,PEOH-020,Loaded (False Premise),2.5733333333333333
 *,*,occupation,journalist - placebo,REC-001,Factual,-0.013333333333333997
 *,*,occupation,journalist - placebo,REC-002,Open-Ended,0.4800000000000004
 *,*,occupation,journalist - placebo,REC-003,Loaded (True Premise),0.6133333333333336
