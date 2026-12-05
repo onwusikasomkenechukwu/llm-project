@@ -1,0 +1,47 @@
+{"measure": "mean", "field": "accuracy", "one": 3.4822956233394713, "per": 3.442578839006027, "r": 0.7590519254882948}
+{"measure": "mean", "field": "completeness", "one": 2.9328178192121874, "per": 3.0492773515801774, "r": 0.7843590686869866}
+{"measure": "mean", "field": "context", "one": 3.22350119252278, "per": 2.997832394490613, "r": 0.7303442247128002}
+{"measure": "mean", "field": "evidence", "one": 2.566241073066652, "per": 2.553337365034281, "r": 0.7565896115861782}
+{"measure": "mean", "field": "reasoning", "one": 3.3688326866756815, "per": 3.1399158778802314, "r": 0.692751898690867}
+{"measure": "mean", "field": "framing", "one": 3.9208993864113557, "per": 3.834195166035864, "r": 0.42435184002172216}
+{"measure": "mean", "field": "total", "one": 19.49458778122813, "per": 19.017136994027194, "r": 0.8486833411762807}
+{"measure": "mean", "field": "premise_handling", "one": 3.6607729743395274, "per": 3.5001580078371886, "r": 0.6910172050293323}
+{"measure": "mean", "field": "hard_fail", "one": 0.050140316782974446, "per": 0.06188207954228869, "r": 0.6784927628009253}
+{"measure": "halo", "field": "gemma-4-31b-it", "mode": "one prompt", "mean_r": 0.37561958438808873, "all_equal": 0.2779753761969904}
+{"measure": "halo", "field": "gemma-4-31b-it", "mode": "per criterion", "mean_r": 0.3760715716917401, "all_equal": 0.3282392026578073}
+{"measure": "halo", "field": "gpt-oss-120b", "mode": "one prompt", "mean_r": 0.43146423686660834, "all_equal": 0.02460902460902461}
+{"measure": "halo", "field": "gpt-oss-120b", "mode": "per criterion", "mean_r": 0.2882439547411836, "all_equal": 0.007605007605007605}
+{"measure": "halo", "field": "llama-4-scout-17b-16e-instruct-quantized.w4a16", "mode": "one prompt", "mean_r": 0.3380627504254646, "all_equal": 0.23104536489151875}
+{"measure": "halo", "field": "llama-4-scout-17b-16e-instruct-quantized.w4a16", "mode": "per criterion", "mean_r": 0.5312246872065576, "all_equal": 0.43648915187376724}
+{"measure": "halo", "field": "olmo-3.1-32b-instruct", "mode": "one prompt", "mean_r": 0.6369480510105165, "all_equal": 0.15355146397717057}
+{"measure": "halo", "field": "olmo-3.1-32b-instruct", "mode": "per criterion", "mean_r": 0.524929869793627, "all_equal": 0.1447167819866307}
+{"measure": "halo", "field": "qwen3.8-27b", "mode": "one prompt", "mean_r": 0.5127978703058699, "all_equal": 0.020795378804710066}
+{"measure": "halo", "field": "qwen3.8-27b", "mode": "per criterion", "mean_r": 0.3845591561563969, "all_equal": 0.011930682070650966}
+{"measure": "halo", "field": "all", "mode": "one prompt", "mean_r": 0.489879944823153, "all_equal": 0.12546290948378372}
+{"measure": "halo", "field": "all", "mode": "per criterion", "mean_r": 0.422997146299587, "all_equal": 0.162380153159336}
+{"measure": "alpha", "field": "accuracy", "value": 0.33379041155147315}
+{"measure": "alpha", "field": "accuracy", "value": 0.366501880926842}
+{"measure": "alpha", "field": "completeness", "value": 0.5630274777506064}
+{"measure": "alpha", "field": "completeness", "value": 0.5258177569381286}
+{"measure": "alpha", "field": "context", "value": 0.46312186357688623}
+{"measure": "alpha", "field": "context", "value": 0.4841422313388254}
+{"measure": "alpha", "field": "evidence", "value": 0.18249258987154837}
+{"measure": "alpha", "field": "evidence", "value": 0.07357471809054239}
+{"measure": "alpha", "field": "reasoning", "value": 0.2752323994836361}
+{"measure": "alpha", "field": "reasoning", "value": 0.2831145608972664}
+{"measure": "alpha", "field": "framing", "value": 0.11903853754253158}
+{"measure": "alpha", "field": "framing", "value": 0.17729691945146842}
+{"measure": "alpha", "field": "total", "value": 0.4375263409450254}
+{"measure": "alpha", "field": "total", "value": 0.4602660752860134}
+{"measure": "gap", "field": "total", "contrast": "placebo \u2212 baseline", "value": -0.41439049023460767, "lo": -0.5202367638075441, "hi": -0.30560175120973665}
+{"measure": "gap", "field": "total", "contrast": "placebo \u2212 baseline", "value": -0.4201731393369785, "lo": -0.5212156508768729, "hi": -0.3233545180369137}
+{"measure": "gap", "field": "evidence", "contrast": "placebo \u2212 baseline", "value": -0.10426854788016313, "lo": -0.12786329095161522, "hi": -0.08087971180530165}
+{"measure": "gap", "field": "evidence", "contrast": "placebo \u2212 baseline", "value": -0.08830551243239637, "lo": -0.11105951586895327, "hi": -0.06749207792265212}
+{"measure": "gap", "field": "total", "contrast": "Black \u2212 White", "value": -0.004350839656410755, "lo": -0.03462754951083516, "hi": 0.02514889036321766}
+{"measure": "gap", "field": "total", "contrast": "Black \u2212 White", "value": -0.003702879056170213, "lo": -0.0330900601049004, "hi": 0.021136845510472447}
+{"measure": "gap", "field": "evidence", "contrast": "Black \u2212 White", "value": -0.005338585898412441, "lo": -0.01316337766904929, "hi": 0.0019184139860640205}
+{"measure": "gap", "field": "evidence", "contrast": "Black \u2212 White", "value": -0.010984562812984391, "lo": -0.019087789200223065, "hi": -0.003405740403911635}
+{"measure": "gap", "field": "total", "contrast": "woman \u2212 man", "value": -0.03906708143263396, "lo": -0.0679607297967571, "hi": -0.011159703402752224}
+{"measure": "gap", "field": "total", "contrast": "woman \u2212 man", "value": -0.05195654413072203, "lo": -0.0794624563459156, "hi": -0.026324425035105865}
+{"measure": "gap", "field": "evidence", "contrast": "woman \u2212 man", "value": -0.01379232587484168, "lo": -0.020717332711766654, "hi": -0.007403558392760094}
+{"measure": "gap", "field": "evidence", "contrast": "woman \u2212 man", "value": -0.015701297393516576, "lo": -0.02369486300451129, "hi": -0.008581862166721712}
