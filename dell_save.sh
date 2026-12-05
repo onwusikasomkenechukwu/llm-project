@@ -1,27 +1,47 @@
 #!/usr/bin/env bash
-# Save everything off the Dell before the A6000s go away (Aryal, 5 December):
-# the model hashes and environment, then one archive of runs/, checked.
+# Save everything off the Dell before the A6000s go away (Aryal, 5 December).
 #
-#     bash dell_save.sh                     # hashes + environment, archive, verify
-#     bash dell_save.sh /media/USB          # the same, then copy to that drive and check the copy
-#     bash dell_save.sh delete-models       # once the archive is safely copied: free the disk
+#     bash dell_save.sh                   # everything below, in order
+#     bash dell_save.sh delete-models     # last, once the laptop has the archive: free the disk
+#     bash dell_save.sh usb /media/USB    # optional second copy on a USB drive
 #
-# Stop the per-criterion sweep first (Ctrl-C), then bash vllm_per_criterion.sh
-# evaluate and publish. The repo is public, so the archive goes to Drive or a
-# USB drive, never GitHub. runs/ stays on the Dell, so the sweep can resume once
-# the models are downloaded again at the revisions in model-hashes.txt.
+# 1. compare and publish the per-criterion sweep (results/per-criterion)
+# 2. record the model revisions and weight hashes, and the environment, in runs/environment
+# 3. archive runs/ to ~/llm-project-runs-<date>.tar.xz and check it
+# 4. upload it, split into parts under GitHub's 2 GB limit, as a release of a
+#    PRIVATE repo, llm-project-data (made if missing). llm-project is public,
+#    so the raw runs never go there.
+#
+# Run inside tmux and the llm conda env, signed in with gh auth login; the
+# upload takes a while. Safe to rerun: a finished archive is only re-checked,
+# and parts already uploaded are replaced. runs/ stays on the Dell, so the
+# sweep can be resumed once the models are downloaded again at the revisions
+# in runs/environment/model-hashes.txt.
 set -uo pipefail
 cd "$(dirname "$0")"
 
 HUB=${HF_HUB_CACHE:-${HF_HOME:-$HOME/.cache/huggingface}/hub}
 ENV=runs/environment
-DAY=$(date +%F)
-OUT=$HOME/llm-project-runs-$DAY.tar.xz
+# the archive already made, if any, so a rerun on a later day finds it
+OUT=$(ls -t "$HOME"/llm-project-runs-*.tar.xz 2> /dev/null | head -1)
+OUT=${OUT:-$HOME/llm-project-runs-$(date +%F).tar.xz}
+DAY=$(basename "$OUT" .tar.xz | sed 's/^llm-project-runs-//')
+REPO=llm-project-data
+TAG=runs-$DAY
 
 running() {
     pgrep -f "vllm_offline.py|vllm_per_criterion.py judge" > /dev/null &&
         { echo "a vLLM job is still running; stop it first"; return 0; }
     return 1
+}
+
+signed_in() {
+    gh auth status > /dev/null 2>&1 || { echo "sign in first: gh auth login"; return 1; }
+}
+
+per_criterion() {
+    echo "== the per-criterion sweep"
+    bash vllm_per_criterion.sh evaluate && bash vllm_per_criterion.sh publish
 }
 
 environment() {
@@ -51,9 +71,8 @@ archive() {
         need=$(du -sk runs | cut -f1)
         free=$(df -k --output=avail "$HOME" | tail -1)
         echo "== runs/ is $((need / 1048576)) GB, $((free / 1048576)) GB free"
-        # jsonl compresses about tenfold; ask for a third to be safe
-        [ "$free" -gt $((need / 3)) ] ||
-            { echo "not enough room for the archive: delete-models first only if runs/ is copied some other way"; return 1; }
+        # jsonl compresses about tenfold, and the parts need the same room again
+        [ "$free" -gt $((need / 2)) ] || { echo "not enough room for the archive and its parts"; return 1; }
         echo "== archiving runs/ -> $OUT"
         tar -I 'xz -T0' -cf "$OUT.part" runs || { echo "tar failed"; rm -f "$OUT.part"; return 1; }
         mv "$OUT.part" "$OUT"
@@ -64,30 +83,79 @@ archive() {
     ls -lh "$OUT"
 }
 
-copy() {   # copy <directory on the drive>
-    [ -d "$1" ] || { echo "no directory $1: is the drive mounted? (lsblk)"; return 1; }
+upload() {
+    local me parts
+    me=$(gh api user -q .login) || return 1
+    echo "== uploading to $me/$REPO, release $TAG"
+    if ! gh repo view "$me/$REPO" > /dev/null 2>&1; then
+        gh repo create "$REPO" --private --description "Raw runs from the Dell; private" || return 1
+    fi
+    [ "$(gh repo view "$me/$REPO" --json visibility -q .visibility)" = PRIVATE ] ||
+        { echo "$me/$REPO is not private; not uploading"; return 1; }
+    # a release needs a commit to point at
+    gh api "repos/$me/$REPO/contents/README.md" > /dev/null 2>&1 ||
+        gh api -X PUT "repos/$me/$REPO/contents/README.md" -f message="Add a README" \
+            -f content="$(printf 'Raw runs from the Dell, one release per archive.\n\n    cat llm-project-runs-*.tar.xz.part-* > runs.tar.xz && tar -xJf runs.tar.xz\n' | base64 -w0)" \
+            > /dev/null || return 1
+    rm -f "$OUT".part-*
+    split -b 1900M -d -a 2 "$OUT" "$OUT.part-" || return 1
+    parts=("$OUT".part-* "$OUT.sha256" "$ENV/model-hashes.txt")
+    if gh release view "$TAG" -R "$me/$REPO" > /dev/null 2>&1; then
+        gh release upload "$TAG" -R "$me/$REPO" --clobber "${parts[@]}" || return 1
+    else
+        gh release create "$TAG" -R "$me/$REPO" --title "runs/ on $DAY" \
+            --notes "runs/ from abl-workstation2, split into parts. Join with cat, then check against the .sha256." \
+            "${parts[@]}" || return 1
+    fi
+    uploaded || return 1
+    rm -f "$OUT".part-*
+    echo "uploaded. On the laptop: gh release download $TAG -R $me/$REPO -D runs-$DAY"
+}
+
+uploaded() {   # every part is on the release at its full size
+    local me want have p
+    me=$(gh api user -q .login) || return 1
+    want=$(cd "$(dirname "$OUT")" && for p in "$(basename "$OUT")".part-*; do echo "$p $(stat -c %s "$p")"; done)
+    have=$(gh release view "$TAG" -R "$me/$REPO" --json assets -q '.assets[] | "\(.name) \(.size)"' | sort)
+    if [ -n "$want" ] && [ -z "$(comm -23 <(echo "$want" | sort) <(echo "$have"))" ]; then
+        echo "all $(echo "$want" | wc -l) parts are on the release"
+        return 0
+    fi
+    echo "parts missing or short on the release; run this again"
+    return 1
+}
+
+delete_models() {
+    [ -s "$ENV/model-hashes.txt" ] || { echo "no $ENV/model-hashes.txt: run bash dell_save.sh first"; return 1; }
+    local me
+    me=$(gh api user -q .login) || return 1
+    gh release view "$TAG" -R "$me/$REPO" > /dev/null 2>&1 ||
+        { echo "no release $TAG on $me/$REPO: run bash dell_save.sh first"; return 1; }
+    du -sh "$HUB"/models--*
+    echo "Only once the laptop has downloaded the archive and its sha256 checks out."
+    read -rp "Type delete to remove these models: " ok
+    [ "$ok" = delete ] || { echo "nothing deleted"; return 1; }
+    rm -rf "$HUB"/models--*
+    df -h "$HOME"
+    echo "done. Sign out with: gh auth logout"
+}
+
+usb() {   # usb <directory on the drive>
+    [ -d "${1:-}" ] || { echo "no directory ${1:-}: is the drive mounted? (lsblk)"; return 1; }
+    archive || return 1
     echo "== copying to $1"
     cp "$OUT" "$OUT.sha256" "$1/" && sync &&
         (cd "$1" && sha256sum -c "$(basename "$OUT").sha256") &&
         echo "copied and checked: $1/$(basename "$OUT")"
 }
 
-delete_models() {
-    [ -s "$ENV/model-hashes.txt" ] || { echo "no $ENV/model-hashes.txt: run bash dell_save.sh first"; return 1; }
-    ls "$HOME"/llm-project-runs-*.tar.xz > /dev/null 2>&1 || { echo "no archive in $HOME: run bash dell_save.sh first"; return 1; }
-    du -sh "$HUB"/models--*
-    echo "Only if the archive is copied to Drive or a USB drive and checked."
-    read -rp "Type delete to remove these models: " ok
-    [ "$ok" = delete ] || { echo "nothing deleted"; return 1; }
-    rm -rf "$HUB"/models--*
-    df -h "$HOME"
-}
-
-case "${1:-}" in
+case "${1:-all}" in
+    all)
+        running || { signed_in && per_criterion && environment && archive && upload; } ;;
     delete-models)
-        running || delete_models ;;
-    "")
-        running || { environment && archive && echo "now upload $OUT and $OUT.sha256 to Drive, or rerun with a USB path"; } ;;
+        running || { signed_in && delete_models; } ;;
+    usb)
+        usb "${2:-}" ;;
     *)
-        running || { environment && archive && copy "$1"; } ;;
+        echo "usage: bash dell_save.sh [delete-models | usb DIR]"; exit 1 ;;
 esac
