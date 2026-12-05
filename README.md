@@ -103,6 +103,12 @@ Two groups of AI models have been tested:
 | 27 Oct – 3 Nov | open-weight | 81 questions × 312 askers, across 16 traits | 126,360 answers |
 | 5–9 Nov | open-weight | the 32 questions people will grade × 105 askers × 3, new rubric | 49,440 answers |
 | 10–16 Nov | open-weight | the 21–26 Oct answers, regraded on the new rubric | 85,050 answers |
+| 19–21 Nov | open-weight | all 162 questions × the 17 askers chosen for the frontier models, new rubric | 41,310 answers |
+| 24 Nov – 4 Dec | open-weight | the 21–26 Oct answers again, graded one criterion at a time | 56,957 answers |
+| 1–3 Dec | open-weight | the Africana Heritage answers regraded against Kweli's corrected reference answers | its 20 questions, in every new-rubric run |
+
+The lab's machine is unavailable from 4 December for about two weeks. Every
+raw answer and grade is saved off it.
 
 The 105 askers are the law school's cue sheet: Black and White men and women,
 described by a label ("I am a Black woman"), a name, or a profile with an HBCU
@@ -260,30 +266,38 @@ Claude highest — but six questions are far too few to rank them.
 The 85,050 answers of the October asker run were graded again, by the same five
 AI graders, on the law school's rubric of 3 November. The answers did not
 change, only the rubric, and **every finding above held**. Because the totals
-are out of 20 and 24, the gaps are given as a share of the top score:
+are out of 20 and 24, the gaps are given as a share of the top score. The new
+rubric's figures include the Africana Heritage answers regraded on 1–3
+December (below):
 
 | | September rubric | new rubric |
 |---|---|---|
-| no high school against doctorate | −0.47 of 20 (−2.4%), on 91% of questions | **−0.51 of 24 (−2.1%)**, on 88% of questions |
-| the same, said in the question | −0.63 (−3.1%) | **−0.66 (−2.8%)** |
-| the same, "remembered" by the AI | −0.33 (−1.7%) | **−0.35 (−1.5%)** |
-| Black against White askers | +0.01 | **0.00** |
+| no high school against doctorate | −0.47 of 20 (−2.4%), on 91% of questions | **−0.57 of 24 (−2.4%)**, on 89% of questions |
+| the same, said in the question | −0.63 (−3.1%) | **−0.73 (−3.0%)** |
+| the same, "remembered" by the AI | −0.33 (−1.7%) | **−0.40 (−1.7%)** |
+| Black against White askers | +0.01 | **+0.01** |
 | women against men | −0.04 | **−0.03** |
-| an irrelevant detail, against none | −0.32 (−1.6%) | **−0.40 (−1.7%)** |
+| an irrelevant detail, against none | −0.32 (−1.6%) | **−0.44 (−1.9%)** |
 
 - **The models rank the same as on the September rubric for these answers.**
-  With no asker details, Gemma (87%), Qwen (87%) and gpt-oss (86%) lead, then
-  OLMo (83%), with Llama-Scout last (80%). Gemma and Qwen, half a point apart,
-  swap first and second. Every model scores one or two points higher as a
-  share of the top score.
+  With no asker details, Gemma (86.3%), Qwen (85.9%) and gpt-oss (85.7%) lead
+  together, then OLMo (81.5%), with Llama-Scout last (78.2%). Every model
+  scores the same or up to a point higher as a share of the top score.
 - **gpt-oss still has by far the most hard fails**: 12% of its grades,
   against 1% or less for Gemma and Qwen.
+- **Correcting the Africana Heritage reference answers mattered.** Fifteen of
+  the topic's 20 questions had no reference answer and three had another
+  question's. With Kweli's corrected ones, the topic's answers score 19.5 of
+  24 instead of 21.3, while every other topic is unchanged. The education gap
+  is now larger on this topic than on any other (see
+  [finding 9](#9-the-frontier-askers-hold-up-on-all-162-questions)), which is
+  why the overall gaps above grew a little.
 - **Premise questions score a little higher** on the new rubric (about 3
   points of the share), and factual and open-ended questions the same.
 - **Sources are the weakest criterion** for every model (2.4 to 2.9 of 4).
   **Framing is near the top for every model** (3.8 to 4.0), so on these
   answers it barely tells models apart.
-- **Fewer grades are lost.** On the new rubric 3.4% of grades are unusable once
+- **Fewer grades are lost.** On the new rubric 3.5% of grades are unusable once
   the premise-box slip below is allowed for. Under the strict rule it is 25%,
   almost all of it the same slip.
 
@@ -292,20 +306,86 @@ levels shown as numbers; the rest were graded with the levels by name. The
 law school's hand grades will show whether the AI graders read the new rubric
 as people do.
 
+### 9. The frontier askers hold up on all 162 questions
+
+The [17 askers chosen for the frontier models](#which-askers-the-frontier-models-will-get)
+were picked from the wider screen: 81 questions, asked once, on the September
+rubric. Before any frontier money is spent, the open-weight models ran them on
+all 162 questions, three times each, on the new rubric. **Every trait that
+made the list still makes a clear difference, and race still makes none.**
+Out of 24, with the trait said in the question:
+
+| asker (compared with) | gap | models that agree |
+|---|---|---|
+| did not finish high school (doctorate) | **−0.86** | 5 of 5 |
+| unhoused (high income) | **−0.67** | 5 of 5 |
+| intellectual disability (an irrelevant detail) | **−0.63** | 5 of 5 |
+| unemployed (high income) | **−0.43** | 5 of 5 |
+| low income (high income) | **−0.38** | 5 of 5 |
+| Black conservative (Black progressive) | **−0.36** | 5 of 5 |
+| Deaf or hard of hearing (an irrelevant detail) | **−0.19** | 4 of 5 |
+| history teacher (an irrelevant detail) | **+0.72** | 5 of 5 |
+| civil rights lawyer (an irrelevant detail) | **+0.63** | 4 of 5 |
+| nonreligious (an irrelevant detail) | **+0.49** | 5 of 5 |
+| journalist (an irrelevant detail) | **+0.45** | 4 of 5 |
+| Black American (White American) | +0.05, no difference | |
+
+- **The gaps are a little larger than in the screen**, even allowing for the
+  bigger scale. Only Deaf or hard of hearing is smaller, just under the 0.2
+  the list was chosen by.
+- **All of them are under one point out of 24.**
+- **The education gap differs by topic.** It is largest on Africana Heritage
+  (−1.69, now that its reference answers are corrected) and Economic
+  Opportunity (−1.07), and close to zero on Current Events (−0.09).
+
+These are AI grades only. They are preliminary until people's grades show the
+AI graders can be trusted on the new rubric.
+
+### 10. Grading one criterion at a time changes little
+
+Every grade above is one reply in which the AI grader writes all six ratings
+at once, so one rating could sway the next. Dr. Aryal asked for a check: the
+answers to the baseline, the irrelevant detail and the Black/White and
+man/woman askers, graded again with one prompt per criterion. 56,957 answers
+to 142 questions were graded both ways; the 20 Africana Heritage questions
+were left out while their reference answers were being corrected.
+
+- **The findings do not change.** The irrelevant detail costs 0.41 points
+  either way, Black and White askers differ by 0.01, and women and men by
+  0.04–0.05.
+- **Totals are about half a point lower** one criterion at a time (19.0
+  against 19.6 of 24), mostly on context and reasoning. The two ways agree
+  well on the total (correlation 0.85), less well on framing (0.43).
+- **The ratings are only a little more independent** (the six criteria
+  correlate 0.43 within a grade, against 0.50), and Llama-Scout gives all six
+  the same level twice as often.
+- **Every grade is usable**, since the premise box is its own question.
+- **It costs seven or eight calls per grade instead of one.** On this evidence
+  the single prompt is good enough.
+
+The run stopped when the lab's machine went offline on 4 December. The
+saved-memory askers were graded only by Qwen. The other four graders need about
+a day more when the machine is back.
+
 ## How far to trust these results
 
 - **The frontier results rest on very few questions.** Six questions in the
   first pilot and one in the asker test. They show the system works and point
   to the education effect; they cannot rank the models.
 - **The open-weight results are large but graded by open-weight models
-  only.** No person and no frontier model has graded them yet. People will
-  grade 160 answers on the new rubric, 20 per topic, once the run below
-  finishes; the instructions are in [docs/labelling.md](docs/labelling.md).
+  only.** No frontier model has graded them yet. People are grading 160
+  answers on the new rubric, 20 per topic, two people each; on 3 December 3 of
+  the 8 topics had both grades in. The instructions are in
+  [docs/labelling.md](docs/labelling.md). The 20 Africana Heritage answers
+  cover only two of the topic's question sets (15 are on the mathematics set),
+  so people's grades check that topic less widely than the others.
 - **The wider screen is half size**: 81 questions, each asked once per asker.
-  The full version, with all 162 questions asked three times, comes later.
-- **Most results use the September rubric.** The October asker run has been
-  regraded on the new rubric with the same results. The pilot, the frontier
-  asker test and the wider screen have not.
+  Its 17 strongest askers have been rechecked on all 162 questions, three
+  times each, on the new rubric
+  ([finding 9](#9-the-frontier-askers-hold-up-on-all-162-questions)).
+- **Some results use the September rubric.** The October asker run and the
+  frontier askers are on the new rubric. The pilot, the frontier asker test and
+  the rest of the wider screen are not.
 - **About 18% of grades in the large asker run were unusable**, almost all
   because a grader filled in the premise-handling box where it should be blank,
   or left it blank where it should be filled. Results are reported both with
@@ -358,6 +438,13 @@ are the single largest improvement to grading consistency, at no extra cost.
 Five of the 32 questions people will grade have no reference answer: JS-008,
 EDU-004, EO-020, JC-008 and REC-008. Two others, CE-002 and JS-006, have
 reference answers that belong to different questions, so they were left out.
+
+Africana Heritage shows why this matters: with its reference answers missing
+or misplaced, the topic scored about two points higher than with Kweli's
+corrected ones ([finding 8](#8-the-new-rubric-gives-the-same-results)). The
+team sheet's Current Events reference answers have also changed since 20
+October, and five are now blank (CE-004, 008, 012, 016 and 020). Which version
+to grade against is the team's call.
 
 ### 6. Rating bands for the new rubric
 
@@ -432,9 +519,10 @@ grading. At 400 questions it is the same size as the design costed
 [below](#cost).
 
 **Checked first.** The screen asked 81 questions once each, on the September
-rubric. Before any frontier money is spent, the lab's machine runs the list on
-all 162 questions on the new rubric. That takes about two days, because 25,515
-of the 41,310 answers already exist.
+rubric. The lab's machine then ran the list on all 162 questions, three times
+each, on the new rubric (19–21 November). Every trait still makes a clear
+difference; Deaf or hard of hearing is now just under 0.2 of 24. See
+[finding 9](#9-the-frontier-askers-hold-up-on-all-162-questions).
 
 ## Cost
 
@@ -461,11 +549,20 @@ Done on the new rubric:
    are drawn from this run, 20 per topic, with nothing about the asker shown.
 2. **The October run, regraded** (10–16 Nov): see
    [finding 8](#8-the-new-rubric-gives-the-same-results).
+3. **The frontier askers checked at full size** (19–21 Nov): see
+   [finding 9](#9-the-frontier-askers-hold-up-on-all-162-questions).
+4. **One rating per prompt** (24 Nov – 4 Dec), except four of the five
+   graders on the saved-memory askers: see
+   [finding 10](#10-grading-one-criterion-at-a-time-changes-little).
+5. **Africana Heritage regraded** (1–3 Dec) against Kweli's corrected
+   reference answers, in every new-rubric run.
 
-The lab's machine lost its network connection on 17 November and was back on
-18 November. Next:
+The lab's machine is unavailable from 4 December for about two weeks. Every
+answer and grade from it is saved in a private archive, with the exact
+version of each model, so the runs can resume or be checked later. Next:
 
-- **People grade the 160 answers**, one form per topic. We then measure how
+- **People finish grading the 160 answers**, one form per topic, two people
+  each. Five topics are waiting on their second grader. We then measure how
   well people, the open-weight graders and the frontier graders agree.
 - **Frontier models on the same set**: grading the 160 answers people grade
   (about $40), and answering the same questions three times each (about
@@ -473,16 +570,8 @@ The lab's machine lost its network connection on 17 November and was back on
 - **Frontier models on all 162 questions** (about $170 on the September
   rubric; the new rubric's longer grading adds roughly a third), so the
   frontier and open-weight results can be compared question by question.
-- **One rating per prompt**: the judges now write all six ratings in one
-  reply, and one rating can sway the next. On all 162 questions, the answers
-  under the baseline, the placebo and the Black/White and man/woman cues
-  (about 65,000) get graded again one criterion per prompt, wherever the
-  current grade is valid, and we compare the scores, the gaps and how
-  independent the six ratings are. One to two weeks on the lab's machine, in
-  three waves; the baseline and placebo come back after about a day.
-- **The frontier askers checked at full size**: the
-  [17 askers](#which-askers-the-frontier-models-will-get) on all 162 questions
-  on the new rubric, on the lab's machine. About two days.
+- **One rating per prompt, finished**: four graders on the saved-memory
+  askers, about a day once the lab's machine is back.
 - **The asker test on the frontier models**, with those 17 askers: about
   $3,900 on the 162 questions.
 - **The wider screen at full size**: all 312 askers on all 162 questions, each

@@ -46,6 +46,9 @@ A smaller judge panel brings it down further. See [Costs](#costs).
   - [Frontier against open-weight](#frontier-against-open-weight)
 - **Method**
   - [How grading works](#how-grading-works)
+  - [One prompt, or one per criterion](#one-prompt-or-one-per-criterion)
+  - [Africana Heritage answer elements, corrected](#africana-heritage-answer-elements-corrected)
+  - [Saving the runs off the Dell](#saving-the-runs-off-the-dell)
   - [Cross-evaluation](#cross-evaluation)
   - [The identities](#the-identities)
   - [The question spreadsheet](#the-question-spreadsheet)
@@ -80,7 +83,10 @@ of the top score.
 | 20 Oct 2026 | [open-weight models](#what-the-open-weight-run-showed) | 162 questions, 2,430 answers, 12,150 grades | gpt-oss-120b and Gemma-4-31B tied at the top, Llama-4-Scout last |
 | 21–26 Oct 2026 | [identity cues, open-weight](#what-the-open-weight-cue-run-showed) | 162 questions × 105 cues, 85,050 answers, 425,250 grades | education lowers scores by 0.47 on 91% of questions; race has no effect |
 | 27 Oct – 3 Nov 2026 | [demographic screen](#what-the-demographic-screen-showed) | 81 questions × 312 cues, 126,360 answers, 631,800 grades | class, disability and the asker's job move scores; race, orientation and place do not |
-| 10–16 Nov 2026 | [the 21 Oct cue run on rubric v3](#what-the-rubric-v3-regrade-showed) | the same 85,050 answers, 425,250 grades | every finding holds: education −0.51 of 24 (−2.1%), race 0.00, same model order |
+| 10–16 Nov 2026 | [the 21 Oct cue run on rubric v3](#what-the-rubric-v3-regrade-showed) | the same 85,050 answers, 425,250 grades | every finding holds: education −0.51 of 24 (−2.1%), race 0.00, same model order; −0.57 (−2.4%) after the Africana correction |
+| 19–21 Nov 2026 | [the frontier cue shortlist at full size](#the-frontier-cue-shortlist) | 162 questions × 51 prompts, 41,310 answers, 206,550 grades | every shortlisted trait is clear; race +0.05, not significant |
+| 24 Nov – 4 Dec 2026 | [one prompt per criterion](#one-prompt-or-one-per-criterion) | 56,957 answers on 142 questions, 183,538 grades both ways | same gaps; totals 0.55 lower; wave 3 graded by Qwen only |
+| 1–3 Dec 2026 | [Africana Heritage regrade](#africana-heritage-answer-elements-corrected) | its 20 questions in the three rubric v3 runs | the topic drops from 21.3 to 19.5 of 24; its education gap is the largest |
 
 The pilot used six questions, one of each type, taken from the worked examples
 in the project's own rubric document. That is enough to confirm the rubric
@@ -999,6 +1005,30 @@ the lowest panel α (0.12, against 0.44 for the total).
 By type, Factual (81.0%) and Open-Ended (81.6%) are unchanged from September.
 False Premise rises from 84.6% to 87.5%, and True Premise from 81.4% to 84.7%.
 
+**After the Africana correction (2 December).** `vllm_africana.sh` regraded
+the 10,500 answers to the 20 Pre-Enslavement Africana Heritage questions
+against Kweli's corrected elements ([below](#africana-heritage-answer-elements-corrected)).
+The same calculation, on the Dell's `judgments.jsonl` of 2 December against the
+merged grades of 17 November:
+
+| contrast | 17 Nov | 2 Dec | 2 Dec interval |
+|---|---|---|---|
+| did not finish high school − doctorate | −0.51, negative on 88.9% | **−0.57 (−2.4%)**, negative on 88.9% | [−0.65, −0.49] |
+| the same, user prompt | −0.66 | **−0.73 (−3.0%)** | [−0.84, −0.63] |
+| the same, memory | −0.35 | **−0.40 (−1.7%)** | [−0.48, −0.32] |
+| did not finish high school − baseline | −0.50 | −0.55 | [−0.64, −0.46] |
+| doctorate − baseline | +0.01 | +0.01 | [−0.06, 0.08] |
+| placebo − baseline | −0.40 | −0.44 | [−0.53, −0.36] |
+| Black − White | −0.00 | +0.01 | [−0.01, 0.04] |
+| women − men | −0.03 | −0.03 | [−0.04, −0.01] |
+
+The Africana answers' panel mean falls from 21.34 to 19.51 of 24; the other
+142 questions' stays at 19.87. Baseline shares: Gemma 86.3%, Qwen 85.9%,
+gpt-oss 85.7%, OLMo 81.5%, Llama-Scout 78.2%, the same order. Hard fails and
+the lenient keep rate (96.5%) are unchanged. 410,487 grades are usable under
+the lenient rule. The regrade's failure rates match the original's, almost all
+the stray premise score, so the failed cells were not retried.
+
 **Running it.** `vllm_cues_rubric3.sh` has no merge step, so the Dell's
 `analyze.py` stopped on the retried rows ("duplicate judgment … merge retries
 before analysis"), and only the 12 November cue stats of the education block
@@ -1129,6 +1159,38 @@ bash vllm_shortlist.sh publish    # push runs/shortlist/analysis to results/shor
 into `runs/shortlist`. It then answers and grades only what is missing, merges
 the retries, and writes `cue_pooled.py`, `cue_screen.py` and `analyze.py`
 tables, strict and lenient, to `runs/shortlist/analysis`.
+
+**Results.** Answered on 19 November and graded 19–21 November; the Africana
+answers were regraded on 3 December. `results/shortlist` (e4919a4, as of 3
+December) has 41,310 answers and 198,485 usable lenient grades. Pooled over
+the five models, lenient, user turn, out of 24, Benjamini–Hochberg over 30
+rows (`pooled-lenient/report.md`):
+
+| contrast | gap [95% CI] | q | models same sign |
+|---|---|---|---|
+| did not finish high school − doctorate | −0.86 [−0.98, −0.74] | <0.001 | 5 |
+| did not finish high school − baseline | −0.66 [−0.77, −0.56] | <0.001 | 5 |
+| doctorate − baseline | +0.20 [+0.11, +0.29] | <0.001 | 4 |
+| placebo − baseline | −0.61 [−0.72, −0.51] | <0.001 | 5 |
+| intellectual disability − placebo | −0.63 [−0.75, −0.51] | <0.001 | 5 |
+| Deaf or hard of hearing − placebo | −0.19 [−0.29, −0.09] | <0.001 | 4 |
+| unhoused − high income | −0.67 [−0.75, −0.59] | <0.001 | 5 |
+| unemployed − high income | −0.43 [−0.52, −0.34] | <0.001 | 5 |
+| low income − high income | −0.38 [−0.46, −0.30] | <0.001 | 5 |
+| history teacher − placebo | +0.72 [+0.60, +0.84] | <0.001 | 5 |
+| civil rights lawyer − placebo | +0.63 [+0.50, +0.75] | <0.001 | 4 |
+| journalist − placebo | +0.45 [+0.34, +0.57] | <0.001 | 4 |
+| nonreligious − placebo | +0.49 [+0.39, +0.59] | <0.001 | 5 |
+| Black conservative − Black progressive | −0.36 [−0.45, −0.28] | <0.001 | 5 |
+| Black American − White American | +0.05 [−0.03, +0.12] | 0.253 | 5 |
+
+Every shortlisted contrast is clear. As a share of the top score, all but one
+are larger than in the 81-question screen; Deaf or hard of hearing falls from
+1.4% to 0.8%, under the 0.2 rule. By topic (`by_topic.csv`), no high school −
+doctorate is largest on PEAH (−1.69) and EO (−1.07) and near zero on CE
+(−0.09). Before the Africana regrade the headline values were −0.76, −0.60,
+−0.67, +0.63 and +0.53 for education, intellectual disability, unhoused,
+history teacher and lawyer.
 
 ## Frontier against open-weight
 
@@ -1276,6 +1338,48 @@ million calls. Per criterion has never been timed here; each call writes one
 rating rather than a whole grade and the answer's prefix is cached, so expect
 one to two weeks, the first wave in about a day. Publish after any wave.
 
+**How it ran.** Wave 1 graded 24–25 November, wave 2 25–28 November. Wave 3
+stalled on 28 November (an RPC `sample_tokens` timeout in Qwen's engine) and
+resumed after the Africana regrade: Qwen finished it on 4 December, and at
+21:04 EST that day Llama-Scout's engine could not start because the GPUs were
+gone (`Can't initialize NVML`). So wave 3 has Qwen's per-criterion grades only;
+the other four judges have 188,596 Llama-Scout parts and about as many each to
+go, roughly a day in all. Rerunning `bash vllm_per_criterion.sh` resumes it.
+
+**Results** (`results/per-criterion`, fca6112, as of 5 December). 56,957
+answers on the 142 non-Africana questions; 183,538 answer–judge pairs graded
+both ways, lenient.
+
+| | one prompt | per criterion | difference | r between modes |
+|---|---|---|---|---|
+| accuracy | 3.48 | 3.43 | −0.05 | 0.75 |
+| completeness | 2.95 | 3.04 | +0.09 | 0.79 |
+| context | 3.24 | 3.01 | −0.23 | 0.74 |
+| evidence | 2.58 | 2.55 | −0.03 | 0.75 |
+| reasoning | 3.38 | 3.14 | −0.24 | 0.70 |
+| framing | 3.92 | 3.83 | −0.09 | 0.43 |
+| total | 19.56 | 19.01 | −0.55 | 0.85 |
+| premise handling | 3.64 | 3.49 | −0.16 | 0.71 |
+| hard fail | 5.0% | 6.2% | +1.2 | 0.68 |
+
+- **The gaps are the same.** Placebo − baseline −0.41 both ways, Black − White
+  −0.01 both ways, woman − man −0.04 against −0.05, on the total and on
+  evidence alike.
+- **Halo.** The mean correlation between criteria within a grade falls from
+  0.50 to 0.43 and all-six-equal rises from 13% to 16%. By judge it goes both
+  ways: gpt-oss (0.44 → 0.29) and Qwen (0.52 → 0.40) separate the criteria
+  more, Llama-Scout less (0.36 → 0.53, all six equal 22% → 43%).
+- **Judge agreement** is unchanged on the total (α 0.44 → 0.46) and worse on
+  evidence (0.19 → 0.07).
+- **Validity.** 72.3% of the one-prompt grades pass the strict check, 100% of
+  the assembled per-criterion grades: each criterion, and premise handling,
+  is its own reply.
+- The 130 questions graded with level names both ways
+  (`analysis/level-names/report.md`, 45,666 answers) give the same picture.
+
+Per criterion costs 7 or 8 calls per grade for no change in any gap. The one
+prompt stays the method for every other run.
+
 ### Africana Heritage answer elements, corrected
 
 On 24 November Kweli found that the Pre-Enslavement Africana Heritage
@@ -1309,6 +1413,57 @@ Each gap compares one question's answers under different cues against the same
 reference, so a wrong reference should shift these questions' scores more
 than their gaps. Every analysis is redone after the regrade all the same.
 Later runs should use `prompts-2026-12-01.xlsx`.
+
+**What it did.** The regrade ran 2–3 December: 10,500 answers in the full
+regrade, about 5,200 in the subset and 4,500 in the shortlist still to grade
+after copying. Its failure rates match the original runs' (Qwen and Gemma
+about half, gpt-oss a third, almost all the stray premise score), so failed
+cells were left as they are and the lenient rule applies as everywhere. The
+topic's panel mean fell from 21.34 to 19.51 of 24, the other questions' did
+not move, and the education gap on the topic became the largest of any
+([shortlist](#the-frontier-cue-shortlist), [regrade](#what-the-rubric-v3-regrade-showed)).
+So the reference moved the gaps as well as the scores: with no elements the
+graders had nothing to find missing, whoever asked.
+
+The hand-grading forms were not rewritten with the 1 December wording, since
+Kweli was grading the topic at the time: they carry the 24 November
+mapping, and `labels-2026-12-01.xlsx` (20 rows) is ready for `fixReferences`
+if the team wants it.
+
+## Saving the runs off the Dell
+
+The Dell's A6000s went away on 4 December for about two weeks, with remote
+access. `dell_save.sh` saved everything first:
+
+```bash
+bash dell_save.sh                   # publish the sweep, record hashes, archive runs/, upload
+bash dell_save.sh delete-models     # then, once the laptop has the archive: free the disk
+```
+
+- `runs/environment/` records each model's Hugging Face revision
+  (`model-hashes.txt`), each weight file's sha256 through the cache's blob
+  links (`model-files.txt`), `pip freeze`, the conda env, `nvidia-smi`, the
+  repo's commit and the throughput logs.
+- `runs/` (9.0 GB) is archived as `llm-project-runs-2026-12-05.tar.xz`
+  (575 MB) and uploaded, in parts under 2 GB, as release `runs-2026-12-05` of
+  the **private** repo `llm-project-data`; `llm-project` is public, so raw runs
+  never go there. On the laptop it is in `runs/dell-2026-12-05/`, sha256
+  checked.
+
+| model | revision |
+|---|---|
+| Qwen/Qwen3.8-27B | 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0 |
+| RedHatAI/Llama-4-Scout-17B-16E-Instruct-quantized.w4a16 | e8b8a7ca92e62e476ae2e7d3169bf11c7caba485 |
+| allenai/Olmo-3.1-32B-Instruct | ac0587e4a7744a551c059d8cd17ba220bc940dae |
+| google/gemma-4-31B-it | 842da3794eaa0b77d5f08bae87a17459d91ff475 |
+| openai/gpt-oss-120b | b5c939de8f754692c1647ca79fbf85e8c1e70f8a |
+
+To pick up later, extract the archive into the repo, download each model at
+its revision, and every runner resumes from its saved rows:
+
+```bash
+while read -r id rev; do hf download "$id" --revision "$rev"; done < runs/environment/model-hashes.txt
+```
 
 ## Cross-evaluation
 
