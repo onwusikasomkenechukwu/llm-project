@@ -1447,7 +1447,10 @@ removes in `~/cache-before-purge-<date>.txt`.
 
 `bash copy_to_ssd.sh <folder or file>` copies anything large off the Dell onto
 the external SSD (found by its label, SSD), then checks every file read back
-from the disk against its sha256.
+from the disk against its sha256. `bash ssd_to_ssd.sh` does the same from a
+second plugged-in drive into `<SSD>/from-<drive>/` (run it bare to see what is
+on the drive). `bash dell_wrapup.sh` runs `purge-cache`, then lists every file
+over 10 GB on the Dell; it needs `main` checked out.
 
 - `runs/environment/` records each model's Hugging Face revision
   (`model-hashes.txt`), each weight file's sha256 through the cache's blob
