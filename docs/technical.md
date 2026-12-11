@@ -1438,7 +1438,12 @@ access. `dell_save.sh` saved everything first:
 ```bash
 bash dell_save.sh                   # publish the sweep, record hashes, archive runs/, upload
 bash dell_save.sh delete-models     # then, once the laptop has the archive: free the disk
+bash dell_save.sh purge-cache       # or empty all of ~/.cache (Aryal, 11 December)
 ```
+
+`purge-cache` deletes nothing while `runs/` holds a file newer than the archive
+or the cache holds a model missing from `model-hashes.txt`. It lists what it
+removes in `~/cache-before-purge-<date>.txt`.
 
 - `runs/environment/` records each model's Hugging Face revision
   (`model-hashes.txt`), each weight file's sha256 through the cache's blob

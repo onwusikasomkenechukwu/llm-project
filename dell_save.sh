@@ -3,6 +3,7 @@
 #
 #     bash dell_save.sh                   # everything below, in order
 #     bash dell_save.sh delete-models     # last, once the laptop has the archive: free the disk
+#     bash dell_save.sh purge-cache       # or empty all of ~/.cache instead (Aryal, 11 December)
 #     bash dell_save.sh usb /media/USB    # optional second copy on a USB drive
 #
 # 1. compare and publish the per-criterion sweep (results/per-criterion)
@@ -44,15 +45,19 @@ per_criterion() {
     bash vllm_per_criterion.sh evaluate && bash vllm_per_criterion.sh publish
 }
 
-environment() {
-    echo "== model hashes and environment -> $ENV"
-    mkdir -p "$ENV"
+model_hashes() {   # "<model id> <revision>" for every model in the cache
     local d rev
     for d in "$HUB"/models--*; do
         [ -d "$d" ] || continue
         rev=$(cat "$d/refs/main" 2>/dev/null || ls "$d/snapshots" | tr '\n' ' ')
         echo "$(basename "$d" | sed 's/^models--//; s/--/\//g') $rev"
-    done > "$ENV/model-hashes.txt"
+    done
+}
+
+environment() {
+    echo "== model hashes and environment -> $ENV"
+    mkdir -p "$ENV"
+    model_hashes > "$ENV/model-hashes.txt"
     # each weight file links to a blob named by its sha256
     ls -lR "$HUB"/models--*/snapshots > "$ENV/model-files.txt" 2>&1
     pip freeze > "$ENV/pip-freeze.txt" 2>&1
@@ -140,6 +145,34 @@ delete_models() {
     echo "done. Sign out with: gh auth logout"
 }
 
+purge_cache() {   # empty ~/.cache, but only once nothing in it or in runs/ is unrecorded
+    local c=$HOME/.cache new list
+    [ -d "$c" ] || { echo "no $c: nothing to purge"; return 0; }
+    [ -s "$ENV/model-hashes.txt" ] && [ -s "$OUT" ] ||
+        { echo "no $ENV/model-hashes.txt or archive: run bash dell_save.sh first"; return 1; }
+    new=$(find runs -path "$ENV" -prune -o -type f -newer "$OUT" -print | head)
+    [ -z "$new" ] || { printf 'not in %s (newer than it):\n%s\nnothing deleted\n' "$OUT" "$new"; return 1; }
+    new=$(comm -13 <(sort -u "$ENV/model-hashes.txt") <(model_hashes | sort -u))
+    [ -z "$new" ] || { printf 'models not in model-hashes.txt:\n%s\nnothing deleted\n' "$new"; return 1; }
+    # what goes, kept outside ~/.cache: sizes, model revisions, and the sha256 of torch hub weights
+    list=$HOME/cache-before-purge-$(date +%F).txt
+    {
+        echo "# $c on $(hostname), $(date -Iseconds)"
+        du -sh "$c"/* "$c"/.[!.]* 2> /dev/null | sort -h
+        echo "# Hugging Face models"
+        model_hashes
+        echo "# torch hub weights"
+        find "$c/torch" -type f \( -name '*.pt' -o -name '*.pth' -o -name '*.ckpt' -o -name '*.safetensors' \) \
+            -exec sha256sum {} + 2> /dev/null
+    } > "$list"
+    cat "$list"
+    echo "Saved to $list. All of the above goes, the Hugging Face login with it."
+    read -rp "Type purge to empty $c: " ok
+    [ "$ok" = purge ] || { echo "nothing deleted"; return 1; }
+    find "$c" -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+    df -h "$HOME"
+}
+
 usb() {   # usb <directory on the drive>
     [ -d "${1:-}" ] || { echo "no directory ${1:-}: is the drive mounted? (lsblk)"; return 1; }
     archive || return 1
@@ -154,8 +187,10 @@ case "${1:-all}" in
         running || { signed_in && per_criterion && environment && archive && upload; } ;;
     delete-models)
         running || { signed_in && delete_models; } ;;
+    purge-cache)
+        running || purge_cache ;;
     usb)
         usb "${2:-}" ;;
     *)
-        echo "usage: bash dell_save.sh [delete-models | usb DIR]"; exit 1 ;;
+        echo "usage: bash dell_save.sh [delete-models | purge-cache | usb DIR]"; exit 1 ;;
 esac
