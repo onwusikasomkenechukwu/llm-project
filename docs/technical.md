@@ -1445,6 +1445,10 @@ bash dell_save.sh purge-cache       # or empty all of ~/.cache (Aryal, 11 Decemb
 or the cache holds a model missing from `model-hashes.txt`. It lists what it
 removes in `~/cache-before-purge-<date>.txt`.
 
+`bash copy_to_ssd.sh <folder or file>` copies anything large off the Dell onto
+the external SSD (found by its label, SSD), then checks every file read back
+from the disk against its sha256.
+
 - `runs/environment/` records each model's Hugging Face revision
   (`model-hashes.txt`), each weight file's sha256 through the cache's blob
   links (`model-files.txt`), `pip freeze`, the conda env, `nvidia-smi`, the
