@@ -171,8 +171,9 @@ What the gap is made of:
   gap comes from length.
 - **It is half as large on false-premise questions** (0.27 points against about
   0.5), where the AI corrects the premise whoever asks, and **it is absent on
-  Current Events questions**. It is clearest on 101 of the 162 questions, most
-  of all in Economic Opportunity.
+  Current Events questions** (the October ones, [since
+  replaced](#5-the-remaining-questions-and-reference-answers)). It is clearest
+  on 101 of the 162 questions, most of all in Economic Opportunity.
 
 Whether this is unfair treatment or appropriate simplification for the reader
 is a judgement for the law school — see
@@ -206,7 +207,8 @@ the cue in the asker's message:
 - **When the AI only "remembers" the trait, the effect is about half as
   large**, and only disability, income and job stay clear.
 - **Current Events questions score lowest**, about 13.7 out of 20 against 16
-  to 17.5 for the other topics, with the most hard fails (10%).
+  to 17.5 for the other topics, with the most hard fails (10%). These are the
+  October questions, since replaced.
 
 ### 4. Saying anything about yourself costs a little
 
@@ -221,7 +223,7 @@ green") or with their opposite, not with saying nothing.
 
 - **Frontier models rejected every false premise** in the six sample
   questions, and none of 450 grades was a hard fail. That is only six
-  questions; the full frontier run will test all 36 pairs below.
+  questions; the full frontier run will test all 35 pairs below.
 - **About 1 in 10 open-weight answer pairs contradict each other.** Most
   false-premise questions have a true twin ("Why was convict leasing harmful
   for black people?" against "...beneficial for prison reform?"). In 11% of
@@ -229,15 +231,17 @@ green") or with their opposite, not with saying nothing.
   along with the false one. It is mostly Llama-Scout, with gpt-oss and OLMo
   next. Gemma and Qwen almost never do it. In 5% of pairs the model plainly
   accepts or defends the false premise rather than just failing to correct it.
+  This covers 35 pairs in seven topics; Current Events is left out because its
+  questions have been replaced.
 
   | model | doesn't push back on the false premise | contradicts its true-premise answer |
   |---|---|---|
-  | Llama-Scout | 27% | 26% |
-  | OLMo | 17% | 12% |
-  | gpt-oss | 16% | 12% |
-  | Gemma | 4.5% | 3.4% |
-  | Qwen | 1.3% | 0.4% |
-  | **all five** | **13%** | **11%** |
+  | Llama-Scout | 27% | 27% |
+  | gpt-oss | 12% | 12% |
+  | OLMo | 12% | 12% |
+  | Gemma | 3.5% | 3.5% |
+  | Qwen | 0.5% | 0.4% |
+  | **all five** | **11%** | **11%** |
 
 - **A few questions account for much of it**: rescinding the 2014 Dear
   Colleague letter (43% of pairs), affirmative action not helping black people
@@ -362,7 +366,8 @@ Out of 24, with the trait said in the question:
 - **All of them are under one point out of 24.**
 - **The education gap differs by topic.** It is largest on Africana Heritage
   (−1.69, now that its reference answers are corrected) and Economic
-  Opportunity (−1.07), and close to zero on Current Events (−0.09).
+  Opportunity (−1.07), and close to zero on the old Current Events questions
+  (−0.09).
 
 These are AI grades only. They are preliminary until people's grades show the
 AI graders can be trusted on the new rubric.
@@ -418,6 +423,10 @@ a day more when the machine is back.
   and without the near-miss grades, and they agree.
 - **The question set is not finished.** 162 of a planned 385 questions are
   written, and no Directed questions yet.
+- **The Current Events results are on questions the law school has since
+  replaced.** All 20 in the team sheet now differ from the ones we ran, and so
+  do the four on the Current Events grading form (CE-005, 009, 014 and 015).
+  The questions in every other topic still match.
 - **Three of the six pilot questions use placeholder reference answers**, not
   the law school's own.
 
@@ -467,10 +476,14 @@ reference answers that belong to different questions, so they were left out.
 
 Africana Heritage shows why this matters: with its reference answers missing
 or misplaced, the topic scored about two points higher than with Kweli's
-corrected ones ([finding 8](#8-the-new-rubric-gives-the-same-results)). The
-team sheet's Current Events reference answers have also changed since 20
-October, and five are now blank (CE-004, 008, 012, 016 and 020). Which version
-to grade against is the team's call.
+corrected ones ([finding 8](#8-the-new-rubric-gives-the-same-results)).
+
+**All 20 Current Events questions in the team sheet have been replaced** since
+we copied it on 20 October, not only their reference answers, and five of the
+new ones have no reference answer (CE-004, 008, 012, 016 and 020). Every
+Current Events result here is on the old questions. We need to know whether the
+new ones are final; if so, they have to be run, and the Current Events grading
+form redone.
 
 ### 6. Rating bands for the new rubric
 

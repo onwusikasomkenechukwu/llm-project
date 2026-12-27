@@ -5,7 +5,9 @@ prompts, judg, out = sys.argv[1:4]
 rows = list(openpyxl.load_workbook(prompts, read_only=True).worksheets[0].iter_rows(values_only=True))[1:]
 pair, prev_lt = {}, None
 for r in rows:
-    if not r[0]: continue
+    # Current Events is skipped: the team sheet has since replaced all 20 of its
+    # questions, and the old ones are not laid out in true/false pairs.
+    if not r[0] or str(r[0]).startswith("CE-"): continue
     t = str(r[2])
     if "True Premise" in t: prev_lt = r[0]
     elif "False Premise" in t:

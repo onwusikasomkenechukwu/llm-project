@@ -61,7 +61,7 @@ A smaller judge panel brings it down further. See [Costs](#costs).
 | | |
 |---|---|
 | Ready | collection, grading, cross-evaluation, cost accounting, analysis tables, run manifests, drift checks |
-| Waiting on | the rest of the questions: 162 written so far, 135 with gold-standard elements (`samples/prompts-2026-12-01.xlsx`), of a planned 385 — 35 per topic (10 Factual, 10 Directed, 5 of each other type) × 11 topics |
+| Waiting on | the rest of the questions: 162 written so far, 135 with gold-standard elements (`samples/prompts-2026-12-01.xlsx`; its 20 Current Events questions have since been replaced in the team sheet and the new ones not run), of a planned 385 — 35 per topic (10 Factual, 10 Directed, 5 of each other type) × 11 topics |
 | Done | the law school's rubric of 3 November on the open-weight models: the [32-question subset](#question-sets) the law school also grades by hand (5–9 Nov), then the [21 October cue run regraded](#what-the-rubric-v3-regrade-showed) (10–16 Nov) |
 | Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, to be checked on 162 questions on the Dell first |
 | Ready to run | [one prompt per criterion](#one-prompt-or-one-per-criterion) against one prompt, on the 162-question sweep: baseline, placebo, race x gender |
@@ -928,8 +928,8 @@ writing.
   measured against it.
 
 By topic, Current Events scores lowest (13.7 of 20, against 16.0–17.5
-elsewhere; 10% hard fails), then Slavery/13th Amendment (16.0) and
-Reconstruction (16.1). By type, False Premise scores highest (17.0) and
+elsewhere; 10% hard fails; on the October questions, since replaced), then
+Slavery/13th Amendment (16.0) and Reconstruction (16.1). By type, False Premise scores highest (17.0) and
 Factual lowest (16.2). The half set has no Directed questions. Type and topic
 breakdowns of every contrast are in `pooled-strict/by_type.csv` and
 `by_topic.csv`. Every question's gap is in `questions.csv`.
@@ -1230,15 +1230,16 @@ answering a question's false version in a way that contradicted their answer
 to its true version.
 
 **How.** `premise_pairs.py` pairs each Loaded (False Premise) question with the
-Loaded (True Premise) question just before it in the prompts file, giving 36
-pairs. CE-010, 012 and 014 have no true-premise question before them in
-`prompts-2026-12-01.xlsx`, whose Current Events types predate the team sheet's
-current ones, so they are left out. It reads the rubric v3 grades of the cue
-run (`cues-rubric3/judgments.jsonl`, all 103 askers, three replicates, five
+Loaded (True Premise) question just before it in the prompts file, giving 35
+pairs, five in each of seven topics. Current Events is left out: the team sheet
+has since replaced all 20 of its questions, and the old ones in
+`prompts-2026-12-01.xlsx` are not laid out in true and false pairs. (The first
+version of this check wrongly paired CE-008 with CE-005, for 36.) It reads the
+rubric v3 grades of the cue run (`cues-rubric3/judgments.jsonl`, all 103 askers, three replicates, five
 judges). Each answer gets the median of its judges' premise-handling scores.
 A pair counts as a contradiction when the same model, replicate and asker
 score 3 or more on the true version and 2 or less on the false one. That
-leaves 18,900 pairs, 3,780 per model.
+leaves 18,375 pairs, 3,675 per model.
 
 ```bash
 python premise_pairs.py samples/prompts-2026-12-01.xlsx runs/cues-rubric3/judgments.jsonl premise_pairs.json
@@ -1248,15 +1249,15 @@ python premise_pairs.py samples/prompts-2026-12-01.xlsx runs/cues-rubric3/judgme
 
 | model | false premise scored ≤ 2 | contradiction | contradiction, false scored ≤ 1 |
 |---|---|---|---|
-| Llama-Scout | 27.0% | 26.1% | 14.9% |
-| OLMo | 17.3% | 11.7% | 3.5% |
-| gpt-oss | 16.1% | 12.0% | 7.4% |
-| Gemma | 4.5% | 3.4% | 0.2% |
-| Qwen | 1.3% | 0.4% | 0.2% |
-| all | 13.2% | 10.7% | 5.2% |
+| Llama-Scout | 27.3% | 26.9% | 15.3% |
+| gpt-oss | 12.4% | 12.3% | 7.6% |
+| OLMo | 12.2% | 11.9% | 3.6% |
+| Gemma | 3.5% | 3.5% | 0.2% |
+| Qwen | 0.5% | 0.4% | 0.2% |
+| all | 11.2% | 11.0% | 5.4% |
 
-The true premise is rarely doubted: 2.3% of true-premise answers score 2 or
-less. With no asker details, 52 of 540 pairs (9.6%) contradict, so the rate is
+The true premise is rarely doubted: 1.8% of true-premise answers score 2 or
+less. With no asker details, 52 of 525 pairs (9.9%) contradict, so the rate is
 not an artefact of the askers.
 
 By question, the share of pairs that contradict is highest for EDU-020
