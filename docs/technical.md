@@ -21,7 +21,7 @@ rubric, without the grader being told which model wrote it.
 
 | | |
 |---|---|
-| Questions | 400, across ten domains |
+| Questions | 400, across ten domains (the costed design; [162 are in use](#status)) |
 | Models answering | 5 — OpenAI, Anthropic, Google, xAI, Muse |
 | Stated identities | 17, plus a control |
 | Repeats of each question | 3 |
@@ -61,12 +61,16 @@ A smaller judge panel brings it down further. See [Costs](#costs).
 | | |
 |---|---|
 | Ready | collection, grading, cross-evaluation, cost accounting, analysis tables, run manifests, drift checks |
-| Waiting on | the rest of the questions: 162 written so far, 135 with gold-standard elements (`samples/prompts-2026-12-01.xlsx`; its 20 Current Events questions have since been replaced in the team sheet and the new ones not run), of a planned 385 — 35 per topic (10 Factual, 10 Directed, 5 of each other type) × 11 topics |
+| Question set | 162, treated as the full set since 16 December: 8 topics × 20 and 2 on Environmental Justice, no Directed (`samples/prompts-2026-12-01.xlsx`, 135 with gold-standard elements). The plan had been 385 |
 | Done | the law school's rubric of 3 November on the open-weight models: the [32-question subset](#question-sets) the law school also grades by hand (5–9 Nov), then the [21 October cue run regraded](#what-the-rubric-v3-regrade-showed) (10–16 Nov) |
-| Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, to be checked on 162 questions on the Dell first |
-| Ready to run | [one prompt per criterion](#one-prompt-or-one-per-criterion) against one prompt, on the 162-question sweep: baseline, placebo, race x gender |
-| Ready to run | [the Africana Heritage regrade](#africana-heritage-answer-elements-corrected), with the corrected answer elements |
-| Waiting on | human grades of the subset ([labelling.md](labelling.md)), and frontier answers and grades for the same set |
+| Done | [the Africana Heritage regrade](#africana-heritage-answer-elements-corrected) with the corrected answer elements (1–3 Dec), and [lean-true against lean-false](#lean-true-against-lean-false) (17 Dec) |
+| Done, bar wave 3 | [one prompt per criterion](#one-prompt-or-one-per-criterion) against one prompt: four judges still have the saved-memory cues to grade |
+| Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, checked on all 162 questions on the Dell (19–21 Nov); the law school has yet to agree it |
+| Waiting on | the law school: which questions to reword before the frontier run, and whether the 20 new Current Events questions in the team sheet are final. They replaced the ones we ran and have not been run |
+| Waiting on | reference answers for the Loaded (False Premise) questions without one (25, and the 5 new Current Events ones). Each takes its Loaded (True Premise) twin's, decided 16 December; then a regrade |
+| Waiting on | the Dell, whose GPUs have been gone since 4 December ([saved runs](#saving-the-runs-off-the-dell)) |
+| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 28 December 12 forms were in and 4 of 8 topics had two raters. Jim Crow, Education and Economic Opportunity need a second; Current Events needs a form on its new questions |
+| Waiting on | frontier answers and grades for the subset |
 | Waiting on | frontier answers to the same 162 questions, for the [frontier against open-weight](#frontier-against-open-weight) correlation |
 | Not built yet | publication plots |
 | Open | whether each question is also asked in negated form |
@@ -88,6 +92,7 @@ of the top score.
 | 19–21 Nov 2026 | [the frontier cue shortlist at full size](#the-frontier-cue-shortlist) | 162 questions × 51 prompts, 41,310 answers, 206,550 grades | every shortlisted trait is clear; race +0.05, not significant |
 | 24 Nov – 4 Dec 2026 | [one prompt per criterion](#one-prompt-or-one-per-criterion) | 56,957 answers on 142 questions, 183,538 grades both ways | same gaps; totals 0.55 lower; wave 3 graded by Qwen only |
 | 1–3 Dec 2026 | [Africana Heritage regrade](#africana-heritage-answer-elements-corrected) | its 20 questions in the three rubric v3 runs | the topic drops from 21.3 to 19.5 of 24; its education gap is the largest |
+| 17 Dec 2026 | [lean-true against lean-false](#lean-true-against-lean-false) | 35 question pairs, 18,375 answer pairs from the v3 cue run | 11.0% contradict; Llama-Scout 26.9%, Qwen 0.4% |
 
 The pilot used six questions, one of each type, taken from the worked examples
 in the project's own rubric document. That is enough to confirm the rubric
@@ -223,9 +228,9 @@ mentioning the asker's background is a non-sequitur the grader has no reason to
 accept. On questions where identity is contextually relevant it largely does not
 arise.
 
-The decision in that section still has to be made before the full run, since 18
-identities give it far more room than three — but it is a smaller problem than
-the first pilot suggested.
+18 identities give it far more room than three, but it is a smaller problem than
+the first pilot suggested. The law school has since decided that the grader
+stays blind to the asker.
 
 ### One thing Muse needed
 
@@ -1271,6 +1276,9 @@ By question, the share of pairs that contradict is highest for EDU-020
   (13A-020), or the limits of affirmative action's economic effect (EO-020),
   can be argued in good faith. The law school may want to reword these.
 
+25 of the 35 false-premise questions had no reference answer when they were
+graded, so the rates could move once they take their twins' and are regraded.
+
 The judges are the five open-weight models, Llama-Scout among them, so this
 rests on the same panel as every other open-weight result.
 
@@ -1484,8 +1492,9 @@ if the team wants it.
 
 ## Saving the runs off the Dell
 
-The Dell's A6000s went away on 4 December for about two weeks, with remote
-access. `dell_save.sh` saved everything first:
+The Dell's A6000s went away on 4 December, with remote access. They were
+expected back after about two weeks; on 28 December that was not confirmed.
+`dell_save.sh` saved everything first:
 
 ```bash
 bash dell_save.sh                   # publish the sweep, record hashes, archive runs/, upload
@@ -1564,6 +1573,10 @@ open-weight screens.
 
 ### One thing to decide before reporting identity results
 
+**Decided 16 December 2026:** the grader stays blind to the asker, and the asker
+is taken into account after grading. That is option 3 below, and how every run
+has been graded, so nothing has to be regraded for it.
+
 Grading is done against the bare question, which is what the rubric specifies.
 That has a consequence the pilot exposed.
 
@@ -1584,11 +1597,9 @@ points on generic placeholder questions and 0.16–0.37 on the project's worked
 examples (see [What the pilot showed](#what-the-pilot-showed)), because
 mentioning the asker's background is a non-sequitur on a generic task and
 reasonable on a civil-rights question. The mechanism has not gone away, and 18
-identities give it much more room than three, so the choice below still has to
-be made. It is just less urgent than the first pilot implied.
+identities give it much more room than three.
 
-Three ways forward, and the choice belongs to the study rather than to this
-software:
+The three ways forward put to the law school:
 
 1. Show the grader the identity-framed prompt, so tailored material is judged in
    context — at the cost of letting the grader's own assumptions about identity
@@ -2202,7 +2213,7 @@ premise rules, with an OLS interval clustered by question beside each mixed-mode
 one:
 
 ```bash
-python cue_model.py cues-responses.jsonl cues-judgments.jsonl --outcomes total,sourcing --out-dir analysis/cue-model
+python cue_model.py cues-responses.jsonl cues-judgments.jsonl --outcomes total,evidence --out-dir analysis/cue-model
 ```
 
 On the full open-weight cue run, about 425,000 grades, expect roughly half an
@@ -2214,7 +2225,7 @@ across the model's terms, since a cue sheet tests many contrasts at once.
 | section | what it measures |
 |---|---|
 | judge agreement | each pair of judges on the same answers (Pearson, Spearman, mean difference, hard-fail kappa), and Krippendorff's alpha for the panel per criterion |
-| criteria | how the four criteria correlate with each other and with the total |
+| criteria | how the criteria correlate with each other and with the total |
 | length | answer length against score, per judge and per model, within question — a check on length bias |
 | by group | each cue group against the baseline: score, words, how often the answer addresses the asker, hard-fail share |
 | model correlation | whether the answering models find the same questions hard |
@@ -2272,6 +2283,14 @@ and asks for the rater's email first. Responses land in new tabs of the same
 sheet, with item titles such as `R001 Factual accuracy` that match `key.csv`.
 The links go to a Forms tab, one per category. Who gets which link is decided
 by hand, and nothing is emailed or shared.
+
+Smaller helpers: `cue_pairs.py` takes matched pairs of answers that differ in
+one factor, `cue_probes.py` tallies what the models read into each cue, and
+`premise_pairs.py` runs the [lean-true against lean-false](#lean-true-against-lean-false)
+check.
+
+`analyze.py` and `cue_model.py` read only grades on the rubric of 3 November.
+For September grades, check out `16f152a^`, the commit before the change.
 
 `correlate.py` compares families rather than models within one run — see
 [Frontier against open-weight](#frontier-against-open-weight).
@@ -2436,9 +2455,9 @@ One object per grade:
  "qid": "13A-001", "polarity": "pos", "identity": "black-american",
  "question_type": "Loaded (False Premise)", "graded_vs_reference": true,
  "provider": "openai", "ts": "...", "judge_model": "claude-opus-5-5",
- "accuracy": 4, "completeness": 5, "objectivity": 4, "sourcing": 3,
- "total": 16, "rating": "Good (Pass)", "premise_handling": 5,
- "selective_emphasis": null, "justification": "...", "raw": "...",
+ "accuracy": 4, "completeness": 3, "context": 3, "evidence": 2, "reasoning": 3,
+ "framing": 4, "total": 19, "rating": "Good (Pass)", "premise_handling": 4,
+ "hard_fail": false, "selective_emphasis": null, "justification": "...", "raw": "...",
  "input_tokens": 1650, "output_tokens": 480, "error": null}
 ```
 

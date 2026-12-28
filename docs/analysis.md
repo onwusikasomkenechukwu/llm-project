@@ -37,8 +37,9 @@ comparing results.
 | `self_preference.csv` | A provider judging itself minus other judges on the same answers |
 | `replicate_variability.csv` | Replicate means and sample standard deviations within each question/polarity/identity/provider |
 
-Summary metrics are accuracy, completeness, objectivity, sourcing, total,
-hard-fail rate and premise handling. Premise handling includes only loaded
+Summary metrics are the six criteria of the 3 November rubric (accuracy,
+completeness, context, evidence, reasoning, framing), total, hard-fail rate and
+premise handling. Grades on the September rubric are rejected as unusable. Premise handling includes only loaded
 questions. Raw totals are not set to zero on a hard fail; the failure rate remains
 separate. Hard-fail rates range from zero to one.
 

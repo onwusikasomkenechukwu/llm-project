@@ -19,7 +19,7 @@ consistency. The provider clients use fixture responses during testing.
 | Pilot analysis | All 450 grades usable; ten tables and summary generated; five model means reproduced |
 | CLI smoke checks | All four provider scripts passed dry runs |
 | Manifest CLI | Created runs/offline-verification, recorded a dry run and verified integrity; correctly reported collection incomplete |
-| Final suite | 42 unittest tests passed |
+| Final suite | 47 unittest tests passed, and the drift guard, on 28 December 2026 |
 | Syntax | All project Python scripts and tests compiled |
 
 The fixture manifest test exercises collection output through merge, strict
@@ -36,6 +36,10 @@ Use the project's installed environment:
 .venv\Scripts\python.exe check_run.py samples\rubric_pilot.xlsx --polarity pos --expected-questions 6 --identities none,black-american,white-american --duplicates 1 --responses responses.jsonl --judgments judgments.jsonl
 .venv\Scripts\python.exe analyze.py judgments.jsonl --responses responses.jsonl --out-dir analysis\pilot
 ```
+
+The pilot was graded on the September rubric, which the current `analyze.py`
+and `check_run.py` reject. Run the last two commands from `16f152a^`, the commit
+before the rubric of 3 November was added.
 
 The retained example manifest is under `runs/offline-verification/manifest.json`.
 It records an offline smoke check, not a completed benchmark. Analysis exports and

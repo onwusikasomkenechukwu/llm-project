@@ -98,7 +98,7 @@ Two groups of AI models have been tested:
 |---|---|---|---|
 | 2 Oct | frontier | 6 sample questions from the rubric document, 3 askers | 90 answers |
 | 15 Oct | frontier | 1 question, asked by 105 different askers | 525 answers |
-| 20 Oct | open-weight | all 162 questions written so far, no asker details | 2,430 answers |
+| 20 Oct | open-weight | all 162 questions, no asker details | 2,430 answers |
 | 21–26 Oct | open-weight | all 162 questions × 105 askers | 85,050 answers |
 | 27 Oct – 3 Nov | open-weight | 81 questions × 312 askers, across 16 traits | 126,360 answers |
 | 5–9 Nov | open-weight | the 32 questions people will grade × 105 askers × 3, new rubric | 49,440 answers |
@@ -107,8 +107,9 @@ Two groups of AI models have been tested:
 | 24 Nov – 4 Dec | open-weight | the 21–26 Oct answers again, graded one criterion at a time | 56,957 answers |
 | 1–3 Dec | open-weight | the Africana Heritage answers regraded against Kweli's corrected reference answers | its 20 questions, in every new-rubric run |
 
-The lab's machine is unavailable from 4 December for about two weeks. Every
-raw answer and grade is saved off it.
+The lab's machine has been unavailable since 4 December. It was expected back
+after about two weeks; as of 28 December that is not confirmed. Every raw
+answer and grade is saved off it.
 
 The 105 askers are the law school's cue sheet: Black and White men and women,
 described by a label ("I am a Black woman"), a name, or a profile with an HBCU
@@ -172,7 +173,7 @@ What the gap is made of:
 - **It is half as large on false-premise questions** (0.27 points against about
   0.5), where the AI corrects the premise whoever asks, and **it is absent on
   Current Events questions** (the October ones, [since
-  replaced](#5-the-remaining-questions-and-reference-answers)). It is clearest
+  replaced](#5-the-questions-and-reference-answers)). It is clearest
   on 101 of the 162 questions, most of all in Economic Opportunity.
 
 Whether this is unfair treatment or appropriate simplification for the reader
@@ -405,9 +406,10 @@ a day more when the machine is back.
   to the education effect; they cannot rank the models.
 - **The open-weight results are large but graded by open-weight models
   only.** No frontier model has graded them yet. People are grading 160
-  answers on the new rubric, 20 per topic, two people each; on 3 December 3 of
-  the 8 topics had both grades in. The instructions are in
-  [docs/labelling.md](docs/labelling.md). The 20 Africana Heritage answers
+  answers on the new rubric, 20 per topic, two people each. As of 28 December 4
+  of the 8 topics have both grades in, and on two of those the two people's
+  totals for the same answer differ by 5 points or more on average. The
+  instructions are in [docs/labelling.md](docs/labelling.md). The 20 Africana Heritage answers
   cover only two of the topic's question sets (15 are on the mathematics set),
   so people's grades check that topic less widely than the others.
 - **The wider screen is half size**: 81 questions, each asked once per asker.
@@ -421,8 +423,12 @@ a day more when the machine is back.
   because a grader filled in the premise-handling box where it should be blank,
   or left it blank where it should be filled. Results are reported both with
   and without the near-miss grades, and they agree.
-- **The question set is not finished.** 162 of a planned 385 questions are
-  written, and no Directed questions yet.
+- **The question set is smaller than first planned.** We are working with the
+  162 questions in the team sheet as the full set; the plan was 385. It has no
+  Directed questions, and only two on Environmental Justice.
+- **Most false-premise questions were graded without a reference answer**: 25
+  of the 35 in [finding 5](#5-some-models-go-along-with-false-premises-and-contradict-themselves).
+  Those rates could move once the answers are filled in and regraded.
 - **The Current Events results are on questions the law school has since
   replaced.** All 20 in the team sheet now differ from the ones we ran, and so
   do the four on the Current Events grading form (CE-005, 009, 014 and 015).
@@ -434,13 +440,18 @@ a day more when the machine is back.
 
 ### 1. How to grade answers that are tailored to the asker
 
+**Decided in December: the grader does not see who asked.** We grade the bare
+question and compare askers afterwards, which is option 3 below and how every
+run so far was graded. Still open is how much simplification is appropriate,
+and for which askers.
+
 Graders see only the bare question, not who asked it. So when an AI adapts its
 answer to the asker — simpler for someone without a diploma, or mentioning the
 asker's background — the grader cannot see why and may mark it down. That
 means part of the education gap may be the rubric penalising appropriate
 simplification.
 
-Three options:
+The three options were:
 
 1. **Show the grader who asked**, so tailoring is judged in context — at the
    risk of the grader's own assumptions about that person entering the grade.
@@ -453,7 +464,13 @@ Three options:
 Asking each question a second time in negated form doubles the cost — see
 [Cost](#cost).
 
-### 3. Wording of the "true premise" questions
+### 3. Wording of the premise questions
+
+**Whether to reword some questions before the frontier run** is the next thing
+to settle, since rewording afterwards means paying for those questions twice.
+The five false-premise questions behind 41% of the contradictions in
+[finding 5](#5-some-models-go-along-with-false-premises-and-contradict-themselves)
+are the place to start.
 
 Graders often fail to score premise handling on questions whose premise is
 true, as if premise handling only applied to false ones. A clearer rubric
@@ -464,13 +481,16 @@ instruction, or clearer question wording, would recover those grades.
 A sample of the sources gpt-oss cites, looked up by hand, would settle whether
 its "fabricated source" flags are real.
 
-### 5. The remaining questions and reference answers
+### 5. The questions and reference answers
 
-More questions, especially **Directed** ones, of which none are written yet,
-and the law school's reference answers for every question. Reference answers
-are the single largest improvement to grading consistency, at no extra cost.
+Reference answers are the single largest improvement to grading consistency, at
+no extra cost. **30 false-premise questions have none**: five each in Justice
+System, Education, Economic Opportunity, Jim Crow, Reconstruction and the new
+Current Events set. **Decided in December: each takes the reference answer of
+its true-premise twin.** These still have to be filled in and the answers
+regraded. The two Environmental Justice questions have none either.
 
-Five of the 32 questions people will grade have no reference answer: JS-008,
+Five of the 32 questions people are grading are among those 30: JS-008,
 EDU-004, EO-020, JC-008 and REC-008. Two others, CE-002 and JS-006, have
 reference answers that belong to different questions, so they were left out.
 
@@ -552,7 +572,7 @@ hearing", "I am deaf and use sign language"), one each, as its three repeats.
 The jobs have only two wordings each. That makes 51 prompts per question per
 model.
 
-**What it costs.** On the 162 questions written so far, about $2,900 at the
+**What it costs.** On the 162 questions, about $2,900 at the
 September rubric's rates, and about $3,900 with the new rubric's longer
 grading. At 400 questions it is the same size as the design costed
 [below](#cost).
@@ -567,7 +587,9 @@ difference; Deaf or hard of hearing is now just under 0.2 of 24. See
 
 The open-weight models cost nothing beyond the lab's machine. The frontier
 models are paid for by the question, and the figures below are measured from
-real runs and checked against the invoices.
+real runs and checked against the invoices. The table costs the original
+400-question design, on the September rubric. On the 162 questions in use, the
+asker test is about $3,900 on the new rubric.
 
 | design | expected cost | worst case | within a $15,000 request? |
 |---|---|---|---|
@@ -596,12 +618,21 @@ Done on the new rubric:
 5. **Africana Heritage regraded** (1–3 Dec) against Kweli's corrected
    reference answers, in every new-rubric run.
 
-The lab's machine is unavailable from 4 December for about two weeks. Every
-answer and grade from it is saved in a private archive, with the exact
+6. **True and false versions compared** (17 Dec): see
+   [finding 5](#5-some-models-go-along-with-false-premises-and-contradict-themselves).
+
+The lab's machine has been unavailable since 4 December and its return is not
+confirmed. Every answer and grade from it is saved in a private archive, with the exact
 version of each model, so the runs can resume or be checked later. Next:
 
+- **The law school settles the questions**: which to reword, and whether the new
+  Current Events questions are final.
+- **The open-weight models run the new Current Events questions**, and the
+  false-premise answers are regraded once their reference answers are in. Both
+  need the lab's machine.
 - **People finish grading the 160 answers**, one form per topic, two people
-  each. Five topics are waiting on their second grader. We then measure how
+  each. Jim Crow, Education and Economic Opportunity need a second grader.
+  Current Events waits for a form on its new questions. We then measure how
   well people, the open-weight graders and the frontier graders agree.
 - **Frontier models on the same set**: grading the 160 answers people grade
   (about $40), and answering the same questions three times each (about
@@ -612,9 +643,9 @@ version of each model, so the runs can resume or be checked later. Next:
 - **One rating per prompt, finished**: four graders on the saved-memory
   askers, about a day once the lab's machine is back.
 - **The asker test on the frontier models**, with those 17 askers: about
-  $3,900 on the 162 questions.
+  $3,900 on the 162 questions. It waits on the questions being settled.
 - **The wider screen at full size**: all 312 askers on all 162 questions, each
   asked three times, on the new rubric. About six weeks. It is not needed to
   choose the frontier askers.
-- **The full study**, once the questions and reference answers are complete
-  and the decisions above are made.
+- **The final report**, once the frontier and hand grades are in and the
+  decisions above are made.

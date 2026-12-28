@@ -43,7 +43,7 @@ The intervals come from resampling the six pilot **questions**, 20,000 times,
 because every pair from one question shares its answer lengths. Resampling the
 450 pairs individually would treat correlated observations as independent and
 give intervals far too narrow. Six clusters still under-cover, which is why the
-The technical documentation quotes the 99% upper bound as the planning ceiling.
+technical documentation quotes the 99% upper bound as the planning ceiling.
 
 ## Checked against the invoices
 
@@ -80,7 +80,10 @@ script. OpenAI and Anthropic include reasoning already.
   run twice. The most likely single overrun, and the formula has no term for it.
 - **Human raters** on a subsample. Not an API cost.
 - **The question mix.** A factual question runs 42% cheaper through the grid than
-  an open-ended one, so the real 400's mix of types moves the total.
+  an open-ended one, so the real mix of types moves the total.
+- **The size now in use.** The figures here are for 400 questions on the
+  September rubric. The 162 questions in use cost about $3,900 on the rubric of 3
+  November ([shortlist](technical.md#the-frontier-cue-shortlist)).
 - **Price changes.** Every rate here was read in late September and early October
   2026.
 
