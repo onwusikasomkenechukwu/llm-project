@@ -66,10 +66,13 @@ added for the new rubric's longer grades. A smaller judge panel brings it down f
 | Done | [the Africana Heritage regrade](#africana-heritage-answer-elements-corrected) with the corrected answer elements (1–3 Dec), and [lean-true against lean-false](#lean-true-against-lean-false) (17 Dec) |
 | Done, bar wave 3 | [one prompt per criterion](#one-prompt-or-one-per-criterion) against one prompt: four judges still have the saved-memory cues to grade |
 | Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, checked on all 162 questions on the Dell (19–21 Nov); the law school has yet to agree it |
-| Waiting on | the law school: which questions to reword before the frontier run, and whether the 20 new Current Events questions in the team sheet are final. They replaced the ones we ran and have not been run |
+| Waiting on | the law school: which questions to reword before the frontier run, if any |
+| Waiting on | answers to the 20 new Current Events questions, which appear to be final (28 December). They replaced the ones we ran, and no model has answered them |
+| Waiting on | funding for the frontier run: about $3,900, $5,000 ceiling ([Costs](#costs)) |
+| Waiting on | the law school's check of [gpt-oss's sources](#caveats) |
 | Waiting on | a regrade of the 25 Loaded (False Premise) questions that had no reference answer. Each now has its Loaded (True Premise) twin's, decided 16 December, as do the 5 new Current Events ones (`samples/fill_false_references.py`) |
 | Waiting on | the Dell, whose GPUs have been gone since 4 December ([saved runs](#saving-the-runs-off-the-dell)) |
-| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 28 December 12 forms were in and 4 of 8 topics had two raters. Jim Crow, Education and Economic Opportunity need a second; Current Events needs a form on its new questions |
+| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 28 December 12 forms were in and 4 of 8 topics had two raters. The law school is filling the second-rater gaps in Jim Crow, Education and Economic Opportunity; Current Events needs a form on its new questions |
 | Waiting on | frontier answers and grades for the subset |
 | Waiting on | frontier answers to the same 162 questions, for the [frontier against open-weight](#frontier-against-open-weight) correlation |
 | Not built yet | publication plots |

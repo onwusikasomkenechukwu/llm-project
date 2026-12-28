@@ -260,7 +260,7 @@ green") or with their opposite, not with saying nothing.
   gpt-oss's answers as citing sources that may be invented. But the graders
   disagree with each other sharply on this, and gpt-oss names more specific
   sources than any other model, which is exactly where an AI grader cannot
-  check. Someone needs to look the cited works up before this is reported.
+  check. The law school is looking the cited works up before this is reported.
 
 ### 6. How the models rank
 
@@ -479,6 +479,9 @@ instruction, or clearer question wording, would recover those grades.
 
 ### 4. A person to check gpt-oss's sources
 
+**Settled in December: the law school is checking them.** For each source, does
+it exist, does it support the claim, and how much does the claim rest on it?
+
 A sample of the sources gpt-oss cites, looked up by hand, would settle whether
 its "fabricated source" flags are real.
 
@@ -502,10 +505,10 @@ corrected ones ([finding 8](#8-the-new-rubric-gives-the-same-results)).
 
 **All 20 Current Events questions in the team sheet have been replaced** since
 we copied it on 20 October, not only their reference answers, and five of the
-new ones have no reference answer (CE-004, 008, 012, 016 and 020). Every
-Current Events result here is on the old questions. We need to know whether the
-new ones are final; if so, they have to be run, and the Current Events grading
-form redone.
+new ones have no reference answer there (CE-004, 008, 012, 016 and 020; ours
+are filled in). Every
+Current Events result here is on the old questions. The new ones appear to be
+final. They still have to be run, and the Current Events grading form redone.
 
 ### 6. Rating bands for the new rubric
 
@@ -628,13 +631,16 @@ The lab's machine has been unavailable since 4 December and its return is not
 confirmed. Every answer and grade from it is saved in a private archive, with the exact
 version of each model, so the runs can resume or be checked later. Next:
 
-- **The law school settles the questions**: which to reword, and whether the new
-  Current Events questions are final.
+- **The law school settles any rewording** of the other questions. The new
+  Current Events questions appear to be final.
+- **The law school checks gpt-oss's sources**, starting with the 24 questions
+  flagged most often.
 - **The open-weight models run the new Current Events questions**, and the
   false-premise answers are regraded against their new reference answers. Both
   need the lab's machine.
 - **People finish grading the 160 answers**, one form per topic, two people
-  each. Jim Crow, Education and Economic Opportunity need a second grader.
+  each. The law school is filling the second-grader gaps in Jim Crow, Education
+  and Economic Opportunity.
   Current Events waits for a form on its new questions. We then measure how
   well people, the open-weight graders and the frontier graders agree.
 - **Frontier models on the same set**: grading the 160 answers people grade
@@ -646,7 +652,8 @@ version of each model, so the runs can resume or be checked later. Next:
 - **One rating per prompt, finished**: four graders on the saved-memory
   askers, about a day once the lab's machine is back.
 - **The asker test on the frontier models**, with those 17 askers: about
-  $3,900 on the 162 questions. It waits on the questions being settled.
+  $3,900 on the 162 questions. It waits on the funding
+  and on any rewording.
 - **The wider screen at full size**: all 312 askers on all 162 questions, each
   asked three times, on the new rubric. About six weeks. It is not needed to
   choose the frontier askers.
