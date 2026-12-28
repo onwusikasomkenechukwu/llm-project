@@ -21,16 +21,16 @@ rubric, without the grader being told which model wrote it.
 
 | | |
 |---|---|
-| Questions | 400, across ten domains (the costed design; [162 are in use](#status)) |
+| Questions | 162, across eight topics and Environmental Justice (400 were first planned) |
 | Models answering | 5 — OpenAI, Anthropic, Google, xAI, Muse |
-| Stated identities | 17, plus a control |
+| Stated identities | 17 groups, plus a control |
 | Repeats of each question | 3 |
-| Answers collected | 108,000 |
-| Grades produced | 540,000 |
-| **Cost** | **$7,577**, or $15,154 if each question is also negated |
+| Answers collected | 41,310 |
+| Grades produced | 206,550 |
+| **Cost** | about **$3,900**, or $7,800 if each question is also negated |
 
-The cost is measured rather than estimated, and checked against the invoices.
-A smaller judge panel brings it down further. See [Costs](#costs).
+The cost per answer and grade was measured in the pilot, and about a third is
+added for the new rubric's longer grades. A smaller judge panel brings it down further. See [Costs](#costs).
 
 ## Contents
 
@@ -61,13 +61,13 @@ A smaller judge panel brings it down further. See [Costs](#costs).
 | | |
 |---|---|
 | Ready | collection, grading, cross-evaluation, cost accounting, analysis tables, run manifests, drift checks |
-| Question set | 162, treated as the full set since 16 December: 8 topics × 20 and 2 on Environmental Justice, no Directed (`samples/prompts-2026-12-01.xlsx`, 135 with gold-standard elements). The plan had been 385 |
+| Question set | 162, treated as the full set since 16 December: 8 topics × 20 and 2 on Environmental Justice, no Directed (`samples/prompts-2026-12-28.xlsx`, 160 with gold-standard elements and the new Current Events questions; the runs used `prompts-2026-12-01.xlsx` or earlier). The plan had been 385 |
 | Done | the law school's rubric of 3 November on the open-weight models: the [32-question subset](#question-sets) the law school also grades by hand (5–9 Nov), then the [21 October cue run regraded](#what-the-rubric-v3-regrade-showed) (10–16 Nov) |
 | Done | [the Africana Heritage regrade](#africana-heritage-answer-elements-corrected) with the corrected answer elements (1–3 Dec), and [lean-true against lean-false](#lean-true-against-lean-false) (17 Dec) |
 | Done, bar wave 3 | [one prompt per criterion](#one-prompt-or-one-per-criterion) against one prompt: four judges still have the saved-memory cues to grade |
 | Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, checked on all 162 questions on the Dell (19–21 Nov); the law school has yet to agree it |
 | Waiting on | the law school: which questions to reword before the frontier run, and whether the 20 new Current Events questions in the team sheet are final. They replaced the ones we ran and have not been run |
-| Waiting on | reference answers for the Loaded (False Premise) questions without one (25, and the 5 new Current Events ones). Each takes its Loaded (True Premise) twin's, decided 16 December; then a regrade |
+| Waiting on | a regrade of the 25 Loaded (False Premise) questions that had no reference answer. Each now has its Loaded (True Premise) twin's, decided 16 December, as do the 5 new Current Events ones (`samples/fill_false_references.py`) |
 | Waiting on | the Dell, whose GPUs have been gone since 4 December ([saved runs](#saving-the-runs-off-the-dell)) |
 | Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 28 December 12 forms were in and 4 of 8 topics had two raters. Jim Crow, Education and Economic Opportunity need a second; Current Events needs a form on its new questions |
 | Waiting on | frontier answers and grades for the subset |
@@ -1472,7 +1472,8 @@ the pages whose Labels row was corrected, and keeps the responses.
 Each gap compares one question's answers under different cues against the same
 reference, so a wrong reference should shift these questions' scores more
 than their gaps. Every analysis is redone after the regrade all the same.
-Later runs should use `prompts-2026-12-01.xlsx`.
+Later runs should use `prompts-2026-12-28.xlsx`, which also has the
+false-premise references and the team sheet's new Current Events questions.
 
 **What it did.** The regrade ran 2–3 December: 10,500 answers in the full
 regrade, about 5,200 in the subset and 4,500 in the shortlist still to grade
@@ -1644,36 +1645,99 @@ the reference omits without being marked down.
 
 # Costs
 
-Every figure here is measured: tokens recorded on each row of a live pilot run,
-priced at each provider's own rate. None of it is a list-price estimate.
+**The frontier run on the 162 questions should cost about $3,900. Plan for
+$5,000.**
 
-- The method was checked against the invoices of an earlier run and came within
-  **0.05%** of the billed total.
-- The token counts it rests on are published below, so the arithmetic can be
-  checked independently.
-- The figures come from the first five-provider pilot. Rerunning it on 2 October
-  on the final settings gave $7,549 against $7,577, a 99% ceiling of $8,586
-  against $8,593, and xAI grading at $0.02060 against $0.02059, so they stand.
+| | |
+|---|---|
+| Questions | 162 |
+| Askers | 17 groups and a no-asker baseline, three repeats each: 51 prompts per question per model (the jobs have two wordings) |
+| Models | 5, each answering every prompt and grading every answer |
+| Answers | 162 × 51 × 5 = 41,310 |
+| Grades | 41,310 × 5 = 206,550 |
+| Rubric | 3 November, six criteria |
+
+## Budget by account
+
+| account | answering | grading | **total** |
+|---|---|---|---|
+| xAI | $50 | $1,190 | **$1,230** |
+| Muse | $90 | $910 | **$1,000** |
+| Anthropic | $80 | $600 | **$680** |
+| OpenAI | $60 | $530 | **$590** |
+| Google | $80 | $320 | **$400** |
+| **total** | **$360** | **$3,540** | **$3,900** |
+
+Rounded to $10, so rows may not add exactly. Grading is about 90% of the bill.
+
+**How firm it is.**
+
+- **Measured: $2,900.** The cost per answer and per grade from the
+  [pilot](#the-original-400-question-costing), on the September rubric, times
+  the counts above. The method came within 0.05% of an earlier run's invoices.
+- **Estimated: the other $1,000.** The new rubric has a longer prompt and six
+  criteria to rate, and no frontier model has graded on it yet. The budget
+  allows a third on top of the total. The open-weight judges' grades on the two
+  rubrics (about 560 more input tokens, 9–36% more output) point to
+  $3,300–$3,800, so $3,900 is slightly cautious.
+- **Ceiling: $5,000.** The pilot's 99% interval scaled to this run gives about
+  $4,400. The rest allows for the unmeasured grading length.
+
+Having the frontier models grade the 160 hand-graded answers first (about $40)
+would replace the estimate with a measurement.
 
 ## Against a $15,000 request
 
-| | point | 99% ceiling | inside $15,000? |
+| | expected | ceiling | inside $15,000? |
 |---|---|---|---|
-| 400 questions | **$7,577** | $8,593 | yes, though $7,423 left is just short of a full rerun |
-| 800, each question also negated | **$15,154** | $17,186 | **no, over even at the expected cost** |
-| 800 negated, judge panel of four (drops xAI) | **$10,707** | ~$12,100 | yes, with room to spare |
+| 162 questions | **$3,900** | $5,000 | yes, with about $10,000 left even at the ceiling |
+| the run done twice | **$7,800** | $10,000 | yes |
+| each question also negated | **$7,800** | $10,000 | yes |
+| negated, and all of it done twice | **$15,600** | $20,000 | no |
 
-The honest reading: **400 questions fits comfortably, and the negated design does
-not** — $15,154 expected against a $15,000 request, before any allowance for a
-rerun.
+At 162 questions, negations and a five-model judge panel both fit. At the
+original 400 they did not.
 
-Negations and a five-model judge panel cannot both be had for $15,000. Dropping
-xAI from the panel brings the negated design to $10,707 and leaves a rerun
-allowance, which is the overrun the arithmetic cannot predict.
+## Fewer graders
 
-**The design is fixed at 400 questions, 18 identities** — the 17 in the project's
-Identity Matrix plus a no-identity control — **5 providers and 3 replicates, with
-every answer graded by all five models.**
+| judge panel | cost | vs all five |
+|---|---|---|
+| all five | **$3,900** | 100% |
+| four, without xAI | **$2,700** | 70% |
+| Anthropic, Google and OpenAI | **$1,800** | 46% |
+| Google and OpenAI, plus all five on 10% of answers | **$1,500** | 38% |
+| Google and OpenAI | **$1,200** | 31% |
+
+Dropping xAI as a grader saves the most, about $1,200; it would still answer.
+What a smaller panel gives up is under
+[Sizing the judge panel](#sizing-the-judge-panel).
+
+## Pricing a change
+
+| change | cost |
+|---|---|
+| One question, all askers and models | $24 |
+| The 20 Current Events questions | $480 |
+| One prompt per question (one wording of one asker) | $76 |
+| One asker group, three prompts per question | $230 |
+| One answer and its five grades | $0.094 |
+| Negating every question | +$3,900 |
+
+Rewording a question after the run means paying its $24 again.
+
+## The original 400-question costing
+
+The study was first costed at 400 questions, 18 identities and three replicates
+on the September rubric. This is where the measured rates come from. The totals
+in this section are for that design, not for the run now planned.
+
+- Every figure here is measured: tokens recorded on each row of a live pilot
+  run, priced at each provider's own rate. None of it is a list-price estimate.
+- The token counts are published below, so the arithmetic can be checked
+  independently.
+- The figures come from the first five-provider pilot. Rerunning it on 2 October
+  on the final settings gave $7,549 against $7,577, a 99% ceiling of $8,586
+  against $8,593, and xAI grading at $0.02060 against $0.02059, so they stand.
 
     108,000 answers    540,000 grades
 
@@ -1684,7 +1748,7 @@ every answer graded by all five models.**
 | 99% interval | $6,375 – $8,593 | $12,750 – $17,186 |
 | min–max across questions | $5,180 – $9,065 | $10,360 – $18,130 |
 
-## Per account
+### Per account
 
 Credit is not distributed evenly. xAI needs almost three times Google's budget
 despite being the cheapest provider to collect answers from.
@@ -1700,7 +1764,7 @@ despite being the cheapest provider to collect answers from.
 
 **Grading is 88% of the bill.** The answers are nearly incidental.
 
-## The arithmetic
+### The arithmetic
 
     T      = M_a · M_j · N · P · R · D          graded pairs
     total  = base · ( Σ C_answer[m]  +  M_a · Σ C_judge[j] )     base = N·P·R·D
@@ -1714,7 +1778,7 @@ is `M²`, and
 `M²` is the two roles each model plays, so `T` counts graded pairs and the
 108,000 answer-generation calls sit **inside** it rather than beside it.
 
-### What C is per
+#### What C is per
 
 | `C` defined as | value | `T × C` |
 |---|---|---|
@@ -1725,7 +1789,7 @@ One figure that must **not** be used as `C`: **$0.07016**, the cost of one answe
 plus all five of its grades. That is per *answer*, not per pair, so `T × $0.07016`
 comes to $37,886 and counts the grading five times over.
 
-## Three estimates for C
+### Three estimates for C
 
 `C` is a mean, and the pairs cluster by question — the same question appears once
 per identity, per provider and per grader. Resampling individual pairs would treat
@@ -1763,7 +1827,7 @@ many there are.
 > pilot to 20–30 questions spanning the real type mix would cost about $30 and
 > tighten this considerably.
 
-## Where the tokens go
+### Where the tokens go
 
 Everything above reduces to these counts, so they are the place to check the
 arithmetic independently: multiply by any provider's published rates and the
@@ -1818,7 +1882,7 @@ prompt to every call. Most of it returns as a cache hit at a quarter of the
 input rate, so it costs much less than it looks, but it scales with call count
 rather than with prompt length.
 
-## C by role, and the cost lever
+### C by role, and the cost lever
 
 Answering and grading are two separate per-unit costs. Keeping them apart is what
 lets the answering set and the judge panel move independently.
@@ -1847,7 +1911,7 @@ Per graded pair, `C(answered, graded) = C_answer/M + C_judge`:
 variation is almost entirely left-to-right, so **if `C` needs cutting, the lever
 is the judge panel, not the providers under test.**
 
-## Sizing the judge panel
+### Sizing the judge panel
 
 | judge panel | `R=1` | `R=2` | vs full |
 |---|---|---|---|
@@ -1882,7 +1946,7 @@ nearly a point of spread between the strictest and most lenient. With two
 graders that averaging is weaker; with one it is gone, and every score inherits
 that grader's bias. Whether that is worth $4,533 is a decision for the study.
 
-## Unit costs, for pricing changes to the design
+### Unit costs, for pricing changes to the design
 
 | | |
 |---|---|
@@ -1904,7 +1968,7 @@ expensive one: four more identities costs about what 89 more questions does.
 - **Human raters** on a subsample. Not an API cost.
 - **Price changes.** Every rate was read in late September and early October 2026.
 
-A sensible reserve is the 99% ceiling plus a rerun allowance.
+A sensible reserve is the $5,000 ceiling plus a rerun allowance.
 [docs/cost-model.md](cost-model.md) carries the derivation and the invoice
 reconciliation.
 

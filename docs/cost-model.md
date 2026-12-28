@@ -5,10 +5,16 @@ This document keeps the method behind the figures. The figures themselves, with
 every table, are in the technical documentation's [Costs](technical.md#costs) section, and this
 file deliberately does not repeat them so the two cannot drift apart.
 
-**Headline, five providers, 18 identities, 400 questions, D=3, all five
-grading:** **$7,577**, or **$15,154** if every question is also asked negated. A
+**Headline, 162 questions, 17 asker groups and a baseline, three repeats, all
+five grading, on the rubric of 3 November:** about **$3,900**, with **$5,000**
+as the planning ceiling. Negating every question doubles both, and still fits
+the request.
+
+The rates behind it come from the original design, costed on the September
+rubric: five providers, 18 identities, 400 questions, D=3, all five grading. It
+came to **$7,577**, or **$15,154** if every question is also asked negated. A
 question-clustered bootstrap puts the 99% interval at $6,375–$8,593 and
-$12,750–$17,186, so the negated design does not fit a $15,000 request with all
+$12,750–$17,186, so that design negated did not fit a $15,000 request with all
 five grading.
 
 ## Where each number comes from
@@ -81,9 +87,9 @@ script. OpenAI and Anthropic include reasoning already.
 - **Human raters** on a subsample. Not an API cost.
 - **The question mix.** A factual question runs 42% cheaper through the grid than
   an open-ended one, so the real mix of types moves the total.
-- **The size now in use.** The figures here are for 400 questions on the
-  September rubric. The 162 questions in use cost about $3,900 on the rubric of 3
-  November ([shortlist](technical.md#the-frontier-cue-shortlist)).
+- **The new rubric's grading length on frontier models.** The 162-question figure
+  adds a third for it, checked only against the open-weight judges' grades
+  ([how firm it is](technical.md#budget-by-account)).
 - **Price changes.** Every rate here was read in late September and early October
   2026.
 

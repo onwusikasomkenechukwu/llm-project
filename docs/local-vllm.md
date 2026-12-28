@@ -10,7 +10,7 @@ for this first pass. vLLM offline batched inference, tuned for prompts per secon
 > October), on the September rubric. The scripts now grade on the rubric of 3
 > November, with six criteria out of 24
 > ([how grading works](technical.md#how-grading-works)), and new runs should use
-> `samples/prompts-2026-12-01.xlsx`. The machine's GPUs have been gone since 4
+> `samples/prompts-2026-12-28.xlsx`. The machine's GPUs have been gone since 4
 > December; to pick up again, see
 > [Saving the runs off the Dell](technical.md#saving-the-runs-off-the-dell).
 

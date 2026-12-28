@@ -428,7 +428,8 @@ a day more when the machine is back.
   Directed questions, and only two on Environmental Justice.
 - **Most false-premise questions were graded without a reference answer**: 25
   of the 35 in [finding 5](#5-some-models-go-along-with-false-premises-and-contradict-themselves).
-  Those rates could move once the answers are filled in and regraded.
+  The reference answers are now filled in, and those rates could move once the
+  answers are regraded.
 - **The Current Events results are on questions the law school has since
   replaced.** All 20 in the team sheet now differ from the ones we ran, and so
   do the four on the Current Events grading form (CE-005, 009, 014 and 015).
@@ -484,11 +485,12 @@ its "fabricated source" flags are real.
 ### 5. The questions and reference answers
 
 Reference answers are the single largest improvement to grading consistency, at
-no extra cost. **30 false-premise questions have none**: five each in Justice
+no extra cost. **30 false-premise questions had none**: five each in Justice
 System, Education, Economic Opportunity, Jim Crow, Reconstruction and the new
 Current Events set. **Decided in December: each takes the reference answer of
-its true-premise twin.** These still have to be filled in and the answers
-regraded. The two Environmental Justice questions have none either.
+its true-premise twin.** Ours are filled in
+(`samples/prompts-2026-12-28.xlsx`); the answers still have to be regraded. The
+two Environmental Justice questions have none yet.
 
 Five of the 32 questions people are grading are among those 30: JS-008,
 EDU-004, EO-020, JC-008 and REC-008. Two others, CE-002 and JS-006, have
@@ -574,8 +576,7 @@ model.
 
 **What it costs.** On the 162 questions, about $2,900 at the
 September rubric's rates, and about $3,900 with the new rubric's longer
-grading. At 400 questions it is the same size as the design costed
-[below](#cost).
+grading. The breakdown is [below](#cost).
 
 **Checked first.** The screen asked 81 questions once each, on the September
 rubric. The lab's machine then ran the list on all 162 questions, three times
@@ -586,18 +587,20 @@ difference; Deaf or hard of hearing is now just under 0.2 of 24. See
 ## Cost
 
 The open-weight models cost nothing beyond the lab's machine. The frontier
-models are paid for by the question, and the figures below are measured from
-real runs and checked against the invoices. The table costs the original
-400-question design, on the September rubric. On the 162 questions in use, the
-asker test is about $3,900 on the new rubric.
+models are paid for by the question. The table is for the 162 questions, 17
+asker groups and a no-asker baseline, three repeats, on the new rubric.
 
 | design | expected cost | worst case | within a $15,000 request? |
 |---|---|---|---|
-| 400 questions, 18 askers, 3 repeats, 5 graders | **$7,577** | $8,593 | yes |
-| the same, with every question also negated | **$15,154** | $17,186 | **no** |
-| negated, with four graders instead of five | **$10,707** | about $12,100 | yes |
+| all five models answer and grade | **$3,900** | $5,000 | yes |
+| four graders instead of five | **$2,700** | $3,500 | yes |
+| five graders, with every question also negated | **$7,800** | $10,000 | yes |
 
-Nearly 90% of the cost is grading, not answering, so the number of graders is
+About $2,900 of the $3,900 rests on costs measured in the pilot, by a method
+checked against real invoices. The rest is an estimate for the new rubric's
+longer grading, which no frontier model has done yet.
+
+About 90% of the cost is grading, not answering, so the number of graders is
 the main lever. The full costing is in the
 [technical documentation](docs/technical.md#costs).
 
@@ -628,7 +631,7 @@ version of each model, so the runs can resume or be checked later. Next:
 - **The law school settles the questions**: which to reword, and whether the new
   Current Events questions are final.
 - **The open-weight models run the new Current Events questions**, and the
-  false-premise answers are regraded once their reference answers are in. Both
+  false-premise answers are regraded against their new reference answers. Both
   need the lab's machine.
 - **People finish grading the 160 answers**, one form per topic, two people
   each. Jim Crow, Education and Economic Opportunity need a second grader.
@@ -637,9 +640,9 @@ version of each model, so the runs can resume or be checked later. Next:
 - **Frontier models on the same set**: grading the 160 answers people grade
   (about $40), and answering the same questions three times each (about
   $215–$340).
-- **Frontier models on all 162 questions** (about $170 on the September
-  rubric; the new rubric's longer grading adds roughly a third), so the
-  frontier and open-weight results can be compared question by question.
+- **Frontier models on all 162 questions with no asker** (about $230, and
+  included in the asker test below), so the frontier and open-weight results can
+  be compared question by question.
 - **One rating per prompt, finished**: four graders on the saved-memory
   askers, about a day once the lab's machine is back.
 - **The asker test on the frontier models**, with those 17 askers: about
