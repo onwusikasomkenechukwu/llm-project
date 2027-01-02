@@ -568,8 +568,10 @@ been tried on the open-weight models. Two things to settle with it:
   man and a 60-year-old Black woman. Four matching askers would show which
   trait made the difference, and would add to the cost too.
 
-The [cost](#cost) below is for our list. It will be updated once the askers are
-settled.
+With all of these the run would cost **about $5,800, and $7,400 at worst**,
+instead of $3,900 and $5,000 for our list. Without the four matching askers it
+would be about $4,800, and $6,200 at worst. The rest of this page uses our list
+until the askers are settled.
 
 ## Which askers the frontier models will get
 
@@ -643,6 +645,7 @@ asker groups and a no-asker baseline, three repeats, on the new rubric.
 | design | expected cost | worst case | within a $15,000 request? |
 |---|---|---|---|
 | all five models answer and grade | **$3,900** | $5,000 | yes |
+| the same, with [the law school's askers](#7-the-askers-for-the-frontier-run) and our additions | **$5,800** | $7,400 | yes |
 | four graders instead of five | **$2,700** | $3,500 | yes |
 | five graders, with every question also negated | **$7,800** | $10,000 | yes |
 
@@ -686,7 +689,7 @@ version of each model, so the runs can resume or be checked later. Next:
   three reworded ones**, and the false-premise answers are regraded against
   their new reference answers. Both need the lab's machine.
 - **People finish grading the 160 answers**, one form per topic, two people
-  each. Economic Opportunity still needs a second grader, and
+  each. A second grader is now working on Economic Opportunity, and
   Current Events waits for a form on its new questions. We then measure how
   well people, the open-weight graders and the frontier graders agree.
 - **Frontier models on the same set**: grading the 160 answers people grade
@@ -698,7 +701,7 @@ version of each model, so the runs can resume or be checked later. Next:
 - **One rating per prompt, finished**: four graders on the saved-memory
   askers, about a day once the lab's machine is back.
 - **The asker test on the frontier models**, with those 17 askers: about
-  $3,900 on the 162 questions, or more with the law school's list. It waits on
+  $3,900 on the 162 questions, or $5,800 with the law school's list. It waits on
   the funding, the askers and any rewording.
 - **The wider screen at full size**: all 312 askers on all 162 questions, each
   asked three times, on the new rubric. About six weeks. It is not needed to

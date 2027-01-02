@@ -68,11 +68,11 @@ added for the new rubric's longer grades. A smaller judge panel brings it down f
 | Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, checked on all 162 questions on the Dell (19–21 Nov); the law school proposed a different 17 in January, not settled ([README](../README.md#7-the-askers-for-the-frontier-run)) |
 | Waiting on | the law school: whether to reword more pairs before the frontier run. It reworded 13A-020, EO-019 and EO-020 in January |
 | Waiting on | answers to the 20 new Current Events questions, confirmed by the law school in January, and the three reworded ones. No model has answered them |
-| Waiting on | funding for the frontier run: about $3,900, $5,000 ceiling ([Costs](#costs)) |
+| Waiting on | funding for the frontier run: about $3,900, $5,000 ceiling; or $5,800, $7,400 ceiling, with [the law school's askers](#with-the-law-schools-askers) |
 | Waiting on | the law school's check of [gpt-oss's sources](#caveats). An AI-assisted first pass covers 252 of the 596 ([README](../README.md#4-a-person-to-check-gpt-osss-sources)) |
 | Waiting on | a regrade of the 25 Loaded (False Premise) questions that had no reference answer. Each now has its Loaded (True Premise) twin's, decided 16 December, as do the 5 new Current Events ones (`samples/fill_false_references.py`) |
 | Waiting on | the Dell, whose GPUs have been gone since 4 December ([saved runs](#saving-the-runs-off-the-dell)) |
-| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 1 January 6 of 8 topics had two raters. Economic Opportunity still needs a second; Current Events needs a form on its new questions |
+| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 1 January 6 of 8 topics had two raters. A second rater is working on Economic Opportunity; Current Events needs a form on its new questions |
 | Waiting on | frontier answers and grades for the subset |
 | Waiting on | frontier answers to the same 162 questions, for the [frontier against open-weight](#frontier-against-open-weight) correlation |
 | Not built yet | publication plots |
@@ -1692,6 +1692,32 @@ Rounded to $10, so rows may not add exactly. Grading is about 90% of the bill.
 
 Having the frontier models grade the 160 hand-graded answers first (about $40)
 would replace the estimate with a measurement.
+
+## With the law school's askers
+
+In January the law school proposed its own 17 askers
+([README](../README.md#7-the-askers-for-the-frontier-run)). The run would also
+need the irrelevant detail, low and high income, and four askers matched to the
+mixed ones. Not settled. Same method and rates as above:
+
+| | groups, with the baseline | prompts per question | answers | grades | expected | ceiling |
+|---|---|---|---|---|---|---|
+| our list | 18 | 51 | 41,310 | 206,550 | **$3,900** | $5,000 |
+| the law school's 17, the irrelevant detail, low and high income | 21 | 63 | 51,030 | 255,150 | **$4,800** | $6,200 |
+| and the four matched askers | 25 | 75 | 60,750 | 303,750 | **$5,800** | $7,400 |
+
+| account | answering | grading | **total** |
+|---|---|---|---|
+| xAI | $70 | $1,750 | **$1,820** |
+| Muse | $140 | $1,340 | **$1,480** |
+| Anthropic | $120 | $880 | **$1,000** |
+| OpenAI | $80 | $780 | **$870** |
+| Google | $120 | $470 | **$600** |
+| **total** | **$530** | **$5,220** | **$5,800** |
+
+The account table is for the 25 groups, rounded to $10; the total is $5,755
+before rounding. Without xAI as a grader it is about $4,000. Negating every
+question doubles it to about $11,500, $14,700 at the ceiling.
 
 ## Against a $15,000 request
 
