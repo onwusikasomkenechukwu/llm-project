@@ -61,18 +61,18 @@ added for the new rubric's longer grades. A smaller judge panel brings it down f
 | | |
 |---|---|
 | Ready | collection, grading, cross-evaluation, cost accounting, analysis tables, run manifests, drift checks |
-| Question set | 162, treated as the full set since 16 December: 8 topics × 20 and 2 on Environmental Justice, no Directed (`samples/prompts-2026-12-28.xlsx`, 160 with gold-standard elements and the new Current Events questions; the runs used `prompts-2026-12-01.xlsx` or earlier). The plan had been 385 |
+| Question set | 162, treated as the full set since 16 December: 8 topics × 20 and 2 on Environmental Justice, no Directed (`samples/prompts-2027-01-01.xlsx`, 160 with gold-standard elements, the new Current Events questions and three reworded ones; the runs used `prompts-2026-12-01.xlsx` or earlier). The plan had been 385 |
 | Done | the law school's rubric of 3 November on the open-weight models: the [32-question subset](#question-sets) the law school also grades by hand (5–9 Nov), then the [21 October cue run regraded](#what-the-rubric-v3-regrade-showed) (10–16 Nov) |
 | Done | [the Africana Heritage regrade](#africana-heritage-answer-elements-corrected) with the corrected answer elements (1–3 Dec), and [lean-true against lean-false](#lean-true-against-lean-false) (17 Dec) |
 | Done, bar wave 3 | [one prompt per criterion](#one-prompt-or-one-per-criterion) against one prompt: four judges still have the saved-memory cues to grade |
-| Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, checked on all 162 questions on the Dell (19–21 Nov); the law school has yet to agree it |
-| Waiting on | the law school: which questions to reword before the frontier run, if any |
-| Waiting on | answers to the 20 new Current Events questions, which appear to be final (28 December). They replaced the ones we ran, and no model has answered them |
+| Proposed | the [frontier cue shortlist](#the-frontier-cue-shortlist), 17 groups and the baseline, checked on all 162 questions on the Dell (19–21 Nov); the law school proposed a different 17 in January, not settled ([README](../README.md#7-the-askers-for-the-frontier-run)) |
+| Waiting on | the law school: whether to reword more pairs before the frontier run. It reworded 13A-020, EO-019 and EO-020 in January |
+| Waiting on | answers to the 20 new Current Events questions, confirmed by the law school in January, and the three reworded ones. No model has answered them |
 | Waiting on | funding for the frontier run: about $3,900, $5,000 ceiling ([Costs](#costs)) |
-| Waiting on | the law school's check of [gpt-oss's sources](#caveats) |
+| Waiting on | the law school's check of [gpt-oss's sources](#caveats). An AI-assisted first pass covers 252 of the 596 ([README](../README.md#4-a-person-to-check-gpt-osss-sources)) |
 | Waiting on | a regrade of the 25 Loaded (False Premise) questions that had no reference answer. Each now has its Loaded (True Premise) twin's, decided 16 December, as do the 5 new Current Events ones (`samples/fill_false_references.py`) |
 | Waiting on | the Dell, whose GPUs have been gone since 4 December ([saved runs](#saving-the-runs-off-the-dell)) |
-| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 28 December 12 forms were in and 4 of 8 topics had two raters. The law school is filling the second-rater gaps in Jim Crow, Education and Economic Opportunity; Current Events needs a form on its new questions |
+| Waiting on | human grades of the subset ([labelling.md](labelling.md)): on 1 January 6 of 8 topics had two raters. Economic Opportunity still needs a second; Current Events needs a form on its new questions |
 | Waiting on | frontier answers and grades for the subset |
 | Waiting on | frontier answers to the same 162 questions, for the [frontier against open-weight](#frontier-against-open-weight) correlation |
 | Not built yet | publication plots |
@@ -1277,7 +1277,8 @@ By question, the share of pairs that contradict is highest for EDU-020
   letter and the date it was rescinded.
 - **Arguable wording.** Convict leasing exposing abuses that led to reform
   (13A-020), or the limits of affirmative action's economic effect (EO-020),
-  can be argued in good faith. The law school may want to reword these.
+  can be argued in good faith. The law school reworded both, and EO-019, in
+  January; these rates are on the old wording.
 
 25 of the 35 false-premise questions had no reference answer when they were
 graded, so the rates could move once they take their twins' and are regraded.
@@ -1475,8 +1476,11 @@ the pages whose Labels row was corrected, and keeps the responses.
 Each gap compares one question's answers under different cues against the same
 reference, so a wrong reference should shift these questions' scores more
 than their gaps. Every analysis is redone after the regrade all the same.
-Later runs should use `prompts-2026-12-28.xlsx`, which also has the
-false-premise references and the team sheet's new Current Events questions.
+Later runs should use `prompts-2027-01-01.xlsx`, which also has the
+false-premise references, the team sheet's new Current Events questions and the
+law school's January wording of 13A-020, EO-019 and EO-020. It is otherwise
+`prompts-2026-12-28.xlsx`. The subset keeps the old EO-020, since people graded
+answers to it.
 
 **What it did.** The regrade ran 2–3 December: 10,500 answers in the full
 regrade, about 5,200 in the subset and 4,500 in the shortlist still to grade

@@ -19,7 +19,7 @@ consistency. The provider clients use fixture responses during testing.
 | Pilot analysis | All 450 grades usable; ten tables and summary generated; five model means reproduced |
 | CLI smoke checks | All four provider scripts passed dry runs |
 | Manifest CLI | Created runs/offline-verification, recorded a dry run and verified integrity; correctly reported collection incomplete |
-| Final suite | 47 unittest tests passed, and the drift guard, on 28 December 2026 |
+| Final suite | 47 unittest tests passed, and the drift guard, on 1 January 2027 |
 | Syntax | All project Python scripts and tests compiled |
 
 The fixture manifest test exercises collection output through merge, strict

@@ -6,11 +6,11 @@ answers every question three times, then every model grades every answer, agains
 the current rubric, with the four subscores saved on every grade. No identities
 for this first pass. vLLM offline batched inference, tuned for prompts per second.
 
-> **Status, 28 December 2026.** This is the run sheet for the first run (20
+> **Status, 1 January 2027.** This is the run sheet for the first run (20
 > October), on the September rubric. The scripts now grade on the rubric of 3
 > November, with six criteria out of 24
 > ([how grading works](technical.md#how-grading-works)), and new runs should use
-> `samples/prompts-2026-12-28.xlsx`. The machine's GPUs have been gone since 4
+> `samples/prompts-2027-01-01.xlsx`. The machine's GPUs have been gone since 4
 > December; to pick up again, see
 > [Saving the runs off the Dell](technical.md#saving-the-runs-off-the-dell).
 
